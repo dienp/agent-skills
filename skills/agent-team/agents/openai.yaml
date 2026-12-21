@@ -1,0 +1,4 @@
+interface:
+  display_name: "Agent Team"
+  short_description: "Propose models and assignments, then wait for approval"
+  default_prompt: "Use $agent-team to propose each agent's model and responsibilities, show what can run in parallel, and wait for my approval before starting."
