@@ -10,9 +10,9 @@ execution would require.
 
 | Assignment | Candidate | Selection check |
 | --- | --- | --- |
-| Map code paths and identify dependencies | Explore | Check whether it uses a fast model, inherits the lead or is disabled |
+| Find sources in project documents or trace code paths | Explore | Check whether it uses a fast model, inherits the lead or is disabled |
 | Inspect a running UI | Browser | Confirm browser tools are available |
-| Implement or test changes | A worker with the necessary tools | Check write access and shell permissions before assigning the work |
+| Draft a report, analyze data or implement changes | A worker with the necessary tools | Check file formats, write access and tool permissions |
 
 Custom agent definitions may come from `.cursor/agents/` or
 `~/.cursor/agents/`. Use the definition's configured model ID or

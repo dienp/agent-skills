@@ -1,66 +1,66 @@
-# Example · Two players, one harvest
+# Example · Review a funding proposal
 
-This illustrative conversation shows how to revise a proposal before any
-worker starts. Model names depend on the host and account.
+An editor has a draft proposal, a budget spreadsheet and interview notes.
+The goal is a one-page review that flags discrepancies before submission.
+This illustrative conversation uses three agents. Actual models and file
+access depend on the client.
 
 **Codex**
 
 ```text
-$agent-team Fix a bug where two players can harvest the same crop. Use three agents total.
+$agent-team Review the proposal against the budget and interview notes. Flag unsupported claims. Use three agents and leave the originals untouched.
 ```
 
 **Claude Code, Cursor and Grok Build**
 
 ```text
-/agent-team Fix a bug where two players can harvest the same crop. Use three agents total.
+/agent-team Review the proposal against the budget and interview notes. Flag unsupported claims. Use three agents and leave the originals untouched.
 ```
 
 ## Proposed team
 
-Three agents including the lead. In this example, the session has room
-for all three. The two model columns illustrate Codex and Claude Code.
-In a real proposal, display only the current client's model column.
+Three agents including the lead. In this example, there is capacity for
+all three. A real proposal shows only the current client's model column.
 
 | Agent | Codex | Claude Code | Responsibility | Starts |
 | --- | --- | --- | --- | --- |
-| Lead | gpt-6.3-astra | Opus | Specify the expected result and integrate the fix | After approval |
-| Server | gpt-6.2-sol | Sonnet | Accept only the first valid harvest | After approval |
-| Regression | gpt-6-luna | Haiku | Reproduce two harvest requests for a single plot | In parallel with Server |
+| Editor | gpt-6.3-astra | Opus | Reconcile findings and produce a one-page review | After approval |
+| Budget analyst | gpt-6.2-sol | Sonnet | Check requested funding against line items and cite cells | After approval |
+| Evidence reviewer | gpt-6-luna | Haiku | Match each claim to a passage in the interview notes | Alongside the analyst |
 
-The lead will run the regression against the fix and check both players' inventories.
+The editor needs both reports to distinguish numerical errors from
+claims that lack evidence.
 
 **Assistant:** Do you approve this team to start, or would you like to change any models or responsibilities?
 
-**You:** Give Regression the same model as Server and have it check the wallet balance too.
+**You:** Give the evidence reviewer the same model as the analyst. Also flag interviews that contradict the proposal.
 
 ## Revised team
 
 | Agent | Codex | Claude Code | Responsibility | Starts |
 | --- | --- | --- | --- | --- |
-| Lead | gpt-6.3-astra | Opus | Specify the expected result and integrate the fix | After approval |
-| Server | gpt-6.2-sol | Sonnet | Accept only the first valid harvest | After approval |
-| Regression | gpt-6.2-sol | Sonnet | Reproduce concurrent requests and check inventory and wallet totals | In parallel with Server |
+| Editor | gpt-6.3-astra | Opus | Reconcile findings and produce a one-page review | After approval |
+| Budget analyst | gpt-6.2-sol | Sonnet | Check requested funding against line items and cite cells | After approval |
+| Evidence reviewer | gpt-6.2-sol | Sonnet | Cite supporting passages and flag contradictory interview evidence | Alongside the analyst |
 
 **Assistant:** Do you approve this revised team to start?
 
 **You:** Go ahead.
 
-### How this works in Cursor and Grok Build
-
-In Cursor or the Grok Build Agents Window, the two developers could both
-use an available coding agent configured with `model: inherit`. In Grok
-Build's Terminal UI, both could use `general-purpose` with the model
-configured for that type. In each case, list the actual model when known
-and disclose any uncertainty. A role that can only inspect files cannot
-write the regression test.
-
-If the two developers already share the same model, the wallet check
-still changes the assignment. Show the revised roster and wait for approval.
-
 ## After approval
 
-The server worker owns the harvest handler. The regression worker owns
-the test fixture. The lead checks that the winning player receives the
-reward once, the other player gets a clear result and both clients agree
-on the plot state. If a requested model is unavailable, the lead brings
-the proposed change back to you before reassigning work.
+The reviewers work independently. The editor checks the cited cells and
+passages, then ranks issues by their impact on the submission. If the
+spreadsheet cannot be read, the team identifies the missing evidence
+instead of assuming that the totals match. The original files stay untouched.
+
+## Adapting this example to Cursor and Grok Build
+
+In Cursor or the Grok Build Agents Window, both reviewers might inherit
+the lead's model. In Grok Build's Terminal UI, an `explore` worker can
+search plain text. Use a worker with an appropriate spreadsheet reader for
+the budget. Require read-only handling of the originals in both briefs.
+
+List the model or routing policy actually available for each worker.
+Even when the reviewers already use the same model, the new responsibility
+still requires an updated roster and approval.

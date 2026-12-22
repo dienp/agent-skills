@@ -4,7 +4,7 @@
 
 - Added Cursor and Grok Build support to Agent Team.
 - Documented the different installation paths, model routing and worker permissions for the Agents Window and Terminal UI.
-- Expanded the approval example and installation checks to cover all four clients.
+- Expanded the examples to cover research, writing, analysis, design and engineering. Added installation checks for all four clients.
 
 ## 1.0.0 · 2026-12-21
 

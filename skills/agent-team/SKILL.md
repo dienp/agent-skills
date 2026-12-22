@@ -1,6 +1,6 @@
 ---
 name: agent-team
-description: "Propose a team of subagents, show each model, responsibility and dependency, and wait for user approval before starting. Use for team proposals, model assignments or coordinated parallel work in Codex, Claude Code, Cursor or Grok Build."
+description: "Propose a team of subagents, show each model, responsibility and dependency, and wait for user approval before starting. Use for coordinated research, writing, analysis, design, engineering or other parallel work in Codex, Claude Code, Cursor or Grok Build."
 ---
 
 # Agent Team
@@ -15,7 +15,11 @@ Before approval, limit work to the read-only inspection needed to propose
 the team. Do not delegate, modify files, run project checks or begin the
 underlying task, even if the request says "build" or "implement".
 
-1. Identify the goal, constraints and independently useful deliverables.
+1. Identify the goal, audience, constraints and independently useful
+   deliverables. Derive roles from the task. A research brief may need
+   source review and synthesis, a design critique may need accessibility
+   and usability reviews, and a software change may need implementation
+   and regression checks. Use only roles that contribute to the request.
    Read the guide for the running client, relative to this skill directory.
    Identify it by the session and its tools. A model name or shared
    installation path alone cannot identify the client.
@@ -59,8 +63,8 @@ to solo proposals.
 
 ## Execution
 
-Use the host guide to dispatch only the approved agents. Establish shared
-interfaces and assign one owner at a time to each writable file, final
+Use the host guide to dispatch only the approved agents. Agree on shared
+definitions, output formats or interfaces. Assign one owner to each writable file, final
 artifact or interactive session. If using a separate lead, have it return
 worker briefs to the main chat for dispatch.
 
@@ -75,5 +79,7 @@ their approved assignments where supported. Respect the host's permissions
 and the user's authorization throughout.
 
 Review the actual outputs, resolve conflicts and verify the combined result
-against the request. Report the deliverable, each participating agent's
+against the request. Match the check to the work, such as tracing claims to
+sources, reconciling figures or exercising a user interaction.
+Report the deliverable, each participating agent's
 model and contribution, skipped assignments and any unverified gaps.

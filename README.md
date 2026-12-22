@@ -12,6 +12,8 @@ Reusable workflows for **Codex**, **Claude Code**, **Cursor** and
 See who will do the work before any subagent starts. [Agent Team](skills/agent-team/SKILL.md)
 proposes a roster with a model, a deliverable and a start condition for
 each agent. Change an assignment, ask a question or approve the team.
+Use it to compare research findings, reconcile a spreadsheet, critique a
+design, plan a launch or implement a software change.
 
 ### Install
 
@@ -33,11 +35,11 @@ to the project path below. Include its `references/` folder.
 
 | Client | Project path | Try it |
 | --- | --- | --- |
-| [Codex](https://developers.openai.com/codex/skills/) | `.agents/skills/agent-team/` | `$agent-team Build a co-op farming game` |
-| [Claude Code](https://code.claude.com/docs/en/skills) | `.claude/skills/agent-team/` | `/agent-team Build a co-op farming game` |
-| [Cursor](https://cursor.com/docs/context/skills) | `.agents/skills/agent-team/` | `/agent-team Build a co-op farming game` |
-| [Grok Build Agents Window](https://docs.grok.com/build/agents-window/skills) | `.agents/skills/agent-team/` | `/agent-team Build a co-op farming game` |
-| [Grok Build Terminal UI](https://docs.grok.com/build/features/skills-plugins-marketplaces) | `.grok/skills/agent-team/` | `/agent-team Build a co-op farming game` |
+| [Codex](https://developers.openai.com/codex/skills/) | `.agents/skills/agent-team/` | `$agent-team Draft release notes from merged PRs` |
+| [Claude Code](https://code.claude.com/docs/en/skills) | `.claude/skills/agent-team/` | `/agent-team Review a proposal for unsupported claims` |
+| [Cursor](https://cursor.com/docs/context/skills) | `.agents/skills/agent-team/` | `/agent-team Audit the checkout flow for accessibility` |
+| [Grok Build Agents Window](https://docs.grok.com/build/agents-window/skills) | `.agents/skills/agent-team/` | `/agent-team Compare the two API designs` |
+| [Grok Build Terminal UI](https://docs.grok.com/build/features/skills-plugins-marketplaces) | `.grok/skills/agent-team/` | `/agent-team Reconcile the two sales reports` |
 
 **Grok Build Terminal UI** uses its own project path. For a terminal-only
 project, use the manual install above. To share a single installation
@@ -47,16 +49,17 @@ recognize `.cursor/skills/agent-team/`.
 
 ### What happens next
 
-For a small browser game, a Claude Code session might propose four agents.
+For a release brief based on merged pull requests, a Claude Code session
+might propose four agents.
 
 | Agent | Model | Responsibility | Starts |
 | --- | --- | --- | --- |
-| Lead | Opus | Define the game state and integrate the playable build | After approval |
-| Gameplay | Haiku | Implement planting, watering and harvesting | Once the state format is ready |
-| Multiplayer | Sonnet | Synchronize plots and prevent duplicate harvests | Alongside gameplay |
-| Playtester | Sonnet | Check that two players see the same harvest | Once two clients can connect |
+| Editor | Opus | Define the release scope and assemble the final brief | After approval |
+| Researcher | Haiku | List user-visible changes and link their PRs | Once the release range is set |
+| Compatibility reviewer | Sonnet | Identify breaking changes and migration steps | Alongside the researcher |
+| Fact checker | Sonnet | Compare each draft claim against the linked changes | Once the draft is ready |
 
-**You:** “Use Sonnet for gameplay and add crop growth to its scope.”
+**You:** “Use Haiku for the fact check and ask the editor to include a migration checklist.”
 
 The assistant shows the revised roster and waits again. Say **“Go ahead”**
 to start. Independent agents can work in parallel. The lead combines

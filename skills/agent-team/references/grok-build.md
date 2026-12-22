@@ -9,9 +9,9 @@ override the built-in roles.
 
 | Built-in type | Suitable assignments | Limits |
 | --- | --- | --- |
-| `explore` | Locate files and trace symbols | Read, list and search only |
-| `plan` | Draft an implementation plan after approval | No shell commands or edits |
-| `general-purpose` | Implement changes, run checks or integrate components | Subject to session permissions |
+| `explore` | Locate sources, search notes and trace symbols | Read, list and search only |
+| `plan` | Draft a research or implementation plan after approval | No shell commands or edits |
+| `general-purpose` | Analyze data, draft content or implement changes | Subject to session permissions |
 
 When exposed, check `[subagents.toggle]` for disabled types and
 `[subagents.models]` for model routing by type. Use only relevant settings.
