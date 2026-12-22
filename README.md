@@ -3,7 +3,8 @@
 [![Validate skills](https://github.com/dienp/agent-skills/actions/workflows/validate.yml/badge.svg)](https://github.com/dienp/agent-skills/actions/workflows/validate.yml)
 [![MIT license](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
-Reusable workflows for **Codex** and **Claude Code**, packaged in the
+Reusable workflows for **Codex**, **Claude Code**, **Cursor** and
+**Grok Build**, packaged in the
 [Agent Skills format](https://agentskills.io/specification).
 
 ## Agent Team
@@ -14,25 +15,35 @@ each agent. Change an assignment, ask a question or approve the team.
 
 ### Install
 
-From your project directory, run the [Skills CLI](https://github.com/vercel-labs/skills)
-with Node.js and npm installed.
+From your project directory, use the [Skills CLI](https://github.com/vercel-labs/skills)
+with Node.js and npm installed. Keep the client names you use after
+`--agent`. For Grok Build, this command targets the Agents Window.
 
 ```sh
-npx skills add dienp/agent-skills --skill agent-team --agent codex claude-code --project
+npx skills add dienp/agent-skills --skill agent-team --agent codex claude-code cursor grok --project
 ```
 
-For one client, keep only its name after `--agent`. To install for all your
-projects, replace `--project` with `--global`. Choose one scope to avoid
-duplicate entries. If you already have a custom skill named `agent-team`,
-back it up before replacing it.
+For all your projects, replace `--project` with `--global`. Choose one
+scope to avoid duplicate entries. Back up any custom skill with the same
+name before replacing it.
 
-For a manual install, copy the entire [agent-team folder](skills/agent-team)
-to the appropriate project directory, including its `references/` folder.
+For a manual install, extract the `agent-team` folder from the
+[release ZIP](https://github.com/dienp/agent-skills/releases/latest)
+to the project path below. Include its `references/` folder.
 
 | Client | Project path | Try it |
 | --- | --- | --- |
 | [Codex](https://developers.openai.com/codex/skills/) | `.agents/skills/agent-team/` | `$agent-team Build a co-op farming game` |
 | [Claude Code](https://code.claude.com/docs/en/skills) | `.claude/skills/agent-team/` | `/agent-team Build a co-op farming game` |
+| [Cursor](https://cursor.com/docs/context/skills) | `.agents/skills/agent-team/` | `/agent-team Build a co-op farming game` |
+| [Grok Build Agents Window](https://docs.grok.com/build/agents-window/skills) | `.agents/skills/agent-team/` | `/agent-team Build a co-op farming game` |
+| [Grok Build Terminal UI](https://docs.grok.com/build/features/skills-plugins-marketplaces) | `.grok/skills/agent-team/` | `/agent-team Build a co-op farming game` |
+
+**Grok Build Terminal UI** uses its own project path. For a terminal-only
+project, use the manual install above. To share a single installation
+between both Grok interfaces, copy the folder to
+`~/.agents/skills/agent-team/`. Cursor and the Agents Window also
+recognize `.cursor/skills/agent-team/`.
 
 ### What happens next
 
@@ -51,7 +62,7 @@ The assistant shows the revised roster and waits again. Say **“Go ahead”**
 to start. Independent agents can work in parallel. The lead combines
 their results and reports what was verified.
 
-[See a full approval example with both clients →](examples/agent-team/README.md)
+[See an approval conversation and client examples →](examples/agent-team/README.md)
 
 ### How many agents run?
 
@@ -65,9 +76,11 @@ permission settings still govern tool access. Installing the skill adds
 no hooks, changes no concurrency settings and requires no API keys of its
 own. Running subagents uses your account's normal model allowance.
 
-See the [Codex guide](skills/agent-team/references/codex.md) and
-[Claude Code guide](skills/agent-team/references/claude-code.md) for
-model selection and dispatch details.
+For model selection and delegation, see the guides for
+[Codex](skills/agent-team/references/codex.md),
+[Claude Code](skills/agent-team/references/claude-code.md),
+[Cursor and Grok Build Agents Window](skills/agent-team/references/cursor.md)
+and [Grok Build Terminal UI](skills/agent-team/references/grok-build.md).
 
 ## Contributing
 

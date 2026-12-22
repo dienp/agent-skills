@@ -20,8 +20,13 @@ To check discovery from the repository root, run
 from a disposable project and replace the source path with your checkout.
 
 ```sh
-npx skills add /path/to/agent-skills --skill agent-team --agent codex claude-code --project --copy
+npx skills add /path/to/agent-skills --skill agent-team --agent codex claude-code cursor grok --project --copy
 ```
+
+Check that `.agents/skills/agent-team/` and `.claude/skills/agent-team/`
+each contain the entry point and all client guides. For Grok Build Terminal UI,
+also try the manual install under `.grok/skills/agent-team/` in a clean project.
+Check the slash menu in Cursor and Grok Build and `/skills` in the terminal.
 
 ## Check the conversation
 

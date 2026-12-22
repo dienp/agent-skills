@@ -1,6 +1,6 @@
 ---
 name: agent-team
-description: "Propose a team of subagents, show each model, responsibility and dependency, and wait for user approval before starting. Use for team proposals, model assignments or coordinated parallel work in Codex or Claude Code."
+description: "Propose a team of subagents, show each model, responsibility and dependency, and wait for user approval before starting. Use for team proposals, model assignments or coordinated parallel work in Codex, Claude Code, Cursor or Grok Build."
 ---
 
 # Agent Team
@@ -16,9 +16,13 @@ the team. Do not delegate, modify files, run project checks or begin the
 underlying task, even if the request says "build" or "implement".
 
 1. Identify the goal, constraints and independently useful deliverables.
-   Read the guide for this host only, relative to this skill directory.
+   Read the guide for the running client, relative to this skill directory.
+   Identify it by the session and its tools. A model name or shared
+   installation path alone cannot identify the client.
    - [Codex](references/codex.md)
    - [Claude Code](references/claude-code.md)
+   - [Cursor and Grok Build Agents Window](references/cursor.md)
+   - [Grok Build Terminal UI](references/grok-build.md)
 2. Check the available models, delegation tools and live capacity as far as
    the host allows. Distinguish verified limits from assumptions. If the
    host cannot delegate, say so and offer a planning-only or solo option.

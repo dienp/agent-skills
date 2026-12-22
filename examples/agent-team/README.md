@@ -9,7 +9,7 @@ worker starts. Model names depend on the host and account.
 $agent-team Fix a bug where two players can harvest the same crop. Use three agents total.
 ```
 
-**Claude Code**
+**Claude Code, Cursor and Grok Build**
 
 ```text
 /agent-team Fix a bug where two players can harvest the same crop. Use three agents total.
@@ -18,7 +18,8 @@ $agent-team Fix a bug where two players can harvest the same crop. Use three age
 ## Proposed team
 
 Three agents including the lead. In this example, the session has room
-for all three. Each client uses its own model column.
+for all three. The two model columns illustrate Codex and Claude Code.
+In a real proposal, display only the current client's model column.
 
 | Agent | Codex | Claude Code | Responsibility | Starts |
 | --- | --- | --- | --- | --- |
@@ -43,6 +44,18 @@ The lead will run the regression against the fix and check both players' invento
 **Assistant:** Do you approve this revised team to start?
 
 **You:** Go ahead.
+
+### How this works in Cursor and Grok Build
+
+In Cursor or the Grok Build Agents Window, the two developers could both
+use an available coding agent configured with `model: inherit`. In Grok
+Build's Terminal UI, both could use `general-purpose` with the model
+configured for that type. In each case, list the actual model when known
+and disclose any uncertainty. A role that can only inspect files cannot
+write the regression test.
+
+If the two developers already share the same model, the wallet check
+still changes the assignment. Show the revised roster and wait for approval.
 
 ## After approval
 
