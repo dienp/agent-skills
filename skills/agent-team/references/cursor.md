@@ -8,6 +8,12 @@ Do not use Explore or another automatic delegation shortcut to prepare it.
 If the session only allows discussion, propose the team and explain what
 execution would require.
 
+Compare eligible worker configurations using available plan rates or
+usage multipliers. Check the actual routing behind each role. A fast
+Explore worker, automatic selection or `inherit` alone does not establish
+the price. If the host hides model selection, show the configured route
+and mark cost unknown. Avoid extra workers solely to obtain a model switch.
+
 | Assignment | Candidate | Selection check |
 | --- | --- | --- |
 | Find sources in project documents or trace code paths | Explore | Check whether it uses a fast model, inherits the lead or is disabled |

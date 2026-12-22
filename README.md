@@ -10,8 +10,8 @@ Reusable workflows for **Codex**, **Claude Code**, **Cursor** and
 ## Agent Team
 
 See who will do the work before any subagent starts. [Agent Team](skills/agent-team/SKILL.md)
-proposes a roster with a model, a deliverable and a start condition for
-each agent. Change an assignment, ask a question or approve the team.
+proposes the **cheapest capable model for each assignment** and explains
+each choice. Change an assignment, ask a question or approve the team.
 Use it to compare research findings, reconcile a spreadsheet, critique a
 design, plan a launch or implement a software change.
 
@@ -47,19 +47,33 @@ between both Grok interfaces, copy the folder to
 `~/.agents/skills/agent-team/`. Cursor and the Agents Window also
 recognize `.cursor/skills/agent-team/`.
 
+### How model selection works
+
+The skill first checks which models can meet each assignment's requirements
+for tools, context and reasoning. It compares the expected cost of completing
+the work using available plan rates or credits. For a long report, output
+costs may matter more than input costs.
+
+When comparable rates are hidden, the assistant labels a lightweight choice
+**estimated** or marks opaque routing **cost unknown**. It cannot guarantee
+the lowest bill. You can specify a model, budget or quality requirement.
+The current chat keeps its model. Changes to approved assignments, including
+upgrades after a failed attempt, require your approval.
+
 ### What happens next
 
 For a release brief based on merged pull requests, a Claude Code session
-might propose four agents.
+might propose four agents. This example assumes an existing Opus chat and
+no visible plan rates. The worker choices are estimates.
 
-| Agent | Model | Responsibility | Starts |
-| --- | --- | --- | --- |
-| Editor | Opus | Define the release scope and assemble the final brief | After approval |
-| Researcher | Haiku | List user-visible changes and link their PRs | Once the release range is set |
-| Compatibility reviewer | Sonnet | Identify breaking changes and migration steps | Alongside the researcher |
-| Fact checker | Sonnet | Compare each draft claim against the linked changes | Once the draft is ready |
+| Agent | Model | Responsibility | Starts | Why this model |
+| --- | --- | --- | --- | --- |
+| Editor | Opus | Define scope and assemble the brief | After approval | Current chat, fixed |
+| Researcher | Haiku | List changes and link PRs | After scope is set | Bounded extraction |
+| Compatibility reviewer | Sonnet | Identify breaking changes | Alongside the researcher | Trace changes across dependent APIs |
+| Fact checker | Haiku | Match claims to linked PRs | After the draft | Direct source comparison |
 
-**You:** “Use Haiku for the fact check and ask the editor to include a migration checklist.”
+**You:** “Use Sonnet for the fact check and ask the editor to include a migration checklist.”
 
 The assistant shows the revised roster and waits again. Say **“Go ahead”**
 to start. Independent agents can work in parallel. The lead combines

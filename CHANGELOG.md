@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.2.0 · 2026-12-22
+
+- Made the cheapest capable model the default for each assignable role across all supported clients.
+- Added a reason for every model choice and explicit labels for estimates and unknown costs.
+- Kept user overrides and approval before substitutions, including upgrades after a failed attempt.
+
 ## 1.1.0 · 2026-12-22
 
 - Added Cursor and Grok Build support to Agent Team.

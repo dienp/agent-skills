@@ -37,6 +37,14 @@ disposable project for the execution step. After approval, compare actual
 assignments to the accepted table. Check a session with limited capacity
 or unavailable models if possible.
 
+For model selection, use fictional rates to check a long-output task.
+Compare a model charging 0.2 credits per thousand input tokens and 2 per
+thousand output tokens with one charging 1 and 0.4 respectively. For 5,000
+input tokens and 12,000 output tokens, the second costs 9.8 credits and
+the first costs 25. Check that a cheaper text-only option is excluded
+from image review. Hide the rates and confirm the proposal labels estimates.
+Request a model override and check that the revised roster waits again.
+
 Include the prompts, observed behavior and client versions in the pull
 request. The automated checks cover packaging and links. They cannot
 guarantee model behavior.

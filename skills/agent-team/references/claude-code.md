@@ -14,12 +14,19 @@ user wants a different lead, propose a separate lead or let the user
 switch the main model with `/model` before approval.
 
 Use aliases supported by the session. Give exact versions only when known.
+Compare eligible models using the user's billing basis. On a subscription,
+API token rates alone cannot establish the user's cost. Where only aliases
+are visible, treat a lightweight choice as estimated. Check whether the
+same model can handle more than one role before proposing an upgrade.
 
 | Assignment | Example alias |
 | --- | --- |
-| Architecture, ambiguous decisions, synthesis | `opus` |
-| Independent implementation, integrations, debugging, visual QA | `sonnet` |
 | Bounded edits, extraction, formatting, simple checks | `haiku` |
+| Independent implementation, integrations, debugging, visual QA | `sonnet` |
+| Complex decisions that require deeper reasoning | `opus` |
+
+These are examples. Use the cheapest capable alias even for reviews or
+synthesis when the requirements are straightforward.
 
 ## After approval
 

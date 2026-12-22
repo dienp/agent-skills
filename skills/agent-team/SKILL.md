@@ -1,6 +1,6 @@
 ---
 name: agent-team
-description: "Propose a team of subagents, show each model, responsibility and dependency, and wait for user approval before starting. Use for coordinated research, writing, analysis, design, engineering or other parallel work in Codex, Claude Code, Cursor or Grok Build."
+description: "Propose a team using the cheapest capable model for each role and wait for user approval before starting. Use for coordinated research, writing, analysis, design, engineering or other parallel work in Codex, Claude Code, Cursor or Grok Build."
 ---
 
 # Agent Team
@@ -36,12 +36,35 @@ underlying task, even if the request says "build" or "implement".
    main chat**. The user can change this ceiling. Count any existing active
    agents and respect lower runtime limits. Use fewer agents when tasks
    overlap. Schedule larger rosters in waves when necessary.
-4. State the goal, proposed headcount and known capacity. Label unknown
+4. Apply [Model selection](#model-selection) to every assignable role.
+   State the goal, proposed headcount and known capacity. Label unknown
    capacity as unverified. Show a **Proposed team** table with one row per
    agent, including the main chat. Use the columns **Agent**, **Model**,
-   **Responsibility** and **Starts**. Give each role a concrete output or
-   decision and specify what it depends on. Identify the model or alias
-   and label uncertainty. Summarize the key handoff in one sentence.
+   **Responsibility**, **Starts** and **Why this model**. Give each role
+   a concrete output and dependency. Identify the model or routing policy.
+   Summarize the key handoff in one sentence.
+
+## Model selection
+
+Default to the **cheapest capable model for each assignment**, including a
+separate lead. Respect explicit user choices, budgets and quality or speed
+requirements. Identify a fixed main chat or required model as such. Do not
+start an extra agent just to change the lead model.
+
+1. Define what success requires. Filter available options by tool access,
+   input formats, context length and the judgment needed to meet the
+   acceptance criteria. A model that cannot use a required tool is ineligible.
+2. Compare the expected cost of completing the assignment among eligible
+   options. Prefer the user's current plan rates, credits or usage multipliers
+   when available. Consider input and output volume, extra calls and likely
+   rework. A lower input rate alone may cost more for an output-heavy task.
+3. If comparable costs are unavailable, use an explicitly identified
+   economy tier or the lightest suitable model as a heuristic. Label the
+   choice **estimated**. If routing is opaque or fixed, state **cost unknown**
+   and show the routing policy. Never invent prices or claim verified savings.
+4. Give a short reason in each row. When passing over a cheaper model, name
+   the specific capability, constraint or observed failure that justifies it.
+   A senior title alone does not require a premium model.
 
 ## Approval
 
@@ -60,6 +83,8 @@ to solo proposals.
 - Approval applies to the agreed task and assignments. Before changing
   membership, model or responsibility, explain the reason and obtain
   approval of the revised roster. Pause affected work until then.
+  If a worker falls short, identify the failed criterion and propose the
+  least expensive capable replacement. Never upgrade or downgrade silently.
 
 ## Execution
 

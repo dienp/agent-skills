@@ -20,6 +20,12 @@ column. A persona describes behavior and does not establish a model ID.
 If two workers share one type, verify that different requested models
 can actually be selected before promising them.
 
+Compare the cost of the enabled types that can complete the work, using
+their actual model mappings and the user's plan when available. A restricted
+type such as `explore` may run on the same model as a full worker. Do not
+infer a discount from its permissions. If the only capable type has fixed
+routing and no visible rates, report its route and mark cost unknown.
+
 ## After approval
 
 Use the native task tool to launch the approved child sessions. Group
