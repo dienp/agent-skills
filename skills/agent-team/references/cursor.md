@@ -2,40 +2,23 @@
 
 ## Before proposing
 
-Use the active Agent chat as lead. Check the session's Task tool, enabled
-subagent types and available models. Keep the proposal in the main chat.
-Do not use Explore or another automatic delegation shortcut to prepare it.
-If the session only allows discussion, propose the team and explain what
-execution would require.
+Check whether the current mode allows the Task tool. Inspect enabled
+subagents and their effective models. Project definitions in
+`.cursor/agents/` can override user definitions in `~/.cursor/agents/`.
+Custom agents can specify `inherit` or a model ID. Plan or admin rules
+can override that choice. Quote the available route when the actual
+model is hidden.
 
-Compare eligible worker configurations using available plan rates or
-usage multipliers. Check the actual routing behind each role. A fast
-Explore worker, automatic selection or `inherit` alone does not establish
-the price. If the host hides model selection, show the configured route
-and mark cost unknown. Avoid extra workers solely to obtain a model switch.
-
-| Assignment | Candidate | Selection check |
-| --- | --- | --- |
-| Find sources in project documents or trace code paths | Explore | Check whether it uses a fast model, inherits the lead or is disabled |
-| Inspect a running UI | Browser | Confirm browser tools are available |
-| Draft a report, analyze data or implement changes | A worker with the necessary tools | Check file formats, write access and tool permissions |
-
-Custom agent definitions may come from `.cursor/agents/` or
-`~/.cursor/agents/`. Use the definition's configured model ID or
-`inherit` as appropriate. Identify automatic routing as such when the
-underlying model is unknown. Keep read-only workers on inspection tasks.
-Do not promise a model override the Task tool cannot apply.
+Explore can use a faster model for searches. Verify pricing separately.
+For Browser, confirm the worker has browser tools in its environment.
+Cloud workers may lack local integrations. Check write access for edits.
 
 ## After approval
 
-Use the native Task tool for the agreed roles. Issue independent calls
-together in one message. Give each writer exclusive paths in the shared
-checkout. When using isolated copies, have the lead review and integrate
-each change before running checks that span assignments.
+Send independent Task calls in one message. Supply the relevant context
+because new workers start without the chat history. Track background
+tasks to a final result and keep worker IDs for follow-ups. For isolated
+checkouts, review and integrate each change before running combined checks.
 
-Track background tasks through completion. A worker starting successfully
-does not establish that its deliverable is complete. If an approved role
-is unavailable, return to the roster before replacing it.
-
-[Skills and discovery](https://cursor.com/docs/context/skills) ·
-[Subagent configuration](https://cursor.com/docs/context/subagents)
+[Cursor subagents](https://cursor.com/docs/context/subagents) ·
+[Agents Window subagents](https://docs.grok.com/build/agents-window/subagents)

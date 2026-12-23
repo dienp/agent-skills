@@ -1,5 +1,14 @@
 # Changelog
 
+## Unreleased
+
+- Compare solo, two-person and larger plans against the whole task's token needs. Give the lead substantive work and explain each additional role.
+- Assign one owner per check, reuse valid evidence and inspect targeted outputs while preserving independent verification.
+- Check which models the session can assign before comparing costs. Account for repeated context and the full team's budget.
+- Separate team size from available slots and start dependent work as soon as its inputs are verified.
+- Clarify that a reply combining approval with a roster change requires a revised proposal.
+- Shorten the shared instructions and all four client guides. Add cases for routing, scheduling and budget conflicts.
+
 ## 1.2.0 · 2026-12-22
 
 - Made the cheapest capable model the default for each assignable role across all supported clients.

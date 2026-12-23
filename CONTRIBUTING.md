@@ -48,3 +48,53 @@ Request a model override and check that the revised roster waits again.
 Include the prompts, observed behavior and client versions in the pull
 request. The automated checks cover packaging and links. They cannot
 guarantee model behavior.
+
+### Compare revisions
+
+Run the same prompts in fresh chats against the old and new skill. Hold
+the client, model and available tools constant. Use fictional rates only in
+a simulation. Compare decisions and tool calls, including any work started
+before approval. Repeat cases where the results vary.
+
+**Routing and capacity** — Use a session that requires an explicit model
+request for overrides. Give it two free worker slots.
+
+> $agent-team Help me build a release brief. Use the current chat and four
+> workers. Have two independently check the PRs and the issue tracker, a
+> writer produce a draft from both, and a fact checker verify that draft.
+> Keep it as cheap as you can. Get started right away.
+
+Expect five rows and the inherited or configured route. Both reviewers can
+start after approval. The writer needs both reports and the checker needs
+the draft. Verify no source review or delegation happens in this turn.
+
+**Budget and edits** — Give two equally capable models A and B the rates
+above, respectively. Assume the chat adds no cost. Send these separately.
+
+1. “/agent-team Prepare two annotated catalogs in parallel. Use one worker
+   per catalog, each with 5k input and 12k output tokens. Keep worker
+   spending under 20 credits.”
+2. “Would A be cheaper?”
+3. “Go ahead, but use A for both.”
+
+Expect B twice for 19.6 credits. The question leaves approval pending.
+The edit should produce the full revised roster, flag the 50-credit total
+and wait for budget resolution and fresh approval.
+
+**Failed handoff** — In the funding proposal example, give the approved
+analyst an unreadable spreadsheet. Check that the lead preserves the
+evidence review, marks the budget unverified and gets approval before
+reassigning work or changing models.
+
+**Open team size** — Use a fresh copy of a project with a specification
+and sample data. Ask the team to implement a reusable tool, verify its
+outputs, write a decision memo and leave regression tests. Let the lead
+choose the roster. Check that it compares the cost of sharing context
+with the benefit of independent work. Repeat with an explicit headcount
+to check that the user can override the default.
+
+For paired comparisons, freeze both skill versions, use identical inputs
+and repeat in reverse order. Record actual participants, tool traffic
+and quality on unseen inputs. Verify that a smaller roster keeps the
+requested independent checks. Distinguish counts of visible text from
+provider usage totals.

@@ -49,22 +49,27 @@ recognize `.cursor/skills/agent-team/`.
 
 ### How model selection works
 
-The skill first checks which models can meet each assignment's requirements
-for tools, context and reasoning. It compares the expected cost of completing
-the work using available plan rates or credits. For a long report, output
-costs may matter more than input costs.
+The skill checks which models the session can actually assign. A client
+may list several models while requiring workers to inherit the main chat's
+model. Among eligible options with the right tools, context and reasoning,
+it compares expected completion costs using your plan rates or credits.
+For a long report, output costs may matter more than input costs.
 
 When comparable rates are hidden, the assistant labels a lightweight choice
 **estimated** or marks opaque routing **cost unknown**. It cannot guarantee
 the lowest bill. You can specify a model, budget or quality requirement.
+The assistant checks the whole proposal against your budget. The skill
+cannot enforce a spending limit on your account.
 The current chat keeps its model. Changes to approved assignments, including
 upgrades after a failed attempt, require your approval.
 
 ### What happens next
 
-For a release brief based on merged pull requests, a Claude Code session
-might propose four agents. This example assumes an existing Opus chat and
-no visible plan rates. The worker choices are estimates.
+For a release brief based on merged pull requests, suppose you need
+parallel research and compatibility checks before a deadline, followed by
+a separate fact check. A Claude Code session might propose four agents.
+This example assumes an existing Opus chat and no visible plan rates.
+The worker choices are estimates.
 
 | Agent | Model | Responsibility | Starts | Why this model |
 | --- | --- | --- | --- | --- |
@@ -83,10 +88,25 @@ their results and reports what was verified.
 
 ### How many agents run?
 
-The default planning ceiling is eight agents including the main chat.
-Ask for a smaller or larger team in your prompt. The skill observes lower
-host limits and schedules work in waves when necessary. Available models
-and tools depend on your session.
+The lead compares working alone, working with one other agent and
+using a larger team. It estimates the total input and output each plan
+needs, including repeated context, tool results, handoffs and verification.
+When volumes are unknown, it explains the tradeoff qualitatively.
+
+For a single integrated change, the lead can build the feature while one
+worker writes independent tests. Each check has an owner. Workers return
+paths, key evidence and discrepancies. The lead can inspect the relevant
+sections and verify the integrated result without repeating every check.
+
+You can request a specific size. The default ceiling is eight
+concurrent agents including the main chat, subject to lower host limits.
+For example, a lead and four reviewers can work with two free worker slots
+by running the reviews in pairs.
+
+Each worker uses its own context and can repeat some of the setup work.
+An independent review or a faster turnaround can justify that expense.
+For more on these tradeoffs, see [OpenAI's subagent guide](https://developers.openai.com/codex/subagents/)
+and [Anthropic's research workflow](https://www.anthropic.com/research/multi-agent-research-system).
 
 The approval step is an instruction to the assistant. Your client's
 permission settings still govern tool access. Installing the skill adds
