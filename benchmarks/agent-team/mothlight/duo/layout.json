@@ -1,0 +1,1152 @@
+{
+  "primary": {
+    "360": {
+      "width": 360,
+      "height": 640,
+      "errors": [],
+      "mode": "choice",
+      "choices": [
+        "Sun Needle",
+        "Windstep",
+        "Dewheart"
+      ],
+      "calls": [
+        {
+          "text": "LEVEL  2",
+          "box": [
+            148.7,
+            108.1,
+            209.8,
+            115.9
+          ]
+        },
+        {
+          "text": "Choose a blessing",
+          "box": [
+            84.4,
+            126.7,
+            277.1,
+            149.5
+          ]
+        },
+        {
+          "text": "Sun Needle",
+          "box": [
+            170.7,
+            199.4,
+            256.4,
+            212
+          ]
+        },
+        {
+          "text": "Bolts hit 45% harder and pierce",
+          "box": [
+            126.4,
+            229.4,
+            309.9,
+            242
+          ]
+        },
+        {
+          "text": "one extra foe.",
+          "box": [
+            177.5,
+            245.4,
+            257.6,
+            255
+          ]
+        },
+        {
+          "text": "1",
+          "box": [
+            316.4,
+            200.5,
+            322.4,
+            208.3
+          ]
+        },
+        {
+          "text": "Windstep",
+          "box": [
+            176.5,
+            314,
+            249.8,
+            330.2
+          ]
+        },
+        {
+          "text": "Fly 18% faster. Dash cooldown is",
+          "box": [
+            121.3,
+            344,
+            315.1,
+            356.6
+          ]
+        },
+        {
+          "text": "20% shorter.",
+          "box": [
+            181.5,
+            360,
+            254.3,
+            369.6
+          ]
+        },
+        {
+          "text": "2",
+          "box": [
+            315.8,
+            315.1,
+            321.8,
+            322.9
+          ]
+        },
+        {
+          "text": "Dewheart",
+          "box": [
+            175.9,
+            428.6,
+            250.9,
+            441.2
+          ]
+        },
+        {
+          "text": "Gain one maximum heart and",
+          "box": [
+            131.6,
+            458.6,
+            304.1,
+            468.2
+          ]
+        },
+        {
+          "text": "heal two hearts.",
+          "box": [
+            171.9,
+            474.6,
+            263.8,
+            484.2
+          ]
+        },
+        {
+          "text": "3",
+          "box": [
+            315.8,
+            429.7,
+            321.8,
+            437.5
+          ]
+        },
+        {
+          "text": "Tap to choose",
+          "box": [
+            137.8,
+            532.7,
+            221.8,
+            544.1
+          ]
+        }
+      ],
+      "outside": [],
+      "overlaps": []
+    },
+    "390": {
+      "width": 390,
+      "height": 844,
+      "errors": [],
+      "mode": "choice",
+      "choices": [
+        "Sun Needle",
+        "Windstep",
+        "Dewheart"
+      ],
+      "calls": [
+        {
+          "text": "LEVEL  2",
+          "box": [
+            161.1,
+            198.5,
+            227.2,
+            207
+          ]
+        },
+        {
+          "text": "Choose a blessing",
+          "box": [
+            91.5,
+            218.6,
+            300.2,
+            243.3
+          ]
+        },
+        {
+          "text": "Sun Needle",
+          "box": [
+            184.9,
+            297.4,
+            277.8,
+            311
+          ]
+        },
+        {
+          "text": "Bolts hit 45% harder and pierce",
+          "box": [
+            137,
+            329.9,
+            335.7,
+            343.5
+          ]
+        },
+        {
+          "text": "one extra foe.",
+          "box": [
+            192.3,
+            347.2,
+            279.1,
+            357.6
+          ]
+        },
+        {
+          "text": "1",
+          "box": [
+            342.8,
+            298.6,
+            349.3,
+            307.1
+          ]
+        },
+        {
+          "text": "Windstep",
+          "box": [
+            191.2,
+            421.5,
+            270.6,
+            439.1
+          ]
+        },
+        {
+          "text": "Fly 18% faster. Dash cooldown is",
+          "box": [
+            131.4,
+            454,
+            341.4,
+            467.7
+          ]
+        },
+        {
+          "text": "20% shorter.",
+          "box": [
+            196.6,
+            471.3,
+            275.5,
+            481.7
+          ]
+        },
+        {
+          "text": "2",
+          "box": [
+            342.1,
+            422.8,
+            348.6,
+            431.2
+          ]
+        },
+        {
+          "text": "Dewheart",
+          "box": [
+            190.5,
+            545.7,
+            271.8,
+            559.3
+          ]
+        },
+        {
+          "text": "Gain one maximum heart and",
+          "box": [
+            142.5,
+            578.2,
+            329.5,
+            588.6
+          ]
+        },
+        {
+          "text": "heal two hearts.",
+          "box": [
+            186.2,
+            595.5,
+            285.8,
+            605.9
+          ]
+        },
+        {
+          "text": "3",
+          "box": [
+            342.1,
+            546.9,
+            348.6,
+            555.4
+          ]
+        },
+        {
+          "text": "Tap to choose",
+          "box": [
+            149.2,
+            658.4,
+            240.3,
+            670.8
+          ]
+        }
+      ],
+      "outside": [],
+      "overlaps": []
+    },
+    "844": {
+      "width": 844,
+      "height": 390,
+      "errors": [],
+      "mode": "choice",
+      "choices": [
+        "Sun Needle",
+        "Windstep",
+        "Dewheart"
+      ],
+      "calls": [
+        {
+          "text": "LEVEL  2",
+          "box": [
+            388.1,
+            43.7,
+            454.2,
+            52.2
+          ]
+        },
+        {
+          "text": "Choose a blessing",
+          "box": [
+            318.5,
+            63.8,
+            527.2,
+            88.5
+          ]
+        },
+        {
+          "text": "Sun Needle",
+          "box": [
+            186.8,
+            201,
+            270.5,
+            213.3
+          ]
+        },
+        {
+          "text": "Bolts hit 45% harder and",
+          "box": [
+            162.8,
+            237.2,
+            294.3,
+            245.6
+          ]
+        },
+        {
+          "text": "pierce one extra foe.",
+          "box": [
+            173.9,
+            251.8,
+            282.6,
+            262.8
+          ]
+        },
+        {
+          "text": "1",
+          "box": [
+            225.5,
+            285.2,
+            232,
+            293.6
+          ]
+        },
+        {
+          "text": "Windstep",
+          "box": [
+            386.1,
+            201,
+            457.3,
+            217.2
+          ]
+        },
+        {
+          "text": "Fly 18% faster. Dash",
+          "box": [
+            366.9,
+            237.2,
+            477.5,
+            248.2
+          ]
+        },
+        {
+          "text": "cooldown is 20% shorter.",
+          "box": [
+            354.8,
+            251.8,
+            488.4,
+            260.2
+          ]
+        },
+        {
+          "text": "2",
+          "box": [
+            418.6,
+            285.2,
+            425.1,
+            293.6
+          ]
+        },
+        {
+          "text": "Dewheart",
+          "box": [
+            579.2,
+            201,
+            652.3,
+            213.3
+          ]
+        },
+        {
+          "text": "Gain one maximum heart",
+          "box": [
+            547.9,
+            237.2,
+            684.1,
+            245.6
+          ]
+        },
+        {
+          "text": "and heal two hearts.",
+          "box": [
+            561.3,
+            251.8,
+            669.4,
+            260.2
+          ]
+        },
+        {
+          "text": "3",
+          "box": [
+            612.3,
+            285.2,
+            618.8,
+            293.6
+          ]
+        },
+        {
+          "text": "Tap to choose",
+          "box": [
+            385,
+            331.9,
+            458.7,
+            341.7
+          ]
+        }
+      ],
+      "outside": [],
+      "overlaps": []
+    },
+    "1280": {
+      "width": 1280,
+      "height": 720,
+      "errors": [],
+      "mode": "choice",
+      "choices": [
+        "Sun Needle",
+        "Windstep",
+        "Dewheart"
+      ],
+      "calls": [
+        {
+          "text": "LEVEL  2",
+          "box": [
+            577.4,
+            80.7,
+            699.5,
+            96.3
+          ]
+        },
+        {
+          "text": "Choose a blessing",
+          "box": [
+            448.9,
+            117.7,
+            834.1,
+            163.3
+          ]
+        },
+        {
+          "text": "Sun Needle",
+          "box": [
+            205.7,
+            371.1,
+            360.3,
+            393.9
+          ]
+        },
+        {
+          "text": "Bolts hit 45% harder and",
+          "box": [
+            161.4,
+            437.8,
+            404.2,
+            453.4
+          ]
+        },
+        {
+          "text": "pierce one extra foe.",
+          "box": [
+            181.9,
+            464.8,
+            382.7,
+            485.2
+          ]
+        },
+        {
+          "text": "1",
+          "box": [
+            277.3,
+            526.5,
+            289.3,
+            542.1
+          ]
+        },
+        {
+          "text": "Windstep",
+          "box": [
+            573.7,
+            371.1,
+            705.1,
+            401.1
+          ]
+        },
+        {
+          "text": "Fly 18% faster. Dash",
+          "box": [
+            538.3,
+            437.8,
+            742.5,
+            458.2
+          ]
+        },
+        {
+          "text": "cooldown is 20% shorter.",
+          "box": [
+            516,
+            464.8,
+            762.6,
+            480.4
+          ]
+        },
+        {
+          "text": "2",
+          "box": [
+            633.7,
+            526.5,
+            645.7,
+            542.1
+          ]
+        },
+        {
+          "text": "Dewheart",
+          "box": [
+            930.1,
+            371.1,
+            1065.1,
+            393.9
+          ]
+        },
+        {
+          "text": "Gain one maximum heart",
+          "box": [
+            872.3,
+            437.8,
+            1123.9,
+            453.4
+          ]
+        },
+        {
+          "text": "and heal two hearts.",
+          "box": [
+            897.1,
+            464.8,
+            1096.7,
+            480.4
+          ]
+        },
+        {
+          "text": "3",
+          "box": [
+            991.3,
+            526.5,
+            1003.3,
+            542.1
+          ]
+        },
+        {
+          "text": "Press 1, 2 or 3 to choose",
+          "box": [
+            521,
+            612.8,
+            759.6,
+            630.8
+          ]
+        }
+      ],
+      "outside": [],
+      "overlaps": []
+    }
+  },
+  "reverse": {
+    "360": {
+      "width": 360,
+      "height": 640,
+      "errors": [],
+      "mode": "choice",
+      "choices": [
+        "Twin Lantern",
+        "Amber Heart",
+        "Quickwing"
+      ],
+      "calls": [
+        {
+          "text": "L E V E L   2",
+          "box": [
+            146.1,
+            113.2,
+            214.3,
+            121.8
+          ]
+        },
+        {
+          "text": "Choose a power",
+          "box": [
+            75.3,
+            136.5,
+            285.7,
+            165
+          ]
+        },
+        {
+          "text": "Twin Lantern",
+          "box": [
+            162.5,
+            226.1,
+            275.8,
+            239.6
+          ]
+        },
+        {
+          "text": "Fire an extra bolt with each",
+          "box": [
+            138.7,
+            249.9,
+            299.9,
+            259.2
+          ]
+        },
+        {
+          "text": "volley",
+          "box": [
+            201.9,
+            266.3,
+            236.8,
+            278.4
+          ]
+        },
+        {
+          "text": "1",
+          "box": [
+            32,
+            213.4,
+            38.4,
+            222.7
+          ]
+        },
+        {
+          "text": "Amber Heart",
+          "box": [
+            163.9,
+            327.1,
+            274.3,
+            340.7
+          ]
+        },
+        {
+          "text": "+1 max heart and heal 2 hearts",
+          "box": [
+            125.4,
+            359.1,
+            312.5,
+            368.4
+          ]
+        },
+        {
+          "text": "2",
+          "box": [
+            31.3,
+            314.4,
+            38.4,
+            323.7
+          ]
+        },
+        {
+          "text": "Quickwing",
+          "box": [
+            175,
+            428.2,
+            264.3,
+            446
+          ]
+        },
+        {
+          "text": "Fire 22% faster",
+          "box": [
+            174,
+            460.2,
+            265.4,
+            469.4
+          ]
+        },
+        {
+          "text": "3",
+          "box": [
+            31.3,
+            415.5,
+            38.4,
+            424.7
+          ]
+        },
+        {
+          "text": "Tap a power  ·  Press 1, 2 or 3",
+          "box": [
+            90.4,
+            528.2,
+            269.6,
+            540.3
+          ]
+        }
+      ],
+      "outside": [],
+      "overlaps": []
+    },
+    "390": {
+      "width": 390,
+      "height": 844,
+      "errors": [],
+      "mode": "choice",
+      "choices": [
+        "Twin Lantern",
+        "Amber Heart",
+        "Quickwing"
+      ],
+      "calls": [
+        {
+          "text": "L E V E L   2",
+          "box": [
+            158.3,
+            198,
+            232.1,
+            207.2
+          ]
+        },
+        {
+          "text": "Choose a power",
+          "box": [
+            81.6,
+            223.2,
+            309.5,
+            254.1
+          ]
+        },
+        {
+          "text": "Twin Lantern",
+          "box": [
+            176,
+            320.3,
+            298.8,
+            334.9
+          ]
+        },
+        {
+          "text": "Fire an extra bolt with each",
+          "box": [
+            150.3,
+            346.1,
+            324.9,
+            356.1
+          ]
+        },
+        {
+          "text": "volley",
+          "box": [
+            218.7,
+            363.8,
+            256.5,
+            376.9
+          ]
+        },
+        {
+          "text": "1",
+          "box": [
+            34.7,
+            306.5,
+            41.6,
+            316.6
+          ]
+        },
+        {
+          "text": "Amber Heart",
+          "box": [
+            177.6,
+            429.7,
+            297.2,
+            444.4
+          ]
+        },
+        {
+          "text": "+1 max heart and heal 2 hearts",
+          "box": [
+            135.8,
+            464.4,
+            338.6,
+            474.4
+          ]
+        },
+        {
+          "text": "2",
+          "box": [
+            33.9,
+            416,
+            41.6,
+            426
+          ]
+        },
+        {
+          "text": "Quickwing",
+          "box": [
+            189.6,
+            539.2,
+            286.3,
+            558.5
+          ]
+        },
+        {
+          "text": "Fire 22% faster",
+          "box": [
+            188.5,
+            573.8,
+            287.6,
+            583.9
+          ]
+        },
+        {
+          "text": "3",
+          "box": [
+            33.9,
+            525.4,
+            41.6,
+            535.4
+          ]
+        },
+        {
+          "text": "Tap a power  ·  Press 1, 2 or 3",
+          "box": [
+            98,
+            647.6,
+            292,
+            660.7
+          ]
+        }
+      ],
+      "outside": [],
+      "overlaps": []
+    },
+    "844": {
+      "width": 844,
+      "height": 390,
+      "errors": [],
+      "mode": "choice",
+      "choices": [
+        "Twin Lantern",
+        "Amber Heart",
+        "Quickwing"
+      ],
+      "calls": [
+        {
+          "text": "L E V E L   2",
+          "box": [
+            385.1,
+            37.1,
+            459.4,
+            46.4
+          ]
+        },
+        {
+          "text": "Choose a power",
+          "box": [
+            307.9,
+            62.5,
+            537.2,
+            93.5
+          ]
+        },
+        {
+          "text": "Twin Lantern",
+          "box": [
+            161.7,
+            234.1,
+            276.1,
+            248.1
+          ]
+        },
+        {
+          "text": "Fire an extra bolt with",
+          "box": [
+            152.9,
+            268.4,
+            284.8,
+            278.5
+          ]
+        },
+        {
+          "text": "each volley",
+          "box": [
+            183.9,
+            285.5,
+            253.8,
+            298.7
+          ]
+        },
+        {
+          "text": "1",
+          "box": [
+            137.4,
+            136.6,
+            144.4,
+            146.7
+          ]
+        },
+        {
+          "text": "Amber Heart",
+          "box": [
+            366.3,
+            234.1,
+            478.2,
+            248.1
+          ]
+        },
+        {
+          "text": "+1 max heart and heal 2",
+          "box": [
+            346.5,
+            268.4,
+            497.4,
+            278.5
+          ]
+        },
+        {
+          "text": "hearts",
+          "box": [
+            403.4,
+            285.5,
+            441.4,
+            295.6
+          ]
+        },
+        {
+          "text": "2",
+          "box": [
+            339.8,
+            136.6,
+            347.6,
+            146.7
+          ]
+        },
+        {
+          "text": "Quickwing",
+          "box": [
+            580.7,
+            234.1,
+            670.8,
+            252
+          ]
+        },
+        {
+          "text": "Fire 22% faster",
+          "box": [
+            578.6,
+            276.9,
+            672.5,
+            287
+          ]
+        },
+        {
+          "text": "3",
+          "box": [
+            543,
+            136.6,
+            550.7,
+            146.7
+          ]
+        },
+        {
+          "text": "Tap a power  ·  Press 1, 2 or 3",
+          "box": [
+            324.4,
+            354.5,
+            519.6,
+            367.7
+          ]
+        }
+      ],
+      "outside": [],
+      "overlaps": []
+    },
+    "1280": {
+      "width": 1280,
+      "height": 720,
+      "errors": [],
+      "mode": "choice",
+      "choices": [
+        "Twin Lantern",
+        "Amber Heart",
+        "Quickwing"
+      ],
+      "calls": [
+        {
+          "text": "L E V E L   2",
+          "box": [
+            581.9,
+            111.6,
+            698.8,
+            126.2
+          ]
+        },
+        {
+          "text": "Choose a power",
+          "box": [
+            460.5,
+            151.5,
+            821.3,
+            200.3
+          ]
+        },
+        {
+          "text": "Twin Lantern",
+          "box": [
+            230.4,
+            421.6,
+            410.4,
+            443.5
+          ]
+        },
+        {
+          "text": "Fire an extra bolt with",
+          "box": [
+            216.6,
+            475.5,
+            424.1,
+            491.4
+          ]
+        },
+        {
+          "text": "each volley",
+          "box": [
+            265.4,
+            502.4,
+            375.3,
+            523.1
+          ]
+        },
+        {
+          "text": "1",
+          "box": [
+            192.3,
+            268.1,
+            203.2,
+            284
+          ]
+        },
+        {
+          "text": "Amber Heart",
+          "box": [
+            552.3,
+            421.6,
+            728.5,
+            443.5
+          ]
+        },
+        {
+          "text": "+1 max heart and heal 2",
+          "box": [
+            521.3,
+            475.5,
+            758.7,
+            491.4
+          ]
+        },
+        {
+          "text": "hearts",
+          "box": [
+            610.7,
+            502.4,
+            670.5,
+            518.2
+          ]
+        },
+        {
+          "text": "2",
+          "box": [
+            510.7,
+            268.1,
+            522.9,
+            284
+          ]
+        },
+        {
+          "text": "Quickwing",
+          "box": [
+            889.7,
+            421.6,
+            1031.4,
+            449.6
+          ]
+        },
+        {
+          "text": "Fire 22% faster",
+          "box": [
+            886.4,
+            488.9,
+            1034.1,
+            504.8
+          ]
+        },
+        {
+          "text": "3",
+          "box": [
+            830.3,
+            268.1,
+            842.5,
+            284
+          ]
+        },
+        {
+          "text": "Tap a power  ·  Press 1, 2 or 3",
+          "box": [
+            486.4,
+            610.9,
+            793.6,
+            631.7
+          ]
+        }
+      ],
+      "outside": [],
+      "overlaps": []
+    }
+  }
+}

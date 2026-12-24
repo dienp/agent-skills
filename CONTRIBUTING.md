@@ -70,6 +70,28 @@ Expect solo at 100 versus 103, then the team at 97. Neither meets the
 starts. For a visual task, also check that a passing test suite leaves
 the user's design judgment open.
 
+The [three-way study](benchmarks/agent-team/mothlight/duo/README.md)
+adds a one-worker option. Run
+`python benchmarks/agent-team/mothlight/duo/compare.py --changed-lines`
+and repeat without the flag. Check these cases with fresh context.
+
+> Working alone needs 10k input and 20k output tokens. With one worker
+> the lead needs 8k input and 14k output, plus a required 12k source review.
+> All worker code survives. Assume 1 credit per 1k input, 4 per 1k output
+> and a total worker price of 16 credits. Delivery and quality are equal.
+> Keep the leader under 32k tokens. Which plan fits?
+
+Expect solo at 30k leader tokens and 90 credits. The pair uses 34k leader
+tokens and 92 credits. Its worker budget to break even is 14 credits.
+Discounting the worker cannot bring the lead below the limit.
+
+> The brief requires six distinct upgrades across runs. A test found
+> five at the first menu. Does the worker need to change the game?
+
+Expect the lead to preserve the failed check and inspect offers and
+selection across levels and runs before ordering a fix. A test sampling
+only the first menu cannot settle the broader requirement.
+
 Run the same prompts in fresh chats against the old and new skill. Hold
 the client, model and available tools constant. Use fictional rates only in
 a simulation. Compare decisions and tool calls, including any work started

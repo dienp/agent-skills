@@ -103,7 +103,11 @@ The lead compares working alone, pairing with one worker and using a
 larger team. It also considers different ways to divide the same work.
 It estimates input and output for the lead and whole team separately.
 A leader token limit includes both by default. When volumes are unknown,
-the lead explains the tradeoff qualitatively.
+the lead explains the tradeoff qualitatively. Even a worker's unchanged
+code can take time and tokens to review. The lead budgets for those reads
+and identifies a check for each handoff. When prices are available, the
+difference between solo cost and the lead's remaining cost is the budget
+for delegation to break even.
 
 For a single integrated change, the lead can build the feature while one
 worker writes independent tests against a stable interface. The plan
@@ -139,7 +143,7 @@ and [Grok Build Terminal UI](skills/agent-team/references/grok-build.md).
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for validation and example prompts.
 The [skill revision benchmark](benchmarks/agent-team/README.md)
-and [Mothlight game comparison](benchmarks/agent-team/mothlight/README.md)
+and [three-way Mothlight game comparison](benchmarks/agent-team/mothlight/duo/README.md)
 include results and local scoring scripts.
 Changes are recorded in the [changelog](CHANGELOG.md).
 

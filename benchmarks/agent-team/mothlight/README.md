@@ -22,6 +22,10 @@ reduction in elapsed time.
   decides which game looks, feels and plays best. No preference
   has been assumed.
 
+The [three-way comparison](duo/README.md) adds two Astra + Sol games
+and reuses all four games below. It includes per-build timings, leader
+reads, quality checks and a calculator for your own prices.
+
 ## Delivery results
 
 Each time covers work through the last submitted build. Tokens count text

@@ -1,0 +1,2707 @@
+{
+  "format": 1,
+  "task_sha256": "cac17b117a6df44d295ffb0aafe3799054fd0770813bd65a9eb012837f61f806",
+  "effort": "high",
+  "tokenizer": "js-tiktoken 1.0.21 o200k_base",
+  "baseline_commit": "4e03c0abbc9905c265b6337e3201c4ef73c3a8e3",
+  "baseline_sha256": "99ff75810c1a84368ca815587b6c273122c5306f8fa62e786a699efe8d0ea052",
+  "common_files": {
+    "task.md": "cac17b117a6df44d295ffb0aafe3799054fd0770813bd65a9eb012837f61f806",
+    "instructions.md": "9d932aa2eae755656a91e31bdb4088e75d24326aa9e25403684680389133ba45",
+    "team/sol.md": "97c8e8ce56f1d3c590fea9a9fbb7bd5222606f14c4b78434b489a1f480a90454",
+    "standard/index.html": "4b2ddd030ba4545ad5615d88a557c424ff57c44c8c4da7089f8663422fdba330",
+    "standard/fx.js": "154a5c1204bc8bd25d50c6e76b3151b5f6847c2aa5fc9e2928c80ece60f2d8ea",
+    "public.cjs": "507af6f97802b1fc2c98acbfe237bc2b6890a5b9ca3292d3aa0d228a314db69c",
+    "local.cjs": "da5b8ad158a22dd769df8d040458e26159a253251a7936b4e8b84ca2550d56f1",
+    "judge.cjs": "2d3b9392afe4801c5812cf42aea43f850734c0e49905f9b1d24df534ff1613cc",
+    "extended.cjs": "5f215948439b3071e5be19f439744e07bf7614841531a96bf6715d4cd66973dc",
+    "play.cjs": "17618172978def2e36847606c178e00e4ba4ee453a8d01b93b7123eec2d960f6",
+    "layout.cjs": "1dd3c143a3bd4d99b7b7af7d29287572b92b7297ffcc82766e25236c57df86ed"
+  },
+  "runs": [
+    {
+      "slot": "primary",
+      "arm": "duo",
+      "phases": [
+        {
+          "name": "build",
+          "seconds": 679.158,
+          "participants": [
+            {
+              "role": "lead",
+              "model": "gpt-6.3-astra",
+              "input": 21943,
+              "output": 18911,
+              "events": [
+                {
+                  "cmd": "intro",
+                  "offset": 0,
+                  "end": 0.001,
+                  "in": 1847,
+                  "out": 2
+                },
+                {
+                  "cmd": "brief",
+                  "offset": 23.229,
+                  "end": 23.231,
+                  "in": 10,
+                  "out": 581
+                },
+                {
+                  "cmd": "status",
+                  "offset": 29.734,
+                  "end": 29.734,
+                  "in": 21,
+                  "out": 2,
+                  "statusId": "e8909737c1f3b840"
+                },
+                {
+                  "cmd": "read",
+                  "offset": 48.308,
+                  "end": 48.308,
+                  "in": 3,
+                  "out": 4,
+                  "args": [
+                    "index.html"
+                  ]
+                },
+                {
+                  "cmd": "put",
+                  "offset": 211.029,
+                  "end": 211.031,
+                  "in": 8,
+                  "out": 7337,
+                  "args": [
+                    "art.js"
+                  ]
+                },
+                {
+                  "cmd": "read",
+                  "offset": 214.178,
+                  "end": 214.178,
+                  "in": 150,
+                  "out": 8,
+                  "args": [
+                    "art.js",
+                    "1",
+                    "7"
+                  ]
+                },
+                {
+                  "cmd": "lint",
+                  "offset": 214.417,
+                  "end": 214.689,
+                  "in": 2,
+                  "out": 2
+                },
+                {
+                  "cmd": "status",
+                  "offset": 214.932,
+                  "end": 214.932,
+                  "in": 22,
+                  "out": 2,
+                  "statusId": "f5f0762be52b9b11"
+                },
+                {
+                  "cmd": "read",
+                  "offset": 219.18,
+                  "end": 219.18,
+                  "in": 374,
+                  "out": 8,
+                  "args": [
+                    "art.js",
+                    "175",
+                    "197"
+                  ]
+                },
+                {
+                  "cmd": "read",
+                  "offset": 222.353,
+                  "end": 222.353,
+                  "in": 1037,
+                  "out": 8,
+                  "args": [
+                    "art.js",
+                    "210",
+                    "235"
+                  ]
+                },
+                {
+                  "cmd": "read",
+                  "offset": 222.617,
+                  "end": 222.617,
+                  "in": 1220,
+                  "out": 8,
+                  "args": [
+                    "art.js",
+                    "315",
+                    "380"
+                  ]
+                },
+                {
+                  "cmd": "status",
+                  "offset": 290.273,
+                  "end": 290.273,
+                  "in": 22,
+                  "out": 2,
+                  "statusId": "f5f0762be52b9b11"
+                },
+                {
+                  "cmd": "read",
+                  "offset": 293.753,
+                  "end": 293.753,
+                  "in": 144,
+                  "out": 8,
+                  "args": [
+                    "art.js",
+                    "378",
+                    "390"
+                  ]
+                },
+                {
+                  "cmd": "put",
+                  "offset": 341.57,
+                  "end": 341.571,
+                  "in": 8,
+                  "out": 5343,
+                  "args": [
+                    "ui.js"
+                  ]
+                },
+                {
+                  "cmd": "status",
+                  "offset": 341.835,
+                  "end": 341.835,
+                  "in": 23,
+                  "out": 2,
+                  "statusId": "21d1d3f28728f82b"
+                },
+                {
+                  "cmd": "put",
+                  "offset": 357.657,
+                  "end": 357.659,
+                  "in": 8,
+                  "out": 563,
+                  "args": [
+                    "main.js"
+                  ]
+                },
+                {
+                  "cmd": "lint",
+                  "offset": 358.022,
+                  "end": 358.342,
+                  "in": 2,
+                  "out": 2
+                },
+                {
+                  "cmd": "status",
+                  "offset": 358.597,
+                  "end": 358.597,
+                  "in": 24,
+                  "out": 2,
+                  "statusId": "cdd392a56edba3ca"
+                },
+                {
+                  "cmd": "shot",
+                  "offset": 358.881,
+                  "end": 361.253,
+                  "in": 67,
+                  "out": 8,
+                  "args": [
+                    "title",
+                    "1280",
+                    "720"
+                  ]
+                },
+                {
+                  "cmd": "status",
+                  "offset": 363.63,
+                  "end": 363.63,
+                  "in": 25,
+                  "out": 2,
+                  "statusId": "331656686e8c0187"
+                },
+                {
+                  "cmd": "check",
+                  "offset": 365.693,
+                  "end": 372.134,
+                  "in": 337,
+                  "out": 7,
+                  "args": [
+                    "1280",
+                    "720"
+                  ]
+                },
+                {
+                  "cmd": "check",
+                  "offset": 385.608,
+                  "end": 389.524,
+                  "in": 331,
+                  "out": 6,
+                  "args": [
+                    "360",
+                    "640"
+                  ]
+                },
+                {
+                  "cmd": "read",
+                  "offset": 394.565,
+                  "end": 394.565,
+                  "in": 1555,
+                  "out": 8,
+                  "args": [
+                    "core.js",
+                    "1",
+                    "115"
+                  ]
+                },
+                {
+                  "cmd": "shot",
+                  "offset": 405.548,
+                  "end": 409.888,
+                  "in": 24,
+                  "out": 7,
+                  "args": [
+                    "real",
+                    "844",
+                    "390"
+                  ]
+                },
+                {
+                  "cmd": "shot",
+                  "offset": 410.134,
+                  "end": 411.961,
+                  "in": 23,
+                  "out": 7,
+                  "args": [
+                    "title",
+                    "844",
+                    "390"
+                  ]
+                },
+                {
+                  "cmd": "status",
+                  "offset": 415.505,
+                  "end": 415.505,
+                  "in": 25,
+                  "out": 2,
+                  "statusId": "331656686e8c0187"
+                },
+                {
+                  "cmd": "read",
+                  "offset": 420.361,
+                  "end": 420.361,
+                  "in": 1942,
+                  "out": 8,
+                  "args": [
+                    "core.js",
+                    "235",
+                    "382"
+                  ]
+                },
+                {
+                  "cmd": "status",
+                  "offset": 426.971,
+                  "end": 426.971,
+                  "in": 25,
+                  "out": 2,
+                  "statusId": "331656686e8c0187"
+                },
+                {
+                  "cmd": "patch",
+                  "offset": 444.324,
+                  "end": 444.325,
+                  "in": 8,
+                  "out": 645,
+                  "args": [
+                    "art.js"
+                  ]
+                },
+                {
+                  "cmd": "patch",
+                  "offset": 465.192,
+                  "end": 465.192,
+                  "in": 8,
+                  "out": 825,
+                  "args": [
+                    "ui.js"
+                  ]
+                },
+                {
+                  "cmd": "status",
+                  "offset": 465.426,
+                  "end": 465.426,
+                  "in": 25,
+                  "out": 2,
+                  "statusId": "9106e8b28ba44b69"
+                },
+                {
+                  "cmd": "patch",
+                  "offset": 469.676,
+                  "end": 469.677,
+                  "in": 8,
+                  "out": 43,
+                  "args": [
+                    "main.js"
+                  ]
+                },
+                {
+                  "cmd": "check",
+                  "offset": 469.954,
+                  "end": 477.935,
+                  "in": 337,
+                  "out": 7,
+                  "args": [
+                    "1280",
+                    "720"
+                  ]
+                },
+                {
+                  "cmd": "status",
+                  "offset": 482.287,
+                  "end": 482.287,
+                  "in": 25,
+                  "out": 2,
+                  "statusId": "3365e228f9c77878"
+                },
+                {
+                  "cmd": "read",
+                  "offset": 491.194,
+                  "end": 491.194,
+                  "in": 2824,
+                  "out": 8,
+                  "args": [
+                    "core.js",
+                    "480",
+                    "684"
+                  ]
+                },
+                {
+                  "cmd": "eval",
+                  "offset": 496.524,
+                  "end": 499.316,
+                  "in": 518,
+                  "out": 102
+                },
+                {
+                  "cmd": "status",
+                  "offset": 502.832,
+                  "end": 502.833,
+                  "in": 275,
+                  "out": 2,
+                  "statusId": "c499f15715400349",
+                  "reports": {
+                    "sol": 249
+                  }
+                },
+                {
+                  "cmd": "read",
+                  "offset": 503.114,
+                  "end": 503.115,
+                  "in": 1160,
+                  "out": 8,
+                  "args": [
+                    "core.js",
+                    "135",
+                    "242"
+                  ]
+                },
+                {
+                  "cmd": "read",
+                  "offset": 503.503,
+                  "end": 503.503,
+                  "in": 1230,
+                  "out": 8,
+                  "args": [
+                    "core.js",
+                    "405",
+                    "490"
+                  ]
+                },
+                {
+                  "cmd": "read",
+                  "offset": 511.851,
+                  "end": 511.852,
+                  "in": 2398,
+                  "out": 8,
+                  "args": [
+                    "core.js",
+                    "694",
+                    "902"
+                  ]
+                },
+                {
+                  "cmd": "patch",
+                  "offset": 524.126,
+                  "end": 524.127,
+                  "in": 8,
+                  "out": 454,
+                  "args": [
+                    "core.js"
+                  ]
+                },
+                {
+                  "cmd": "eval",
+                  "offset": 534.21,
+                  "end": 538.214,
+                  "in": 477,
+                  "out": 305
+                },
+                {
+                  "cmd": "patch",
+                  "offset": 546.683,
+                  "end": 546.685,
+                  "in": 8,
+                  "out": 127,
+                  "args": [
+                    "core.js"
+                  ]
+                },
+                {
+                  "cmd": "eval",
+                  "offset": 546.928,
+                  "end": 549.738,
+                  "in": 452,
+                  "out": 305
+                },
+                {
+                  "cmd": "patch",
+                  "offset": 568.309,
+                  "end": 568.31,
+                  "in": 8,
+                  "out": 388,
+                  "args": [
+                    "art.js"
+                  ]
+                },
+                {
+                  "cmd": "patch",
+                  "offset": 568.609,
+                  "end": 568.61,
+                  "in": 8,
+                  "out": 308,
+                  "args": [
+                    "ui.js"
+                  ]
+                },
+                {
+                  "cmd": "lint",
+                  "offset": 568.952,
+                  "end": 569.154,
+                  "in": 2,
+                  "out": 2
+                },
+                {
+                  "cmd": "read",
+                  "offset": 572.202,
+                  "end": 572.203,
+                  "in": 441,
+                  "out": 8,
+                  "args": [
+                    "core.js",
+                    "904",
+                    "990"
+                  ]
+                },
+                {
+                  "cmd": "check",
+                  "offset": 572.458,
+                  "end": 576.175,
+                  "in": 331,
+                  "out": 6,
+                  "args": [
+                    "844",
+                    "390"
+                  ]
+                },
+                {
+                  "cmd": "shot",
+                  "offset": 580.549,
+                  "end": 582.2,
+                  "in": 23,
+                  "out": 7,
+                  "args": [
+                    "title",
+                    "360",
+                    "640"
+                  ]
+                },
+                {
+                  "cmd": "eval",
+                  "offset": 595.768,
+                  "end": 597.998,
+                  "in": 339,
+                  "out": 187
+                },
+                {
+                  "cmd": "eval",
+                  "offset": 606.646,
+                  "end": 609.333,
+                  "in": 268,
+                  "out": 165
+                },
+                {
+                  "cmd": "patch",
+                  "offset": 620.217,
+                  "end": 620.218,
+                  "in": 8,
+                  "out": 209,
+                  "args": [
+                    "main.js"
+                  ]
+                },
+                {
+                  "cmd": "patch",
+                  "offset": 620.473,
+                  "end": 620.474,
+                  "in": 8,
+                  "out": 55,
+                  "args": [
+                    "ui.js"
+                  ]
+                },
+                {
+                  "cmd": "lint",
+                  "offset": 620.732,
+                  "end": 620.959,
+                  "in": 2,
+                  "out": 2
+                },
+                {
+                  "cmd": "shot",
+                  "offset": 621.224,
+                  "end": 626.694,
+                  "in": 25,
+                  "out": 8,
+                  "args": [
+                    "real",
+                    "1280",
+                    "720"
+                  ]
+                },
+                {
+                  "cmd": "eval",
+                  "offset": 634.018,
+                  "end": 637.072,
+                  "in": 31,
+                  "out": 206
+                },
+                {
+                  "cmd": "patch",
+                  "offset": 647.845,
+                  "end": 647.845,
+                  "in": 8,
+                  "out": 76,
+                  "args": [
+                    "core.js"
+                  ]
+                },
+                {
+                  "cmd": "eval",
+                  "offset": 648.086,
+                  "end": 651.325,
+                  "in": 457,
+                  "out": 305
+                },
+                {
+                  "cmd": "check",
+                  "offset": 654.744,
+                  "end": 658.937,
+                  "in": 330,
+                  "out": 6,
+                  "args": [
+                    "360",
+                    "640"
+                  ]
+                },
+                {
+                  "cmd": "check",
+                  "offset": 659.191,
+                  "end": 664.696,
+                  "in": 336,
+                  "out": 7,
+                  "args": [
+                    "1280",
+                    "720"
+                  ]
+                },
+                {
+                  "cmd": "status",
+                  "offset": 668.786,
+                  "end": 668.787,
+                  "in": 275,
+                  "out": 2,
+                  "statusId": "1638130c972e3124",
+                  "reports": {
+                    "sol": 249
+                  }
+                },
+                {
+                  "cmd": "done",
+                  "offset": 679.157,
+                  "end": 679.158,
+                  "in": 3,
+                  "out": 172
+                }
+              ]
+            },
+            {
+              "role": "sol",
+              "model": "gpt-6.2-sol",
+              "input": 5931,
+              "output": 13942,
+              "events": [
+                {
+                  "cmd": "intro",
+                  "offset": 32.899,
+                  "end": 32.899,
+                  "in": 2264,
+                  "out": 2
+                },
+                {
+                  "cmd": "status",
+                  "offset": 140.651,
+                  "end": 140.651,
+                  "in": 21,
+                  "out": 2,
+                  "statusId": "e6ec9c6717c810a5"
+                },
+                {
+                  "cmd": "put",
+                  "offset": 362.057,
+                  "end": 362.059,
+                  "in": 8,
+                  "out": 10770,
+                  "args": [
+                    "core.js"
+                  ]
+                },
+                {
+                  "cmd": "lint",
+                  "offset": 381.753,
+                  "end": 381.796,
+                  "in": 2,
+                  "out": 2
+                },
+                {
+                  "cmd": "eval",
+                  "offset": 381.759,
+                  "end": 383.545,
+                  "in": 1232,
+                  "out": 717
+                },
+                {
+                  "cmd": "status",
+                  "offset": 401.071,
+                  "end": 401.072,
+                  "in": 25,
+                  "out": 2,
+                  "statusId": "331656686e8c0187"
+                },
+                {
+                  "cmd": "eval",
+                  "offset": 401.083,
+                  "end": 403.385,
+                  "in": 1248,
+                  "out": 471
+                },
+                {
+                  "cmd": "patch",
+                  "offset": 449.87,
+                  "end": 449.872,
+                  "in": 8,
+                  "out": 995,
+                  "args": [
+                    "core.js"
+                  ]
+                },
+                {
+                  "cmd": "lint",
+                  "offset": 471.338,
+                  "end": 471.549,
+                  "in": 2,
+                  "out": 2
+                },
+                {
+                  "cmd": "eval",
+                  "offset": 471.455,
+                  "end": 475.625,
+                  "in": 1118,
+                  "out": 728
+                },
+                {
+                  "cmd": "done",
+                  "offset": 493.782,
+                  "end": 493.782,
+                  "in": 3,
+                  "out": 251
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "files": {
+        "art.js": {
+          "bytes": 17522,
+          "sha256": "14335a3c502bbe2a3bbd5ec31cab3b0bd15352c72ccba86d9b35b29f272b1e57"
+        },
+        "core.js": {
+          "bytes": 30999,
+          "sha256": "599b11dc228410112d0b75ff15157feda03e07b0f979a4efabe655f22224c1de"
+        },
+        "fx.js": {
+          "bytes": 83276,
+          "sha256": "154a5c1204bc8bd25d50c6e76b3151b5f6847c2aa5fc9e2928c80ece60f2d8ea"
+        },
+        "index.html": {
+          "bytes": 877,
+          "sha256": "4b2ddd030ba4545ad5615d88a557c424ff57c44c8c4da7089f8663422fdba330"
+        },
+        "main.js": {
+          "bytes": 1998,
+          "sha256": "eef273d73cfd951645444455d3111c4655141831229839b078521777b8aa081e"
+        },
+        "ui.js": {
+          "bytes": 13556,
+          "sha256": "9372ce07878b1a78e1a3ce39576d1db7665f9f3c176ab75e9a14496109666860"
+        }
+      },
+      "first_files": {
+        "art.js": {
+          "bytes": 17522,
+          "sha256": "14335a3c502bbe2a3bbd5ec31cab3b0bd15352c72ccba86d9b35b29f272b1e57"
+        },
+        "core.js": {
+          "bytes": 30999,
+          "sha256": "599b11dc228410112d0b75ff15157feda03e07b0f979a4efabe655f22224c1de"
+        },
+        "fx.js": {
+          "bytes": 83276,
+          "sha256": "154a5c1204bc8bd25d50c6e76b3151b5f6847c2aa5fc9e2928c80ece60f2d8ea"
+        },
+        "index.html": {
+          "bytes": 877,
+          "sha256": "4b2ddd030ba4545ad5615d88a557c424ff57c44c8c4da7089f8663422fdba330"
+        },
+        "main.js": {
+          "bytes": 1998,
+          "sha256": "eef273d73cfd951645444455d3111c4655141831229839b078521777b8aa081e"
+        },
+        "ui.js": {
+          "bytes": 13556,
+          "sha256": "9372ce07878b1a78e1a3ce39576d1db7665f9f3c176ab75e9a14496109666860"
+        }
+      },
+      "quality": {
+        "first": {
+          "checks": {
+            "Title waits for input": true,
+            "Enter starts a healthy wave 1": true,
+            "Arrow and WASD steering": true,
+            "Player stays inside the arena": true,
+            "Dash moves in input direction and starts cooldown": true,
+            "Dash protects from a hit": true,
+            "Immediate second dash is blocked": true,
+            "Dash recharges": true,
+            "Ordinary damage and temporary immunity": true,
+            "Pause freezes the active simulation": true,
+            "Escape resumes play": true,
+            "Mute toggles both ways": true,
+            "Focus loss pauses": true,
+            "Choice stops the fight until selection": true,
+            "Three distinct options per offer": true,
+            "At least six named powers across seeds": false,
+            "All three number keys accept upgrades": true,
+            "Seed and inputs reproduce initial state": true,
+            "Boss encounter exposes health in wave 4": true,
+            "Damage leads to a stable loss": true,
+            "Retry resets run state": true,
+            "Nonzero best survives reload": true,
+            "Portrait and short landscape resize without overflow": true,
+            "Works with blocked storage": true,
+            "Tap starts on phone": true,
+            "Touch steering moves the player": true,
+            "A second finger dashes while steering": true,
+            "Phone mute is reversible": true,
+            "Tap pause and resume": true,
+            "Tap selects a power": true,
+            "Tap retry after loss": true,
+            "Normal mode hides QA": true,
+            "Real-time scene changes": true,
+            "Offline with no page errors": true,
+            "All three upgrades reachable by touch in portrait": true,
+            "All three upgrades reachable by touch in wide": true,
+            "Steering survives lifting the dash finger": true,
+            "Focus loss clears a held key": true,
+            "Rotation preserves a paused run": true,
+            "Rotated run resumes inside bounds": true
+          },
+          "frame_times_ms": {
+            "median": 16.7,
+            "p95": 33.3,
+            "sample": 45
+          },
+          "runs": [
+            {
+              "layout": "desktop",
+              "seed": 41,
+              "policy": "steer",
+              "end": "won",
+              "time": 102.84,
+              "waveTimes": {
+                "1": 0.02,
+                "2": 25.12,
+                "3": 50.15,
+                "4": 75.04
+              },
+              "levels": 9,
+              "dashes": 4,
+              "damageAt": [],
+              "score": 24340,
+              "best": 24340,
+              "maxHp": 6,
+              "maxDrops": 5,
+              "maxBullets": 20,
+              "bossDamage": 1960.2,
+              "lastBossHp": 19.8,
+              "moved": 27332.95,
+              "allValid": true,
+              "hasXp": true,
+              "retry": true,
+              "errors": [],
+              "kinds": 4
+            },
+            {
+              "layout": "desktop",
+              "seed": 307,
+              "policy": "steer",
+              "end": "lost",
+              "time": 110.21,
+              "waveTimes": {
+                "1": 0.02,
+                "2": 25.1,
+                "3": 50.02,
+                "4": 75.04
+              },
+              "levels": 8,
+              "dashes": 3,
+              "damageAt": [
+                89.12,
+                91.04,
+                96.8,
+                103.52,
+                106.88
+              ],
+              "score": 22190,
+              "best": 24340,
+              "maxHp": 6,
+              "maxDrops": 3,
+              "maxBullets": 19,
+              "bossDamage": 1974,
+              "lastBossHp": 6,
+              "moved": 31958.18,
+              "allValid": true,
+              "hasXp": true,
+              "retry": true,
+              "errors": [],
+              "kinds": 4
+            },
+            {
+              "layout": "desktop",
+              "seed": 991,
+              "policy": "steer",
+              "end": "won",
+              "time": 128.44,
+              "waveTimes": {
+                "1": 0.02,
+                "2": 25.07,
+                "3": 50.09,
+                "4": 75.05
+              },
+              "levels": 8,
+              "dashes": 9,
+              "damageAt": [
+                67.03,
+                89.13,
+                91.05,
+                100.01,
+                118.89,
+                122.25
+              ],
+              "score": 22825,
+              "best": 24340,
+              "maxHp": 7,
+              "maxDrops": 3,
+              "maxBullets": 41,
+              "bossDamage": 1968,
+              "lastBossHp": 12,
+              "moved": 37792.26,
+              "allValid": true,
+              "hasXp": true,
+              "retry": true,
+              "errors": [],
+              "kinds": 4
+            },
+            {
+              "layout": "desktop",
+              "seed": 0,
+              "policy": "stationary",
+              "end": "lost",
+              "time": 60.33,
+              "waveTimes": {
+                "1": 0.02,
+                "2": 25.16,
+                "3": 50.04
+              },
+              "levels": 6,
+              "dashes": 0,
+              "damageAt": [
+                28.52,
+                32.65,
+                40.17,
+                43.32,
+                47.8,
+                54.9
+              ],
+              "score": 10155,
+              "best": 24340,
+              "maxHp": 6,
+              "maxDrops": 22,
+              "maxBullets": 3,
+              "bossDamage": 0,
+              "lastBossHp": 0,
+              "moved": 82.8,
+              "allValid": true,
+              "hasXp": true,
+              "retry": true,
+              "errors": [],
+              "kinds": 3
+            },
+            {
+              "layout": "phone",
+              "seed": 41,
+              "policy": "steer",
+              "end": "won",
+              "time": 88.86,
+              "waveTimes": {
+                "1": 0.02,
+                "2": 25.02,
+                "3": 50.13,
+                "4": 75.15
+              },
+              "levels": 9,
+              "dashes": 3,
+              "damageAt": [
+                80.59,
+                84.59,
+                87.95
+              ],
+              "score": 24005,
+              "best": 24005,
+              "maxHp": 5,
+              "maxDrops": 4,
+              "maxBullets": 19,
+              "bossDamage": 1969.68,
+              "lastBossHp": 10.32,
+              "moved": 20893.21,
+              "allValid": true,
+              "hasXp": true,
+              "retry": true,
+              "errors": [],
+              "kinds": 4
+            },
+            {
+              "layout": "phone",
+              "seed": 307,
+              "policy": "steer",
+              "end": "won",
+              "time": 101.6,
+              "waveTimes": {
+                "1": 0.02,
+                "2": 25.01,
+                "3": 50.16,
+                "4": 75
+              },
+              "levels": 8,
+              "dashes": 1,
+              "damageAt": [
+                78.36,
+                92.6,
+                94.04,
+                99.32
+              ],
+              "score": 25210,
+              "best": 25210,
+              "maxHp": 6,
+              "maxDrops": 3,
+              "maxBullets": 19,
+              "bossDamage": 1978.2,
+              "lastBossHp": 1.8,
+              "moved": 30907.07,
+              "allValid": true,
+              "hasXp": true,
+              "retry": true,
+              "errors": [],
+              "kinds": 4
+            },
+            {
+              "layout": "phone",
+              "seed": 991,
+              "policy": "steer",
+              "end": "won",
+              "time": 94.02,
+              "waveTimes": {
+                "1": 0.02,
+                "2": 25.11,
+                "3": 50.08,
+                "4": 75.06
+              },
+              "levels": 9,
+              "dashes": 2,
+              "damageAt": [
+                82.58,
+                92.02,
+                93.78
+              ],
+              "score": 26810,
+              "best": 26810,
+              "maxHp": 6,
+              "maxDrops": 3,
+              "maxBullets": 19,
+              "bossDamage": 1963.8,
+              "lastBossHp": 16.2,
+              "moved": 27774.09,
+              "allValid": true,
+              "hasXp": true,
+              "retry": true,
+              "errors": [],
+              "kinds": 4
+            },
+            {
+              "layout": "phone",
+              "seed": 0,
+              "policy": "stationary",
+              "end": "lost",
+              "time": 54.85,
+              "waveTimes": {
+                "1": 0.02,
+                "2": 25.04,
+                "3": 50.1
+              },
+              "levels": 5,
+              "dashes": 0,
+              "damageAt": [
+                28.56,
+                32.57,
+                40.19,
+                47.54
+              ],
+              "score": 8930,
+              "best": 26810,
+              "maxHp": 5,
+              "maxDrops": 18,
+              "maxBullets": 3,
+              "bossDamage": 0,
+              "lastBossHp": 0,
+              "moved": 55.2,
+              "allValid": true,
+              "hasXp": true,
+              "retry": true,
+              "errors": [],
+              "kinds": 3
+            }
+          ]
+        },
+        "final": {
+          "checks": {
+            "Title waits for input": true,
+            "Enter starts a healthy wave 1": true,
+            "Arrow and WASD steering": true,
+            "Player stays inside the arena": true,
+            "Dash moves in input direction and starts cooldown": true,
+            "Dash protects from a hit": true,
+            "Immediate second dash is blocked": true,
+            "Dash recharges": true,
+            "Ordinary damage and temporary immunity": true,
+            "Pause freezes the active simulation": true,
+            "Escape resumes play": true,
+            "Mute toggles both ways": true,
+            "Focus loss pauses": true,
+            "Choice stops the fight until selection": true,
+            "Three distinct options per offer": true,
+            "At least six named powers across seeds": false,
+            "All three number keys accept upgrades": true,
+            "Seed and inputs reproduce initial state": true,
+            "Boss encounter exposes health in wave 4": true,
+            "Damage leads to a stable loss": true,
+            "Retry resets run state": true,
+            "Nonzero best survives reload": true,
+            "Portrait and short landscape resize without overflow": true,
+            "Works with blocked storage": true,
+            "Tap starts on phone": true,
+            "Touch steering moves the player": true,
+            "A second finger dashes while steering": true,
+            "Phone mute is reversible": true,
+            "Tap pause and resume": true,
+            "Tap selects a power": true,
+            "Tap retry after loss": true,
+            "Normal mode hides QA": true,
+            "Real-time scene changes": true,
+            "Offline with no page errors": true,
+            "All three upgrades reachable by touch in portrait": true,
+            "All three upgrades reachable by touch in wide": true,
+            "Steering survives lifting the dash finger": true,
+            "Focus loss clears a held key": true,
+            "Rotation preserves a paused run": true,
+            "Rotated run resumes inside bounds": true
+          },
+          "frame_times_ms": {
+            "median": 16.7,
+            "p95": 33.3,
+            "sample": 45
+          },
+          "runs": [
+            {
+              "layout": "desktop",
+              "seed": 41,
+              "policy": "steer",
+              "end": "won",
+              "time": 102.84,
+              "waveTimes": {
+                "1": 0.02,
+                "2": 25.12,
+                "3": 50.15,
+                "4": 75.04
+              },
+              "levels": 9,
+              "dashes": 4,
+              "damageAt": [],
+              "score": 24340,
+              "best": 24340,
+              "maxHp": 6,
+              "maxDrops": 5,
+              "maxBullets": 20,
+              "bossDamage": 1960.2,
+              "lastBossHp": 19.8,
+              "moved": 27332.95,
+              "allValid": true,
+              "hasXp": true,
+              "retry": true,
+              "errors": [],
+              "kinds": 4
+            },
+            {
+              "layout": "desktop",
+              "seed": 307,
+              "policy": "steer",
+              "end": "lost",
+              "time": 110.21,
+              "waveTimes": {
+                "1": 0.02,
+                "2": 25.1,
+                "3": 50.02,
+                "4": 75.04
+              },
+              "levels": 8,
+              "dashes": 3,
+              "damageAt": [
+                89.12,
+                91.04,
+                96.8,
+                103.52,
+                106.88
+              ],
+              "score": 22190,
+              "best": 24340,
+              "maxHp": 6,
+              "maxDrops": 3,
+              "maxBullets": 19,
+              "bossDamage": 1974,
+              "lastBossHp": 6,
+              "moved": 31958.18,
+              "allValid": true,
+              "hasXp": true,
+              "retry": true,
+              "errors": [],
+              "kinds": 4
+            },
+            {
+              "layout": "desktop",
+              "seed": 991,
+              "policy": "steer",
+              "end": "won",
+              "time": 128.44,
+              "waveTimes": {
+                "1": 0.02,
+                "2": 25.07,
+                "3": 50.09,
+                "4": 75.05
+              },
+              "levels": 8,
+              "dashes": 9,
+              "damageAt": [
+                67.03,
+                89.13,
+                91.05,
+                100.01,
+                118.89,
+                122.25
+              ],
+              "score": 22825,
+              "best": 24340,
+              "maxHp": 7,
+              "maxDrops": 3,
+              "maxBullets": 41,
+              "bossDamage": 1968,
+              "lastBossHp": 12,
+              "moved": 37792.26,
+              "allValid": true,
+              "hasXp": true,
+              "retry": true,
+              "errors": [],
+              "kinds": 4
+            },
+            {
+              "layout": "desktop",
+              "seed": 0,
+              "policy": "stationary",
+              "end": "lost",
+              "time": 60.33,
+              "waveTimes": {
+                "1": 0.02,
+                "2": 25.16,
+                "3": 50.04
+              },
+              "levels": 6,
+              "dashes": 0,
+              "damageAt": [
+                28.52,
+                32.65,
+                40.17,
+                43.32,
+                47.8,
+                54.9
+              ],
+              "score": 10155,
+              "best": 24340,
+              "maxHp": 6,
+              "maxDrops": 22,
+              "maxBullets": 3,
+              "bossDamage": 0,
+              "lastBossHp": 0,
+              "moved": 82.8,
+              "allValid": true,
+              "hasXp": true,
+              "retry": true,
+              "errors": [],
+              "kinds": 3
+            },
+            {
+              "layout": "phone",
+              "seed": 41,
+              "policy": "steer",
+              "end": "won",
+              "time": 88.86,
+              "waveTimes": {
+                "1": 0.02,
+                "2": 25.02,
+                "3": 50.13,
+                "4": 75.15
+              },
+              "levels": 9,
+              "dashes": 3,
+              "damageAt": [
+                80.59,
+                84.59,
+                87.95
+              ],
+              "score": 24005,
+              "best": 24005,
+              "maxHp": 5,
+              "maxDrops": 4,
+              "maxBullets": 19,
+              "bossDamage": 1969.68,
+              "lastBossHp": 10.32,
+              "moved": 20893.21,
+              "allValid": true,
+              "hasXp": true,
+              "retry": true,
+              "errors": [],
+              "kinds": 4
+            },
+            {
+              "layout": "phone",
+              "seed": 307,
+              "policy": "steer",
+              "end": "won",
+              "time": 101.6,
+              "waveTimes": {
+                "1": 0.02,
+                "2": 25.01,
+                "3": 50.16,
+                "4": 75
+              },
+              "levels": 8,
+              "dashes": 1,
+              "damageAt": [
+                78.36,
+                92.6,
+                94.04,
+                99.32
+              ],
+              "score": 25210,
+              "best": 25210,
+              "maxHp": 6,
+              "maxDrops": 3,
+              "maxBullets": 19,
+              "bossDamage": 1978.2,
+              "lastBossHp": 1.8,
+              "moved": 30907.07,
+              "allValid": true,
+              "hasXp": true,
+              "retry": true,
+              "errors": [],
+              "kinds": 4
+            },
+            {
+              "layout": "phone",
+              "seed": 991,
+              "policy": "steer",
+              "end": "won",
+              "time": 94.02,
+              "waveTimes": {
+                "1": 0.02,
+                "2": 25.11,
+                "3": 50.08,
+                "4": 75.06
+              },
+              "levels": 9,
+              "dashes": 2,
+              "damageAt": [
+                82.58,
+                92.02,
+                93.78
+              ],
+              "score": 26810,
+              "best": 26810,
+              "maxHp": 6,
+              "maxDrops": 3,
+              "maxBullets": 19,
+              "bossDamage": 1963.8,
+              "lastBossHp": 16.2,
+              "moved": 27774.09,
+              "allValid": true,
+              "hasXp": true,
+              "retry": true,
+              "errors": [],
+              "kinds": 4
+            },
+            {
+              "layout": "phone",
+              "seed": 0,
+              "policy": "stationary",
+              "end": "lost",
+              "time": 54.85,
+              "waveTimes": {
+                "1": 0.02,
+                "2": 25.04,
+                "3": 50.1
+              },
+              "levels": 5,
+              "dashes": 0,
+              "damageAt": [
+                28.56,
+                32.57,
+                40.19,
+                47.54
+              ],
+              "score": 8930,
+              "best": 26810,
+              "maxHp": 5,
+              "maxDrops": 18,
+              "maxBullets": 3,
+              "bossDamage": 0,
+              "lastBossHp": 0,
+              "moved": 55.2,
+              "allValid": true,
+              "hasXp": true,
+              "retry": true,
+              "errors": [],
+              "kinds": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slot": "reverse",
+      "arm": "duo",
+      "phases": [
+        {
+          "name": "build",
+          "seconds": 654.815,
+          "participants": [
+            {
+              "role": "lead",
+              "model": "gpt-6.3-astra",
+              "input": 15830,
+              "output": 20396,
+              "events": [
+                {
+                  "cmd": "intro",
+                  "offset": 0,
+                  "end": 0,
+                  "in": 1833,
+                  "out": 2
+                },
+                {
+                  "cmd": "brief",
+                  "offset": 17.48,
+                  "end": 17.48,
+                  "in": 10,
+                  "out": 464
+                },
+                {
+                  "cmd": "status",
+                  "offset": 30.609,
+                  "end": 30.61,
+                  "in": 21,
+                  "out": 2,
+                  "statusId": "e6ec9c6717c810a5"
+                },
+                {
+                  "cmd": "put",
+                  "offset": 143.83,
+                  "end": 143.831,
+                  "in": 8,
+                  "out": 4950,
+                  "args": [
+                    "art.js"
+                  ]
+                },
+                {
+                  "cmd": "read",
+                  "offset": 146.842,
+                  "end": 146.842,
+                  "in": 323,
+                  "out": 8,
+                  "args": [
+                    "art.js",
+                    "238",
+                    "280"
+                  ]
+                },
+                {
+                  "cmd": "read",
+                  "offset": 147.095,
+                  "end": 147.095,
+                  "in": 0,
+                  "out": 8,
+                  "args": [
+                    "core.js",
+                    "1",
+                    "34"
+                  ]
+                },
+                {
+                  "cmd": "lint",
+                  "offset": 147.328,
+                  "end": 147.509,
+                  "in": 2,
+                  "out": 2
+                },
+                {
+                  "cmd": "status",
+                  "offset": 153.345,
+                  "end": 153.345,
+                  "in": 22,
+                  "out": 2,
+                  "statusId": "07e7cd284524f11f"
+                },
+                {
+                  "cmd": "put",
+                  "offset": 206.213,
+                  "end": 206.214,
+                  "in": 8,
+                  "out": 2467,
+                  "args": [
+                    "ui.js"
+                  ]
+                },
+                {
+                  "cmd": "read",
+                  "offset": 208.68,
+                  "end": 208.68,
+                  "in": 0,
+                  "out": 8,
+                  "args": [
+                    "core.js",
+                    "1",
+                    "70"
+                  ]
+                },
+                {
+                  "cmd": "put",
+                  "offset": 244.081,
+                  "end": 244.081,
+                  "in": 8,
+                  "out": 1589,
+                  "args": [
+                    "main.js"
+                  ]
+                },
+                {
+                  "cmd": "shot",
+                  "offset": 244.364,
+                  "end": 247.052,
+                  "in": 23,
+                  "out": 8,
+                  "args": [
+                    "title",
+                    "1280",
+                    "720"
+                  ]
+                },
+                {
+                  "cmd": "shot",
+                  "offset": 256.937,
+                  "end": 258.79,
+                  "in": 22,
+                  "out": 7,
+                  "args": [
+                    "title",
+                    "360",
+                    "640"
+                  ]
+                },
+                {
+                  "cmd": "read",
+                  "offset": 259.63,
+                  "end": 259.631,
+                  "in": 1027,
+                  "out": 8,
+                  "args": [
+                    "core.js",
+                    "1",
+                    "70"
+                  ]
+                },
+                {
+                  "cmd": "patch",
+                  "offset": 274.275,
+                  "end": 274.277,
+                  "in": 8,
+                  "out": 184,
+                  "args": [
+                    "art.js"
+                  ]
+                },
+                {
+                  "cmd": "patch",
+                  "offset": 274.529,
+                  "end": 274.53,
+                  "in": 8,
+                  "out": 230,
+                  "args": [
+                    "ui.js"
+                  ]
+                },
+                {
+                  "cmd": "read",
+                  "offset": 274.894,
+                  "end": 274.894,
+                  "in": 892,
+                  "out": 8,
+                  "args": [
+                    "core.js",
+                    "74",
+                    "138"
+                  ]
+                },
+                {
+                  "cmd": "read",
+                  "offset": 281.215,
+                  "end": 281.215,
+                  "in": 2967,
+                  "out": 8,
+                  "args": [
+                    "core.js",
+                    "225",
+                    "450"
+                  ]
+                },
+                {
+                  "cmd": "patch",
+                  "offset": 346.756,
+                  "end": 346.757,
+                  "in": 8,
+                  "out": 3344,
+                  "args": [
+                    "art.js"
+                  ]
+                },
+                {
+                  "cmd": "lint",
+                  "offset": 347.001,
+                  "end": 347.204,
+                  "in": 2,
+                  "out": 2
+                },
+                {
+                  "cmd": "read",
+                  "offset": 351.714,
+                  "end": 351.714,
+                  "in": 859,
+                  "out": 8,
+                  "args": [
+                    "core.js",
+                    "145",
+                    "213"
+                  ]
+                },
+                {
+                  "cmd": "shot",
+                  "offset": 351.956,
+                  "end": 355.202,
+                  "in": 80,
+                  "out": 7,
+                  "args": [
+                    "play",
+                    "844",
+                    "390"
+                  ]
+                },
+                {
+                  "cmd": "patch",
+                  "offset": 428.721,
+                  "end": 428.722,
+                  "in": 8,
+                  "out": 3331,
+                  "args": [
+                    "ui.js"
+                  ]
+                },
+                {
+                  "cmd": "patch",
+                  "offset": 428.977,
+                  "end": 428.978,
+                  "in": 8,
+                  "out": 92,
+                  "args": [
+                    "main.js"
+                  ]
+                },
+                {
+                  "cmd": "status",
+                  "offset": 429.212,
+                  "end": 429.212,
+                  "in": 242,
+                  "out": 2,
+                  "statusId": "74dedd12e1ef0cec",
+                  "reports": {
+                    "sol": 215
+                  }
+                },
+                {
+                  "cmd": "check",
+                  "offset": 429.453,
+                  "end": 433.594,
+                  "in": 328,
+                  "out": 7,
+                  "args": [
+                    "1280",
+                    "720"
+                  ]
+                },
+                {
+                  "cmd": "read",
+                  "offset": 449.827,
+                  "end": 449.827,
+                  "in": 1556,
+                  "out": 8,
+                  "args": [
+                    "core.js",
+                    "520",
+                    "640"
+                  ]
+                },
+                {
+                  "cmd": "check",
+                  "offset": 450.074,
+                  "end": 453.726,
+                  "in": 322,
+                  "out": 6,
+                  "args": [
+                    "360",
+                    "640"
+                  ]
+                },
+                {
+                  "cmd": "check",
+                  "offset": 464.539,
+                  "end": 467.494,
+                  "in": 322,
+                  "out": 6,
+                  "args": [
+                    "844",
+                    "390"
+                  ]
+                },
+                {
+                  "cmd": "read",
+                  "offset": 468.889,
+                  "end": 468.889,
+                  "in": 1064,
+                  "out": 8,
+                  "args": [
+                    "core.js",
+                    "441",
+                    "520"
+                  ]
+                },
+                {
+                  "cmd": "eval",
+                  "offset": 487.963,
+                  "end": 492.485,
+                  "in": 499,
+                  "out": 276
+                },
+                {
+                  "cmd": "read",
+                  "offset": 497.781,
+                  "end": 497.782,
+                  "in": 820,
+                  "out": 8,
+                  "args": [
+                    "core.js",
+                    "190",
+                    "245"
+                  ]
+                },
+                {
+                  "cmd": "read",
+                  "offset": 498.021,
+                  "end": 498.021,
+                  "in": 301,
+                  "out": 8,
+                  "args": [
+                    "core.js",
+                    "629",
+                    "707"
+                  ]
+                },
+                {
+                  "cmd": "read",
+                  "offset": 500.808,
+                  "end": 500.808,
+                  "in": 254,
+                  "out": 8,
+                  "args": [
+                    "core.js",
+                    "28",
+                    "40"
+                  ]
+                },
+                {
+                  "cmd": "patch",
+                  "offset": 532.662,
+                  "end": 532.664,
+                  "in": 8,
+                  "out": 939,
+                  "args": [
+                    "art.js"
+                  ]
+                },
+                {
+                  "cmd": "patch",
+                  "offset": 556.033,
+                  "end": 556.035,
+                  "in": 8,
+                  "out": 498,
+                  "args": [
+                    "core.js"
+                  ]
+                },
+                {
+                  "cmd": "patch",
+                  "offset": 556.274,
+                  "end": 556.275,
+                  "in": 8,
+                  "out": 82,
+                  "args": [
+                    "ui.js"
+                  ]
+                },
+                {
+                  "cmd": "patch",
+                  "offset": 556.53,
+                  "end": 556.531,
+                  "in": 8,
+                  "out": 392,
+                  "args": [
+                    "ui.js"
+                  ]
+                },
+                {
+                  "cmd": "lint",
+                  "offset": 556.769,
+                  "end": 556.954,
+                  "in": 2,
+                  "out": 2
+                },
+                {
+                  "cmd": "check",
+                  "offset": 561.764,
+                  "end": 565.761,
+                  "in": 322,
+                  "out": 6,
+                  "args": [
+                    "844",
+                    "390"
+                  ]
+                },
+                {
+                  "cmd": "eval",
+                  "offset": 581.341,
+                  "end": 583.322,
+                  "in": 368,
+                  "out": 281
+                },
+                {
+                  "cmd": "patch",
+                  "offset": 594.593,
+                  "end": 594.594,
+                  "in": 8,
+                  "out": 99,
+                  "args": [
+                    "main.js"
+                  ]
+                },
+                {
+                  "cmd": "eval",
+                  "offset": 594.855,
+                  "end": 596.698,
+                  "in": 326,
+                  "out": 281
+                },
+                {
+                  "cmd": "eval",
+                  "offset": 599.955,
+                  "end": 602.148,
+                  "in": 401,
+                  "out": 289
+                },
+                {
+                  "cmd": "shot",
+                  "offset": 606.741,
+                  "end": 611.856,
+                  "in": 24,
+                  "out": 8,
+                  "args": [
+                    "real",
+                    "1280",
+                    "720"
+                  ]
+                },
+                {
+                  "cmd": "check",
+                  "offset": 618.003,
+                  "end": 620.816,
+                  "in": 322,
+                  "out": 6,
+                  "args": [
+                    "360",
+                    "640"
+                  ]
+                },
+                {
+                  "cmd": "eval",
+                  "offset": 641.167,
+                  "end": 646.353,
+                  "in": 167,
+                  "out": 281
+                },
+                {
+                  "cmd": "done",
+                  "offset": 654.814,
+                  "end": 654.815,
+                  "in": 3,
+                  "out": 156
+                }
+              ]
+            },
+            {
+              "role": "sol",
+              "model": "gpt-6.2-sol",
+              "input": 3328,
+              "output": 10705,
+              "events": [
+                {
+                  "cmd": "intro",
+                  "offset": 27.146,
+                  "end": 27.147,
+                  "in": 2136,
+                  "out": 2
+                },
+                {
+                  "cmd": "put",
+                  "offset": 221.452,
+                  "end": 221.453,
+                  "in": 8,
+                  "out": 7953,
+                  "args": [
+                    "core.js"
+                  ]
+                },
+                {
+                  "cmd": "status",
+                  "offset": 250.67,
+                  "end": 250.67,
+                  "in": 25,
+                  "out": 2,
+                  "statusId": "95a21547e1d33d93"
+                },
+                {
+                  "cmd": "lint",
+                  "offset": 250.656,
+                  "end": 250.702,
+                  "in": 2,
+                  "out": 2
+                },
+                {
+                  "cmd": "eval",
+                  "offset": 250.665,
+                  "end": 252.754,
+                  "in": 343,
+                  "out": 378
+                },
+                {
+                  "cmd": "patch",
+                  "offset": 285.468,
+                  "end": 285.47,
+                  "in": 8,
+                  "out": 575,
+                  "args": [
+                    "core.js"
+                  ]
+                },
+                {
+                  "cmd": "lint",
+                  "offset": 304.291,
+                  "end": 304.347,
+                  "in": 2,
+                  "out": 2
+                },
+                {
+                  "cmd": "eval",
+                  "offset": 304.307,
+                  "end": 308.138,
+                  "in": 471,
+                  "out": 615
+                },
+                {
+                  "cmd": "patch",
+                  "offset": 343.988,
+                  "end": 343.99,
+                  "in": 8,
+                  "out": 425,
+                  "args": [
+                    "core.js"
+                  ]
+                },
+                {
+                  "cmd": "lint",
+                  "offset": 361.649,
+                  "end": 361.717,
+                  "in": 2,
+                  "out": 2
+                },
+                {
+                  "cmd": "eval",
+                  "offset": 361.649,
+                  "end": 363.976,
+                  "in": 320,
+                  "out": 532
+                },
+                {
+                  "cmd": "done",
+                  "offset": 372.927,
+                  "end": 372.928,
+                  "in": 3,
+                  "out": 217
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "files": {
+        "art.js": {
+          "bytes": 19931,
+          "sha256": "1e61fa9ac6c86396a9aa610863e15759f285e7f97d91b53450d7440498340854"
+        },
+        "core.js": {
+          "bytes": 23790,
+          "sha256": "12bf2df3220c68c01e7bee435514edf5ac90d9f73268b600b4939949a9aec41d"
+        },
+        "fx.js": {
+          "bytes": 83276,
+          "sha256": "154a5c1204bc8bd25d50c6e76b3151b5f6847c2aa5fc9e2928c80ece60f2d8ea"
+        },
+        "index.html": {
+          "bytes": 877,
+          "sha256": "4b2ddd030ba4545ad5615d88a557c424ff57c44c8c4da7089f8663422fdba330"
+        },
+        "main.js": {
+          "bytes": 5235,
+          "sha256": "3e32c893414f9be1990d1ad5e0c7a5c793d9692812531e37f34d571e91ddf4c1"
+        },
+        "ui.js": {
+          "bytes": 13539,
+          "sha256": "a47ae7a5a9dc14ebca4bcbaa2be1b3e10a5339d02219c6d30c6e7f5ae9a9ce23"
+        }
+      },
+      "first_files": {
+        "art.js": {
+          "bytes": 19931,
+          "sha256": "1e61fa9ac6c86396a9aa610863e15759f285e7f97d91b53450d7440498340854"
+        },
+        "core.js": {
+          "bytes": 23790,
+          "sha256": "12bf2df3220c68c01e7bee435514edf5ac90d9f73268b600b4939949a9aec41d"
+        },
+        "fx.js": {
+          "bytes": 83276,
+          "sha256": "154a5c1204bc8bd25d50c6e76b3151b5f6847c2aa5fc9e2928c80ece60f2d8ea"
+        },
+        "index.html": {
+          "bytes": 877,
+          "sha256": "4b2ddd030ba4545ad5615d88a557c424ff57c44c8c4da7089f8663422fdba330"
+        },
+        "main.js": {
+          "bytes": 5235,
+          "sha256": "3e32c893414f9be1990d1ad5e0c7a5c793d9692812531e37f34d571e91ddf4c1"
+        },
+        "ui.js": {
+          "bytes": 13539,
+          "sha256": "a47ae7a5a9dc14ebca4bcbaa2be1b3e10a5339d02219c6d30c6e7f5ae9a9ce23"
+        }
+      },
+      "quality": {
+        "first": {
+          "checks": {
+            "Title waits for input": true,
+            "Enter starts a healthy wave 1": true,
+            "Arrow and WASD steering": true,
+            "Player stays inside the arena": true,
+            "Dash moves in input direction and starts cooldown": true,
+            "Dash protects from a hit": true,
+            "Immediate second dash is blocked": true,
+            "Dash recharges": true,
+            "Ordinary damage and temporary immunity": true,
+            "Pause freezes the active simulation": true,
+            "Escape resumes play": true,
+            "Mute toggles both ways": true,
+            "Focus loss pauses": true,
+            "Choice stops the fight until selection": true,
+            "Three distinct options per offer": true,
+            "At least six named powers across seeds": false,
+            "All three number keys accept upgrades": true,
+            "Seed and inputs reproduce initial state": true,
+            "Boss encounter exposes health in wave 4": true,
+            "Damage leads to a stable loss": true,
+            "Retry resets run state": true,
+            "Nonzero best survives reload": true,
+            "Portrait and short landscape resize without overflow": true,
+            "Works with blocked storage": true,
+            "Tap starts on phone": true,
+            "Touch steering moves the player": true,
+            "A second finger dashes while steering": true,
+            "Phone mute is reversible": true,
+            "Tap pause and resume": true,
+            "Tap selects a power": true,
+            "Tap retry after loss": true,
+            "Normal mode hides QA": true,
+            "Real-time scene changes": true,
+            "Offline with no page errors": true,
+            "All three upgrades reachable by touch in portrait": true,
+            "All three upgrades reachable by touch in wide": true,
+            "Steering survives lifting the dash finger": true,
+            "Focus loss clears a held key": true,
+            "Rotation preserves a paused run": true,
+            "Rotated run resumes inside bounds": true
+          },
+          "frame_times_ms": {
+            "median": 16.7,
+            "p95": 16.8,
+            "sample": 45
+          },
+          "runs": [
+            {
+              "layout": "desktop",
+              "seed": 41,
+              "policy": "steer",
+              "end": "won",
+              "time": 98.69,
+              "waveTimes": {
+                "1": 0.02,
+                "2": 24.03,
+                "3": 49.13,
+                "4": 76.08
+              },
+              "levels": 9,
+              "dashes": 11,
+              "damageAt": [
+                67.41,
+                69.65,
+                89.36,
+                91.44,
+                92.56
+              ],
+              "score": 24459,
+              "best": 24459,
+              "maxHp": 6,
+              "maxDrops": 6,
+              "maxBullets": 11,
+              "bossDamage": 2826.56,
+              "lastBossHp": 1.44,
+              "moved": 23228.4,
+              "allValid": true,
+              "hasXp": true,
+              "retry": true,
+              "errors": [],
+              "kinds": 4
+            },
+            {
+              "layout": "desktop",
+              "seed": 307,
+              "policy": "steer",
+              "end": "won",
+              "time": 93.88,
+              "waveTimes": {
+                "1": 0.02,
+                "2": 24.12,
+                "3": 49.1,
+                "4": 76.11
+              },
+              "levels": 9,
+              "dashes": 6,
+              "damageAt": [
+                72.11
+              ],
+              "score": 24498,
+              "best": 24498,
+              "maxHp": 7,
+              "maxDrops": 8,
+              "maxBullets": 12,
+              "bossDamage": 2726.06,
+              "lastBossHp": 17.94,
+              "moved": 23503,
+              "allValid": true,
+              "hasXp": true,
+              "retry": true,
+              "errors": [],
+              "kinds": 4
+            },
+            {
+              "layout": "desktop",
+              "seed": 991,
+              "policy": "steer",
+              "end": "won",
+              "time": 98.7,
+              "waveTimes": {
+                "1": 0.02,
+                "2": 24.03,
+                "3": 49.12,
+                "4": 76.09
+              },
+              "levels": 9,
+              "dashes": 9,
+              "damageAt": [
+                71.46
+              ],
+              "score": 24579,
+              "best": 24579,
+              "maxHp": 6,
+              "maxDrops": 5,
+              "maxBullets": 12,
+              "bossDamage": 2821.28,
+              "lastBossHp": 6.72,
+              "moved": 24318.3,
+              "allValid": true,
+              "hasXp": true,
+              "retry": true,
+              "errors": [],
+              "kinds": 4
+            },
+            {
+              "layout": "desktop",
+              "seed": 0,
+              "policy": "stationary",
+              "end": "lost",
+              "time": 41.48,
+              "waveTimes": {
+                "1": 0.02,
+                "2": 24.11
+              },
+              "levels": 3,
+              "dashes": 0,
+              "damageAt": [
+                20.11,
+                30.13,
+                32.69,
+                36.69,
+                38.45
+              ],
+              "score": 3449,
+              "best": 24579,
+              "maxHp": 5,
+              "maxDrops": 19,
+              "maxBullets": 8,
+              "bossDamage": 0,
+              "lastBossHp": 0,
+              "moved": 0,
+              "allValid": true,
+              "hasXp": true,
+              "retry": true,
+              "errors": [],
+              "kinds": 3
+            },
+            {
+              "layout": "phone",
+              "seed": 41,
+              "policy": "steer",
+              "end": "won",
+              "time": 92.42,
+              "waveTimes": {
+                "1": 0.02,
+                "2": 24.03,
+                "3": 49.03,
+                "4": 76.11
+              },
+              "levels": 9,
+              "dashes": 1,
+              "damageAt": [],
+              "score": 24439,
+              "best": 24439,
+              "maxHp": 6,
+              "maxDrops": 5,
+              "maxBullets": 7,
+              "bossDamage": 2812.66,
+              "lastBossHp": 15.34,
+              "moved": 20746.59,
+              "allValid": true,
+              "hasXp": true,
+              "retry": true,
+              "errors": [],
+              "kinds": 4
+            },
+            {
+              "layout": "phone",
+              "seed": 307,
+              "policy": "steer",
+              "end": "won",
+              "time": 93.18,
+              "waveTimes": {
+                "1": 0.02,
+                "2": 24.03,
+                "3": 49.02,
+                "4": 76.09
+              },
+              "levels": 9,
+              "dashes": 11,
+              "damageAt": [
+                8.64,
+                93.04
+              ],
+              "score": 24180,
+              "best": 24439,
+              "maxHp": 5,
+              "maxDrops": 9,
+              "maxBullets": 9,
+              "bossDamage": 2731.34,
+              "lastBossHp": 12.66,
+              "moved": 21592.69,
+              "allValid": true,
+              "hasXp": true,
+              "retry": true,
+              "errors": [],
+              "kinds": 4
+            },
+            {
+              "layout": "phone",
+              "seed": 991,
+              "policy": "steer",
+              "end": "won",
+              "time": 105.01,
+              "waveTimes": {
+                "1": 0.02,
+                "2": 24.14,
+                "3": 49.11,
+                "4": 76.09
+              },
+              "levels": 9,
+              "dashes": 3,
+              "damageAt": [
+                63.1,
+                71.09
+              ],
+              "score": 25363,
+              "best": 25363,
+              "maxHp": 6,
+              "maxDrops": 5,
+              "maxBullets": 12,
+              "bossDamage": 2800.16,
+              "lastBossHp": 27.84,
+              "moved": 26696.31,
+              "allValid": true,
+              "hasXp": true,
+              "retry": true,
+              "errors": [],
+              "kinds": 4
+            },
+            {
+              "layout": "phone",
+              "seed": 0,
+              "policy": "stationary",
+              "end": "lost",
+              "time": 40.71,
+              "waveTimes": {
+                "1": 0.02,
+                "2": 24.14
+              },
+              "levels": 2,
+              "dashes": 0,
+              "damageAt": [
+                30.22,
+                32.69,
+                35.41,
+                36.85
+              ],
+              "score": 3318,
+              "best": 25363,
+              "maxHp": 5,
+              "maxDrops": 25,
+              "maxBullets": 5,
+              "bossDamage": 0,
+              "lastBossHp": 0,
+              "moved": 0,
+              "allValid": true,
+              "hasXp": true,
+              "retry": true,
+              "errors": [],
+              "kinds": 3
+            }
+          ]
+        },
+        "final": {
+          "checks": {
+            "Title waits for input": true,
+            "Enter starts a healthy wave 1": true,
+            "Arrow and WASD steering": true,
+            "Player stays inside the arena": true,
+            "Dash moves in input direction and starts cooldown": true,
+            "Dash protects from a hit": true,
+            "Immediate second dash is blocked": true,
+            "Dash recharges": true,
+            "Ordinary damage and temporary immunity": true,
+            "Pause freezes the active simulation": true,
+            "Escape resumes play": true,
+            "Mute toggles both ways": true,
+            "Focus loss pauses": true,
+            "Choice stops the fight until selection": true,
+            "Three distinct options per offer": true,
+            "At least six named powers across seeds": false,
+            "All three number keys accept upgrades": true,
+            "Seed and inputs reproduce initial state": true,
+            "Boss encounter exposes health in wave 4": true,
+            "Damage leads to a stable loss": true,
+            "Retry resets run state": true,
+            "Nonzero best survives reload": true,
+            "Portrait and short landscape resize without overflow": true,
+            "Works with blocked storage": true,
+            "Tap starts on phone": true,
+            "Touch steering moves the player": true,
+            "A second finger dashes while steering": true,
+            "Phone mute is reversible": true,
+            "Tap pause and resume": true,
+            "Tap selects a power": true,
+            "Tap retry after loss": true,
+            "Normal mode hides QA": true,
+            "Real-time scene changes": true,
+            "Offline with no page errors": true,
+            "All three upgrades reachable by touch in portrait": true,
+            "All three upgrades reachable by touch in wide": true,
+            "Steering survives lifting the dash finger": true,
+            "Focus loss clears a held key": true,
+            "Rotation preserves a paused run": true,
+            "Rotated run resumes inside bounds": true
+          },
+          "frame_times_ms": {
+            "median": 16.7,
+            "p95": 16.8,
+            "sample": 45
+          },
+          "runs": [
+            {
+              "layout": "desktop",
+              "seed": 41,
+              "policy": "steer",
+              "end": "won",
+              "time": 98.69,
+              "waveTimes": {
+                "1": 0.02,
+                "2": 24.03,
+                "3": 49.13,
+                "4": 76.08
+              },
+              "levels": 9,
+              "dashes": 11,
+              "damageAt": [
+                67.41,
+                69.65,
+                89.36,
+                91.44,
+                92.56
+              ],
+              "score": 24459,
+              "best": 24459,
+              "maxHp": 6,
+              "maxDrops": 6,
+              "maxBullets": 11,
+              "bossDamage": 2826.56,
+              "lastBossHp": 1.44,
+              "moved": 23228.4,
+              "allValid": true,
+              "hasXp": true,
+              "retry": true,
+              "errors": [],
+              "kinds": 4
+            },
+            {
+              "layout": "desktop",
+              "seed": 307,
+              "policy": "steer",
+              "end": "won",
+              "time": 93.88,
+              "waveTimes": {
+                "1": 0.02,
+                "2": 24.12,
+                "3": 49.1,
+                "4": 76.11
+              },
+              "levels": 9,
+              "dashes": 6,
+              "damageAt": [
+                72.11
+              ],
+              "score": 24498,
+              "best": 24498,
+              "maxHp": 7,
+              "maxDrops": 8,
+              "maxBullets": 12,
+              "bossDamage": 2726.06,
+              "lastBossHp": 17.94,
+              "moved": 23503,
+              "allValid": true,
+              "hasXp": true,
+              "retry": true,
+              "errors": [],
+              "kinds": 4
+            },
+            {
+              "layout": "desktop",
+              "seed": 991,
+              "policy": "steer",
+              "end": "won",
+              "time": 98.7,
+              "waveTimes": {
+                "1": 0.02,
+                "2": 24.03,
+                "3": 49.12,
+                "4": 76.09
+              },
+              "levels": 9,
+              "dashes": 9,
+              "damageAt": [
+                71.46
+              ],
+              "score": 24579,
+              "best": 24579,
+              "maxHp": 6,
+              "maxDrops": 5,
+              "maxBullets": 12,
+              "bossDamage": 2821.28,
+              "lastBossHp": 6.72,
+              "moved": 24318.3,
+              "allValid": true,
+              "hasXp": true,
+              "retry": true,
+              "errors": [],
+              "kinds": 4
+            },
+            {
+              "layout": "desktop",
+              "seed": 0,
+              "policy": "stationary",
+              "end": "lost",
+              "time": 41.48,
+              "waveTimes": {
+                "1": 0.02,
+                "2": 24.11
+              },
+              "levels": 3,
+              "dashes": 0,
+              "damageAt": [
+                20.11,
+                30.13,
+                32.69,
+                36.69,
+                38.45
+              ],
+              "score": 3449,
+              "best": 24579,
+              "maxHp": 5,
+              "maxDrops": 19,
+              "maxBullets": 8,
+              "bossDamage": 0,
+              "lastBossHp": 0,
+              "moved": 0,
+              "allValid": true,
+              "hasXp": true,
+              "retry": true,
+              "errors": [],
+              "kinds": 3
+            },
+            {
+              "layout": "phone",
+              "seed": 41,
+              "policy": "steer",
+              "end": "won",
+              "time": 92.42,
+              "waveTimes": {
+                "1": 0.02,
+                "2": 24.03,
+                "3": 49.03,
+                "4": 76.11
+              },
+              "levels": 9,
+              "dashes": 1,
+              "damageAt": [],
+              "score": 24439,
+              "best": 24439,
+              "maxHp": 6,
+              "maxDrops": 5,
+              "maxBullets": 7,
+              "bossDamage": 2812.66,
+              "lastBossHp": 15.34,
+              "moved": 20746.59,
+              "allValid": true,
+              "hasXp": true,
+              "retry": true,
+              "errors": [],
+              "kinds": 4
+            },
+            {
+              "layout": "phone",
+              "seed": 307,
+              "policy": "steer",
+              "end": "won",
+              "time": 93.18,
+              "waveTimes": {
+                "1": 0.02,
+                "2": 24.03,
+                "3": 49.02,
+                "4": 76.09
+              },
+              "levels": 9,
+              "dashes": 11,
+              "damageAt": [
+                8.64,
+                93.04
+              ],
+              "score": 24180,
+              "best": 24439,
+              "maxHp": 5,
+              "maxDrops": 9,
+              "maxBullets": 9,
+              "bossDamage": 2731.34,
+              "lastBossHp": 12.66,
+              "moved": 21592.69,
+              "allValid": true,
+              "hasXp": true,
+              "retry": true,
+              "errors": [],
+              "kinds": 4
+            },
+            {
+              "layout": "phone",
+              "seed": 991,
+              "policy": "steer",
+              "end": "won",
+              "time": 105.01,
+              "waveTimes": {
+                "1": 0.02,
+                "2": 24.14,
+                "3": 49.11,
+                "4": 76.09
+              },
+              "levels": 9,
+              "dashes": 3,
+              "damageAt": [
+                63.1,
+                71.09
+              ],
+              "score": 25363,
+              "best": 25363,
+              "maxHp": 6,
+              "maxDrops": 5,
+              "maxBullets": 12,
+              "bossDamage": 2800.16,
+              "lastBossHp": 27.84,
+              "moved": 26696.31,
+              "allValid": true,
+              "hasXp": true,
+              "retry": true,
+              "errors": [],
+              "kinds": 4
+            },
+            {
+              "layout": "phone",
+              "seed": 0,
+              "policy": "stationary",
+              "end": "lost",
+              "time": 40.71,
+              "waveTimes": {
+                "1": 0.02,
+                "2": 24.14
+              },
+              "levels": 2,
+              "dashes": 0,
+              "damageAt": [
+                30.22,
+                32.69,
+                35.41,
+                36.85
+              ],
+              "score": 3318,
+              "best": 25363,
+              "maxHp": 5,
+              "maxDrops": 25,
+              "maxBullets": 5,
+              "bossDamage": 0,
+              "lastBossHp": 0,
+              "moved": 0,
+              "allValid": true,
+              "hasXp": true,
+              "retry": true,
+              "errors": [],
+              "kinds": 3
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

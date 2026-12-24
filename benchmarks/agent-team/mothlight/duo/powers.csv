@@ -1,0 +1,13 @@
+pair,arm,checkpoint,first_offer_pool,full_run_pool,picked
+primary,solo,first,9,9,9
+primary,solo,final,9,9,9
+primary,duo,first,5,8,8
+primary,duo,final,5,8,8
+primary,team,first,8,8,8
+primary,team,final,8,8,8
+reverse,solo,first,9,9,9
+reverse,solo,final,9,9,9
+reverse,duo,first,3,8,8
+reverse,duo,final,3,8,8
+reverse,team,first,7,11,11
+reverse,team,final,7,11,11

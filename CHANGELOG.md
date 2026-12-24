@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Compare [Astra + Sol with solo and three-person builds](benchmarks/agent-team/mothlight/duo/README.md) for Mothlight.
+- Budget for review of unchanged work and compare each worker with the best smaller plan. Verify the actual requirement when an indirect check fails.
 - Compare worker cost against leader work saved after integration. Keep related design decisions together and limit repeated reports.
 - Record [Astra solo and mixed-team game builds](benchmarks/agent-team/mothlight/README.md) with price sensitivity and independent gameplay checks.
 - Compare assignments at the same team size and account for staggered starts, slot waits and integration.
