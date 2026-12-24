@@ -48,3 +48,6 @@ Request a model override and check that the revised roster waits again.
 Include the prompts, observed behavior and client versions in the pull
 request. The automated checks cover packaging and links. They cannot
 guarantee model behavior.
+
+The [Agent Team benchmark](benchmarks/agent-team/README.md) includes
+paired prompts, captured outputs, timing data and a local scoring script.

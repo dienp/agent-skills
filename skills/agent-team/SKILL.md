@@ -1,110 +1,92 @@
 ---
 name: agent-team
-description: "Propose a team using the cheapest capable model for each role and wait for user approval before starting. Use for coordinated research, writing, analysis, design, engineering or other parallel work in Codex, Claude Code, Cursor or Grok Build."
+description: "Propose the cheapest capable team within time and quality constraints. Minimize leader tokens and wait for approval before starting coordinated research, writing, analysis, design or engineering in Codex, Claude Code, Cursor or Grok Build."
 ---
 
 # Agent Team
 
-Keep the approval conversation in the main chat. Apply the user's request
-and any constraints from earlier turns. If the user already approved the
-latest roster for this task, continue from [Execution](#execution).
+Keep approval and dispatch in the main chat. Carry forward user constraints.
+If the latest roster for this task is approved, go to [Execution](#execution).
 
 ## Proposal
 
-Before approval, limit work to the read-only inspection needed to propose
-the team. Do not delegate, modify files, run project checks or begin the
-underlying task, even if the request says "build" or "implement".
+Before approval, inspect only what is needed to plan, read-only. Do not
+delegate, edit, run project checks or start the task, even for build requests.
 
-1. Identify the goal, audience, constraints and independently useful
-   deliverables. Derive roles from the task. A research brief may need
-   source review and synthesis, a design critique may need accessibility
-   and usability reviews, and a software change may need implementation
-   and regression checks. Use only roles that contribute to the request.
-   Read the guide for the running client, relative to this skill directory.
-   Identify it by the session and its tools. A model name or shared
-   installation path alone cannot identify the client.
+1. Identify the client from the session and tools. Read only its guide.
    - [Codex](references/codex.md)
    - [Claude Code](references/claude-code.md)
    - [Cursor and Grok Build Agents Window](references/cursor.md)
    - [Grok Build Terminal UI](references/grok-build.md)
-2. Check the available models, delegation tools and live capacity as far as
-   the host allows. Distinguish verified limits from assumptions. If the
-   host cannot delegate, say so and offer a planning-only or solo option.
-3. Use the current chat as lead by default. If a separate lead is needed,
-   include the main chat as dispatcher. Respect requested models and team
-   size. Default to a ceiling of eight concurrent agents **including the
-   main chat**. The user can change this ceiling. Count any existing active
-   agents and respect lower runtime limits. Use fewer agents when tasks
-   overlap. Schedule larger rosters in waves when necessary.
-4. Apply [Model selection](#model-selection) to every assignable role.
-   State the goal, proposed headcount and known capacity. Label unknown
-   capacity as unverified. Show a **Proposed team** table with one row per
-   agent, including the main chat. Use the columns **Agent**, **Model**,
-   **Responsibility**, **Starts** and **Why this model**. Give each role
-   a concrete output and dependency. Identify the model or routing policy.
-   Summarize the key handoff in one sentence.
+2. Check live models, tools and capacity. If delegation is unavailable,
+   explain and offer planning or solo work. Default ceiling is eight including
+   the main chat. Respect user changes and lower host limits, count existing
+   agents and schedule overflow in waves.
+3. Define outputs, dependencies and acceptance checks. Respect requested
+   models and headcount. Lead in the current chat. Count the main dispatcher
+   if a separate lead is needed. Never add a lead solely to switch models.
+   Compare solo with the smallest useful team. Group work sharing context.
+   Split for faster delivery, substantial leader token savings or independent
+   verification. Skip handoffs that cost more than they save.
+4. Apply [Model selection](#model-selection). State goal, headcount and
+   capacity (mark unknown limits unverified). Show a **Proposed team** table
+   including the main chat with **Agent**, **Model**, **Responsibility**,
+   **Starts** and **Why this model**. Give each role a concrete output,
+   dependency and brief reason. Summarize the handoff in one sentence.
 
 ## Model selection
 
-Default to the **cheapest capable model for each assignment**, including a
-separate lead. Respect explicit user choices, budgets and quality or speed
-requirements. Identify a fixed main chat or required model as such. Do not
-start an extra agent just to change the lead model.
-
-1. Define what success requires. Filter available options by tool access,
-   input formats, context length and the judgment needed to meet the
-   acceptance criteria. A model that cannot use a required tool is ineligible.
-2. Compare the expected cost of completing the assignment among eligible
-   options. Prefer the user's current plan rates, credits or usage multipliers
-   when available. Consider input and output volume, extra calls and likely
-   rework. A lower input rate alone may cost more for an output-heavy task.
-3. If comparable costs are unavailable, use an explicitly identified
-   economy tier or the lightest suitable model as a heuristic. Label the
-   choice **estimated**. If routing is opaque or fixed, state **cost unknown**
-   and show the routing policy. Never invent prices or claim verified savings.
-4. Give a short reason in each row. When passing over a cheaper model, name
-   the specific capability, constraint or observed failure that justifies it.
-   A senior title alone does not require a premium model.
+1. Require tools, permissions, formats, context and judgment sufficient for
+   each check. Use the lowest sufficient supported effort. Account for the
+   risk of undetected errors. Identify fixed models and routing policies.
+2. Compare whole plans using current plan rates, credits or multipliers.
+   Include input, output, repeated context, retries, leader briefing, review
+   and integration. Estimate time through verification along the longest
+   dependent sequence including startup and capacity limits. Parallel work
+   overlaps. Avoid paying to accelerate work that cannot shorten delivery.
+3. Honor user priorities and budgets. Default to lowest expected total cost
+   meeting quality and timing needs. For comparable costs prefer earlier
+   completion, then fewer leader tokens. Explain premiums with a specific
+   requirement or observed failure.
+4. Without comparable rates, label an economy or lightweight choice
+   **estimated**. For opaque or fixed routing without rates show the route
+   and **cost unknown**. Label speed estimates. Never infer price from speed
+   or promise unmeasured savings.
 
 ## Approval
 
-For a proposal alone, deliver the roster and stop. For an execution request,
+For proposals only, stop after the roster. For execution, including solo,
 ask "Do you approve this team to start, or would you like to change any
-models or responsibilities?" **End the turn and wait.** This also applies
-to solo proposals.
+models or responsibilities?" **End the turn and wait.**
 
-- A later explicit approval of the latest roster, such as "go ahead" in
-  response to the start question, authorizes execution. A later request
-  to start the proposed team also counts. Silence, elapsed time and the
-  initial task request do not count.
-- If the user edits the roster, preserve unaffected assignments, show the
-  complete revised table and wait for approval again. Answer questions
-  without starting work. Stop if the user declines.
-- Approval applies to the agreed task and assignments. Before changing
-  membership, model or responsibility, explain the reason and obtain
-  approval of the revised roster. Pause affected work until then.
-  If a worker falls short, identify the failed criterion and propose the
-  least expensive capable replacement. Never upgrade or downgrade silently.
+Only later explicit approval or a request to start the latest roster counts.
+Questions, silence and the initial request do not. Stop if declined.
+For membership, model or responsibility changes, pause affected work,
+explain why, preserve unaffected roles, show the full revised table and
+obtain fresh approval. Never substitute silently.
 
 ## Execution
 
-Use the host guide to dispatch only the approved agents. Agree on shared
-definitions, output formats or interfaces. Assign one owner to each writable file, final
-artifact or interactive session. If using a separate lead, have it return
-worker briefs to the main chat for dispatch.
+Dispatch only approved roles using the client guide. A separate lead returns
+briefs to the dispatcher. Agree on interfaces. Give each writable file,
+final artifact or interactive session one owner. Respect permissions.
 
-Give each worker a self-contained brief covering its assignment, relevant
-user constraints, source locations, permitted actions, write scope if any,
-expected result and completion criteria. Tell workers to report evidence
-and blockers to the lead and leave further delegation to the main chat.
+Prefer fresh context where supported. Send the goal, essential constraints,
+source pointers, permitted actions, write scope, output and acceptance check.
+Include necessary facts unavailable from those sources. Only the main chat
+delegates. Launch independent work together and release dependent work as
+inputs arrive.
 
-Launch independent workers together before waiting for results. Schedule
-dependent tasks when inputs arrive. Reuse agents for follow-ups within
-their approved assignments where supported. Respect the host's permissions
-and the user's authorization throughout.
+Ask workers to verify locally and return a verdict, artifact or source
+locations, check results and unresolved risks. Aim for 120 words per report
+unless evidence or the deliverable requires more. Keep logs in place.
+Interrupt only for blockers, conflicts or decisions. Preserve material caveats.
 
-Review the actual outputs, resolve conflicts and verify the combined result
-against the request. Match the check to the work, such as tracing claims to
-sources, reconciling figures or exercising a user interaction.
-Report the deliverable, each participating agent's
-model and contribution, skipped assignments and any unverified gaps.
+Reuse workers for in-scope follow-ups where supported. For a failed check,
+send the specific gap back once if a focused correction is promising. For
+capability gaps propose the cheapest qualified replacement under
+[Approval](#approval).
+
+Inspect actual outputs and decisive evidence. Resolve conflicts and verify
+the combined result against the request. Deliver it with a compact account
+of participating models and contributions, skipped work and unverified gaps.

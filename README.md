@@ -10,8 +10,8 @@ Reusable workflows for **Codex**, **Claude Code**, **Cursor** and
 ## Agent Team
 
 See who will do the work before any subagent starts. [Agent Team](skills/agent-team/SKILL.md)
-proposes the **cheapest capable model for each assignment** and explains
-each choice. Change an assignment, ask a question or approve the team.
+proposes the **lowest-cost team expected to meet your quality and timing needs**
+and explains each choice. Change an assignment, ask a question or approve the team.
 Use it to compare research findings, reconcile a spreadsheet, critique a
 design, plan a launch or implement a software change.
 
@@ -50,9 +50,19 @@ recognize `.cursor/skills/agent-team/`.
 ### How model selection works
 
 The skill first checks which models can meet each assignment's requirements
-for tools, context and reasoning. It compares the expected cost of completing
-the work using available plan rates or credits. For a long report, output
-costs may matter more than input costs.
+for tools, context and reasoning. It compares the whole job, including
+briefing, repeated context, retries, review and integration. A quick task
+can stay with the lead. Independent work can run in parallel. At comparable
+cost it favors earlier delivery, then fewer leader tokens.
+
+For example, assume two independent checks take six and seven minutes,
+with two minutes for final review. The work takes nine minutes after
+dispatch. Speeding up the six-minute check alone saves no delivery time.
+
+Workers get focused briefs and verify their work locally. Reports aim for
+120 words with evidence locations, check results and unresolved risks.
+Longer reports are welcome when the evidence or deliverable requires them.
+The lead checks the actual outputs before delivery.
 
 When comparable rates are hidden, the assistant labels a lightweight choice
 **estimated** or marks opaque routing **cost unknown**. It cannot guarantee

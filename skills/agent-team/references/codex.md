@@ -30,7 +30,8 @@ that constraint in the proposal. A role label cannot switch the main model.
 ## After approval
 
 Use the host's native subagent tool, such as `collaboration.spawn_agent`.
-When using this tool with an explicit model or effort override, set
+Prefer a fresh context for bounded assignments. For an explicit model or
+effort override, set
 `fork_turns="none"` and include all necessary context in the brief.
 Use a distinct task name for each worker. Follow the tool's available
 parameters and rules for model selection. If an approved model cannot

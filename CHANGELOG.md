@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+- Compare solo and team plans on cost through verification, timing and leader token use.
+- Prefer focused briefs, local checks and concise evidence reports with room for caveats.
+- Keep approval before dispatch and changes to the roster.
+
 ## 1.2.0 · 2026-12-22
 
 - Made the cheapest capable model the default for each assignable role across all supported clients.
