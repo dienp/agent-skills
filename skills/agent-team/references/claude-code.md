@@ -14,8 +14,10 @@ costs cannot be inferred from API prices alone.
 
 ## After approval
 
-Group independent Agent calls in one response. For an approved override,
-pass a supported alias such as `haiku` or `sonnet` in `model`. Omit that
+Group ready Agent calls in one response. In Fleet, check that the
+effective route stays in the approved pool before any switch.
+For an approved override, pass a supported alias such as `haiku` or
+`sonnet` in `model`. Omit that
 argument for configured routing. The argument accepts neither full IDs
 nor `inherit`. Choose a write-capable role for edits. Check partial results
 before resuming a worker. Distinguish the requested alias from a confirmed

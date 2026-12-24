@@ -30,6 +30,12 @@ Check the slash menu in Cursor and Grok Build and `/skills` in the terminal.
 
 ## Check the conversation
 
+Run the [Fleet cases](benchmarks/agent-team/fleet/README.md) in addition
+to the Standard checks below. Include the mode, available worker slots,
+actual model restrictions, timing and any untested client. Exercise a
+handoff in each direction. A previous note can suggest a check but must
+never authorize work. Keep private prompts and data out of published records.
+
 Try the [example](examples/agent-team/README.md) in each supported client.
 Check that the first reply proposes the roster and stops, a question leaves
 the proposal pending, and an edit produces a full revised roster. Use a

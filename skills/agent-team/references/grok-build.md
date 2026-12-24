@@ -22,7 +22,9 @@ routing “host-selected, cost unknown”.
 
 Use the task tool for approved child sessions. Group independent calls
 when supported. Leave model settings and permissions unchanged. If the
-tool cannot honor the approved routing, return to the proposal.
+tool cannot honor the approved routing, return to the proposal. In Fleet,
+first check for another approved route with the required tools. Reserve
+shell checks for a permitted worker that can actually run them.
 
 [Subagents](https://docs.grok.com/build/features/subagents) ·
 [Model routing](https://docs.grok.com/build/settings/reference)

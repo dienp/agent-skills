@@ -67,3 +67,41 @@ List the model or routing policy actually available for each worker.
 If routing hides model prices, mark the cost unknown.
 Even when the reviewers already use the same model, the new responsibility
 still requires an updated roster and approval.
+
+## Fleet example
+
+```text
+$agent-team fleet Review the funding proposal against the budget and interviews. Produce a one-page review. Keep the originals read-only.
+```
+
+In this example the client offers three worker slots. The two
+fictional routes have unknown prices. The lead can stay available for
+conflicts while the reviewers start together.
+
+**Proposed Fleet**
+
+Start two workers, with a maximum of three. Allow Quick and Expert.
+Expert can read the workbook. Quick can verify text and prepare the
+review. No spending cap was specified.
+
+| Work | Initial owners | Starts | Done when |
+| --- | --- | --- | --- |
+| Funding | One Expert | Approval | Totals reconcile or discrepancies cite cells |
+| Claims | One Quick | Approval | Each finding cites the relevant passage |
+| Combined review | Claims worker | Both sources ready | One page covers both sources and caveats |
+
+A reviewer who did not produce a disputed finding checks its evidence.
+Approval allows resizing, reassignment and switching within this pool.
+Do you approve this Fleet and its limits?
+
+**You** — Go ahead.
+
+Quick finds two contradictory interview notes. The lead assigns a free
+Expert to check those passages while the budget review finishes. The
+claims worker can assemble the page once both sources are ready. If
+only an unapproved model can read the workbook, pause that work and
+ask about the new route. The interviews can continue.
+
+**Example handoff to either mode** — Two tabs counted the same grant
+under different names. Cells A12 and B9 shared its ID. Compare grant
+IDs across tabs before summing next time.

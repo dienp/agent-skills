@@ -19,6 +19,9 @@ Send independent Task calls in one message. Supply the relevant context
 because new workers start without the chat history. Track background
 tasks to a final result and keep worker IDs for follow-ups. For isolated
 checkouts, review and integrate each change before running combined checks.
+In Fleet, have one integration owner combine ready changes and send the
+reviewer the integrated revision. Recheck tool access when switching
+between cloud and local workers.
 
 [Cursor subagents](https://cursor.com/docs/context/subagents) ·
 [Agents Window subagents](https://docs.grok.com/build/agents-window/subagents)

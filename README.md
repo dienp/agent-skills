@@ -9,11 +9,13 @@ Reusable workflows for **Codex**, **Claude Code**, **Cursor** and
 
 ## Agent Team
 
-See who will do the work before any subagent starts. [Agent Team](skills/agent-team/SKILL.md)
-proposes the **lowest-cost team expected to meet your quality and timing needs**
-and explains each choice. Change an assignment, ask a question or approve the team.
-Use it to compare research findings, reconcile a spreadsheet, critique a
-design, plan a launch or implement a software change.
+[Agent Team](skills/agent-team/SKILL.md) proposes a plan and waits for
+your approval before anyone starts. Use it to compare research findings,
+reconcile a spreadsheet, critique a design or implement a software change.
+
+**New in [v1.3.0](CHANGELOG.md#130--2026-12-24)** · Choose
+[Standard or Fleet](#choose-standard-or-fleet) and see
+[what the latest benchmark taught us](#lessons-from-mothlight).
 
 ### Install
 
@@ -29,9 +31,10 @@ For all your projects, replace `--project` with `--global`. Choose one
 scope to avoid duplicate entries. Back up any custom skill with the same
 name before replacing it.
 
-For a manual install, extract the `agent-team` folder from the
-[release ZIP](https://github.com/dienp/agent-skills/releases/latest)
-to the project path below. Include its `references/` folder.
+For a manual install, extract the complete `skills/agent-team/` folder
+from the [v1.3.0 ZIP](https://github.com/dienp/agent-skills/archive/refs/tags/v1.3.0.zip)
+to the project path below. Keep `references/` with the skill. It contains
+the separate Standard, Fleet and client guides.
 
 | Client | Project path | Try it |
 | --- | --- | --- |
@@ -47,7 +50,77 @@ between both Grok interfaces, copy the folder to
 `~/.agents/skills/agent-team/`. Cursor and the Agents Window also
 recognize `.cursor/skills/agent-team/`.
 
-### How model selection works
+### Choose Standard or Fleet
+
+**Standard** is the default. Choose it when you want the least expensive
+plan expected to meet your deadline and quality requirements, or when
+you want to approve each change of assignment.
+
+**Fleet** prioritizes the earliest verified finish. Choose it when work
+can proceed in parallel and you want the lead to adapt within agreed
+limits. Request it explicitly with `$agent-team fleet` in Codex or
+`/agent-team fleet` in Claude Code, Cursor and Grok Build.
+
+```text
+$agent-team fleet Update the API, client and docs. Check backward compatibility.
+```
+
+| Decision | [Standard](skills/agent-team/references/standard.md) | [Fleet](skills/agent-team/references/fleet.md) |
+| --- | --- | --- |
+| Optimize for | Lowest feasible cost, then earlier verification and fewer leader tokens | Earliest verified finish, then less leader work and lower total cost |
+| Concurrent agents | Default ceiling of eight including the leader | Up to 16 workers plus the leader |
+| Approve | Exact roster, models and responsibilities | Strategy, worker limit, model pool and other bounds |
+| Change the team | Review and approve a revised roster | Resize, reassign or replace workers within approved limits |
+| Lead | Can own substantial work | Coordinates workers, delegates integration and reviews exceptions |
+
+Both modes respect host limits, permissions and budgets. Reviewers and
+integrators count toward the worker limit. A host with four total slots
+including this chat can run at most three workers. Fleet pauses affected
+work and asks before exceeding approved limits. Switching modes requires
+a new proposal.
+
+**When does Fleet help?** In a [fictional planning exercise](benchmarks/agent-team/fleet/README.md#paired-decision-test),
+two modules needed an independent integration check. With a 15-minute
+deadline, Standard picked a 13-minute plan for 3 credits. Fleet picked
+a 7-minute plan for 9 credits. A 4-credit cap led both to the same
+13-minute plan. Paying for a faster worker on the shorter branch would
+have made no difference to delivery.
+
+[See a Fleet approval and recovery example](examples/agent-team/README.md#fleet-example).
+
+### Lessons from Mothlight
+
+In one [modified Mothlight trial](benchmarks/agent-team/mothlight/fleet.md),
+two workers built the game while a third prepared independent checks.
+The first submission was frozen after **8m 54s**. The replacement grader
+then recorded 57 passes and zero failures across 58 planned checks.
+The silent fixture left sound playback untested. All 12 layout inspections
+passed. The original fixture and grader were unavailable, and there was
+no matched Standard run. This trial cannot establish a general speedup.
+
+Both modes apply the [lessons](skills/agent-team/references/lessons.md).
+
+- **Prepare checks early.** About 208 seconds of grader preparation
+  overlapped development. The grader only saw the game after submission.
+- **Inspect the output.** A passing interaction test missed text that
+  was absent from a 360-pixel-wide upgrade screen. One screenshot showed
+  the owner what to fix.
+- **Match evidence to the version.** A late edit left one signoff stale.
+  Record the revision or input hashes with each result and repeat affected
+  checks before delivery.
+- **Look beyond win counts.** All six moving runs won. Both stationary
+  controls lost, yet survived about 73 seconds and reached the boss.
+  Those milestones reveal more about difficulty than the two losses alone.
+- **Keep leader reports short.** Send a verdict, tested version and evidence
+  link. Surface problems immediately. When measuring usage, separate new
+  input, cached input and output. Historical visible-text counts and session
+  counters measure different things.
+
+A handoff can carry a verified observation, supporting evidence and a
+suggested check into either mode. Recheck it against the current task.
+Past approvals never carry over.
+
+### How Standard selects models
 
 The skill checks which models the session can actually assign. A client
 may list several models while requiring workers to inherit the main chat's
@@ -74,7 +147,7 @@ cannot enforce a spending limit on your account.
 The current chat keeps its model. Changes to approved assignments, including
 upgrades after a failed attempt, require your approval.
 
-### What happens next
+### Standard approval example
 
 For a release brief based on merged pull requests, suppose you need
 parallel research and compatibility checks before a deadline, followed by
@@ -97,7 +170,7 @@ their results and reports what was verified.
 
 [See an approval conversation and client examples →](examples/agent-team/README.md)
 
-### How many agents run?
+### How Standard sizes a team
 
 The lead compares working alone, pairing with one worker and using a
 larger team. It also considers different ways to divide the same work.
@@ -112,14 +185,11 @@ for delegation to break even.
 For a single integrated change, the lead can build the feature while one
 worker writes independent tests against a stable interface. The plan
 allows time for the slower branch, handoffs and final checks. Each
-additional worker needs a reason to join. Each check has an owner. Workers verify
-locally and report paths, evidence and unresolved risks in about 120 words.
-Longer reports are welcome when the evidence or deliverable requires them.
+additional worker needs a reason to join. Each check has an owner.
 At a shared coding interface, both sides agree on a small runnable test
-before implementation. The lead checks the integrated result early and
-opens relevant source for failures, risks or unresolved questions. Required
-reviews still apply. The original owner can take a reproducible issue while
-the lead continues independent work.
+before implementation. Workers verify locally. The lead checks integration
+early and can return a reproducible issue to its owner while independent
+work continues. Required reviews still apply.
 
 Track total leader input and output alongside the amount of worker code
 read. A full-file replacement can use up the savings from several avoided

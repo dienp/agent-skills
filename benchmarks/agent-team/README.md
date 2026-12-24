@@ -1,5 +1,8 @@
 # Agent Team benchmark · 23 December 2026
 
+For the new modes see the [Standard and Fleet comparison](fleet/README.md).
+The results below predate Fleet.
+
 The revised skill used **15.5% fewer visible leader tokens** across eight
 routing cases and three repetitions of a launch review. Both versions made
 the same eight routing decisions and preserved all ten required findings

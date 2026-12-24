@@ -1,5 +1,8 @@
 # Mothlight · Astra solo and Astra leading Sol and Luna
 
+For a fresh trial use the [single-build Fleet prompt](fleet.md).
+The historical results below do not include Fleet.
+
 **Astra solo used fewer leader tokens and cost less at the example
 rates. The team finished sooner in both trials.** The margin fell from
 116.5 seconds to 14.5 seconds in the repeat. Across two pairs on one

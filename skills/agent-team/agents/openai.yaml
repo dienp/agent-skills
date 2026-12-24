@@ -1,4 +1,4 @@
 interface:
   display_name: "Agent Team"
-  short_description: "Balance cost, speed and leader tokens with approval"
-  default_prompt: "Use $agent-team to propose the lowest-cost team meeting quality and timing needs, minimize leader tokens, explain the choices, and wait for my approval before starting."
+  short_description: "Plan a cost-efficient team or a fast Fleet with approval"
+  default_prompt: "Use $agent-team to propose a team for my task, protect leader context and wait for my approval before starting."
