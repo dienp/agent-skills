@@ -1,0 +1,1736 @@
+{
+  "first": {
+    "360": {
+      "width": 360,
+      "height": 640,
+      "errors": [],
+      "mode": "choice",
+      "choices": [
+        "Foxfire",
+        "Honeysuckle",
+        "Sporeburst"
+      ],
+      "calls": [
+        {
+          "text": "Choose a gift",
+          "box": [
+            86.6,
+            61.3,
+            275.1,
+            92.3
+          ]
+        },
+        {
+          "text": "LEVEL  2   •   NECTAR FULL",
+          "box": [
+            79.3,
+            104.9,
+            280.7,
+            114.9
+          ]
+        },
+        {
+          "text": "Foxfire",
+          "box": [
+            193.4,
+            193.4,
+            258,
+            208.4
+          ]
+        },
+        {
+          "text": "+45% base bolt damage",
+          "box": [
+            141.6,
+            223.3,
+            309.7,
+            238.3
+          ]
+        },
+        {
+          "text": "1",
+          "box": [
+            34.3,
+            173.2,
+            40.3,
+            182.2
+          ]
+        },
+        {
+          "text": "Honeysuckle",
+          "box": [
+            168.7,
+            338.4,
+            282.7,
+            358.4
+          ]
+        },
+        {
+          "text": "Fly faster and draw nectar",
+          "box": [
+            135.4,
+            368.3,
+            317.2,
+            383.3
+          ]
+        },
+        {
+          "text": "from farther",
+          "box": [
+            182.3,
+            386.3,
+            269.3,
+            397.3
+          ]
+        },
+        {
+          "text": "2",
+          "box": [
+            34.3,
+            318.2,
+            41.3,
+            327.2
+          ]
+        },
+        {
+          "text": "Sporeburst",
+          "box": [
+            176.9,
+            483.4,
+            275.9,
+            503.4
+          ]
+        },
+        {
+          "text": "Fallen foes burst and damage",
+          "box": [
+            122.3,
+            513.3,
+            330,
+            528.3
+          ]
+        },
+        {
+          "text": "neighbors",
+          "box": [
+            191,
+            531.3,
+            261.6,
+            546.3
+          ]
+        },
+        {
+          "text": "3",
+          "box": [
+            34.3,
+            463.2,
+            41.3,
+            472.2
+          ]
+        }
+      ],
+      "outside": [],
+      "overlaps": []
+    },
+    "390": {
+      "width": 390,
+      "height": 844,
+      "errors": [],
+      "mode": "choice",
+      "choices": [
+        "Foxfire",
+        "Honeysuckle",
+        "Sporeburst"
+      ],
+      "calls": [
+        {
+          "text": "Choose a gift",
+          "box": [
+            101.6,
+            163.3,
+            290.1,
+            194.3
+          ]
+        },
+        {
+          "text": "LEVEL  2   •   NECTAR FULL",
+          "box": [
+            94.3,
+            206.9,
+            295.7,
+            216.9
+          ]
+        },
+        {
+          "text": "Foxfire",
+          "box": [
+            208.4,
+            295.4,
+            273,
+            310.4
+          ]
+        },
+        {
+          "text": "+45% base bolt damage",
+          "box": [
+            156.6,
+            325.3,
+            324.7,
+            340.3
+          ]
+        },
+        {
+          "text": "1",
+          "box": [
+            35.8,
+            275.2,
+            41.8,
+            284.2
+          ]
+        },
+        {
+          "text": "Honeysuckle",
+          "box": [
+            183.7,
+            440.4,
+            297.7,
+            460.4
+          ]
+        },
+        {
+          "text": "Fly faster and draw nectar from",
+          "box": [
+            131.4,
+            470.3,
+            350.4,
+            485.3
+          ]
+        },
+        {
+          "text": "farther",
+          "box": [
+            216.3,
+            488.3,
+            265.3,
+            499.3
+          ]
+        },
+        {
+          "text": "2",
+          "box": [
+            35.8,
+            420.2,
+            42.8,
+            429.2
+          ]
+        },
+        {
+          "text": "Sporeburst",
+          "box": [
+            191.9,
+            585.4,
+            290.9,
+            605.4
+          ]
+        },
+        {
+          "text": "Fallen foes burst and damage",
+          "box": [
+            137.3,
+            615.3,
+            345,
+            630.3
+          ]
+        },
+        {
+          "text": "neighbors",
+          "box": [
+            206,
+            633.3,
+            276.6,
+            648.3
+          ]
+        },
+        {
+          "text": "3",
+          "box": [
+            35.8,
+            565.2,
+            42.8,
+            574.2
+          ]
+        }
+      ],
+      "outside": [],
+      "overlaps": []
+    },
+    "844": {
+      "width": 844,
+      "height": 390,
+      "errors": [],
+      "mode": "choice",
+      "choices": [
+        "Foxfire",
+        "Honeysuckle",
+        "Sporeburst"
+      ],
+      "calls": [
+        {
+          "text": "Choose a gift",
+          "box": [
+            332,
+            35.6,
+            513.1,
+            66.6
+          ]
+        },
+        {
+          "text": "LEVEL  2   •   NECTAR FULL",
+          "box": [
+            321.3,
+            78.7,
+            522.7,
+            88.7
+          ]
+        },
+        {
+          "text": "Foxfire",
+          "box": [
+            129.4,
+            243.9,
+            200.3,
+            259.9
+          ]
+        },
+        {
+          "text": "+45% base bolt damage",
+          "box": [
+            80.7,
+            274.2,
+            248.8,
+            289.2
+          ]
+        },
+        {
+          "text": "1",
+          "box": [
+            59.3,
+            124.8,
+            65.3,
+            133.8
+          ]
+        },
+        {
+          "text": "Honeysuckle",
+          "box": [
+            359.4,
+            243.9,
+            484.4,
+            264.9
+          ]
+        },
+        {
+          "text": "Fly faster and draw nectar",
+          "box": [
+            331.5,
+            274.2,
+            513.3,
+            289.2
+          ]
+        },
+        {
+          "text": "from farther",
+          "box": [
+            378.4,
+            292.2,
+            465.4,
+            303.2
+          ]
+        },
+        {
+          "text": "2",
+          "box": [
+            316.3,
+            124.8,
+            323.3,
+            133.8
+          ]
+        },
+        {
+          "text": "Sporeburst",
+          "box": [
+            625.3,
+            243.9,
+            734.1,
+            264.9
+          ]
+        },
+        {
+          "text": "Fallen foes burst and damage",
+          "box": [
+            575.4,
+            274.2,
+            783.1,
+            289.2
+          ]
+        },
+        {
+          "text": "neighbors",
+          "box": [
+            644.1,
+            292.2,
+            714.7,
+            307.2
+          ]
+        },
+        {
+          "text": "3",
+          "box": [
+            573.3,
+            124.8,
+            580.3,
+            133.8
+          ]
+        }
+      ],
+      "outside": [],
+      "overlaps": []
+    },
+    "1280": {
+      "width": 1280,
+      "height": 720,
+      "errors": [],
+      "mode": "choice",
+      "choices": [
+        "Foxfire",
+        "Honeysuckle",
+        "Sporeburst"
+      ],
+      "calls": [
+        {
+          "text": "Choose a gift",
+          "box": [
+            493.5,
+            139.5,
+            789.5,
+            188
+          ]
+        },
+        {
+          "text": "LEVEL  2   •   NECTAR FULL",
+          "box": [
+            508.1,
+            205.6,
+            771.9,
+            218.7
+          ]
+        },
+        {
+          "text": "Foxfire",
+          "box": [
+            257,
+            425.7,
+            349.8,
+            446.6
+          ]
+        },
+        {
+          "text": "+45% base bolt damage",
+          "box": [
+            193.2,
+            465.4,
+            413.3,
+            485
+          ]
+        },
+        {
+          "text": "1",
+          "box": [
+            165.2,
+            258.8,
+            173,
+            270.6
+          ]
+        },
+        {
+          "text": "Honeysuckle",
+          "box": [
+            558,
+            425.7,
+            721.7,
+            453.2
+          ]
+        },
+        {
+          "text": "Fly faster and draw nectar",
+          "box": [
+            521.6,
+            465.4,
+            759.5,
+            485
+          ]
+        },
+        {
+          "text": "from farther",
+          "box": [
+            582.9,
+            488.9,
+            696.8,
+            503.3
+          ]
+        },
+        {
+          "text": "2",
+          "box": [
+            501.6,
+            258.8,
+            510.8,
+            270.6
+          ]
+        },
+        {
+          "text": "Sporeburst",
+          "box": [
+            906.1,
+            425.7,
+            1048.5,
+            453.2
+          ]
+        },
+        {
+          "text": "Fallen foes burst and damage",
+          "box": [
+            840.9,
+            465.4,
+            1112.7,
+            485
+          ]
+        },
+        {
+          "text": "neighbors",
+          "box": [
+            930.8,
+            488.9,
+            1023.2,
+            508.6
+          ]
+        },
+        {
+          "text": "3",
+          "box": [
+            838,
+            258.8,
+            847.2,
+            270.6
+          ]
+        }
+      ],
+      "outside": [],
+      "overlaps": []
+    }
+  },
+  "second": {
+    "360": {
+      "width": 360,
+      "height": 640,
+      "errors": [],
+      "mode": "choice",
+      "choices": [
+        "Starfall",
+        "Silkwing",
+        "Silver Veil"
+      ],
+      "calls": [
+        {
+          "text": "LEVEL  2",
+          "box": [
+            133.3,
+            73.4,
+            224.5,
+            86.4
+          ]
+        },
+        {
+          "text": "Choose a blessing",
+          "box": [
+            68.9,
+            117.5,
+            292.1,
+            144.5
+          ]
+        },
+        {
+          "text": "Starfall",
+          "box": [
+            173.3,
+            196.4,
+            246,
+            212.4
+          ]
+        },
+        {
+          "text": "Every fourth volley bursts on",
+          "box": [
+            109.7,
+            226.3,
+            309.7,
+            241.3
+          ]
+        },
+        {
+          "text": "impact",
+          "box": [
+            186.3,
+            245.8,
+            234,
+            260.8
+          ]
+        },
+        {
+          "text": "1",
+          "box": [
+            317,
+            186.5,
+            323,
+            196.5
+          ]
+        },
+        {
+          "text": "Silkwing",
+          "box": [
+            167.5,
+            328.3,
+            252.7,
+            349.3
+          ]
+        },
+        {
+          "text": "Move 15% faster and pull",
+          "box": [
+            121.5,
+            358.1,
+            297.3,
+            373.1
+          ]
+        },
+        {
+          "text": "nectar from farther",
+          "box": [
+            142.3,
+            377.6,
+            277.2,
+            388.6
+          ]
+        },
+        {
+          "text": "2",
+          "box": [
+            317,
+            318.3,
+            325,
+            328.3
+          ]
+        },
+        {
+          "text": "Silver Veil",
+          "box": [
+            160,
+            460.1,
+            259.3,
+            476.1
+          ]
+        },
+        {
+          "text": "Recover a heart and gain",
+          "box": [
+            122.6,
+            490,
+            296.8,
+            505
+          ]
+        },
+        {
+          "text": "longer hit immunity",
+          "box": [
+            140.4,
+            509.5,
+            279.6,
+            524.5
+          ]
+        },
+        {
+          "text": "3",
+          "box": [
+            317,
+            450.2,
+            325,
+            460.2
+          ]
+        },
+        {
+          "text": "Tap a blessing or press 1, 2, 3",
+          "box": [
+            63.4,
+            589.3,
+            295.9,
+            605.3
+          ]
+        }
+      ],
+      "outside": [],
+      "overlaps": []
+    },
+    "390": {
+      "width": 390,
+      "height": 844,
+      "errors": [],
+      "mode": "choice",
+      "choices": [
+        "Starfall",
+        "Silkwing",
+        "Silver Veil"
+      ],
+      "calls": [
+        {
+          "text": "LEVEL  2",
+          "box": [
+            146.1,
+            172.4,
+            242.1,
+            186.4
+          ]
+        },
+        {
+          "text": "Choose a blessing",
+          "box": [
+            74.6,
+            216.9,
+            316.2,
+            245.9
+          ]
+        },
+        {
+          "text": "Starfall",
+          "box": [
+            190.6,
+            298.9,
+            263.3,
+            314.9
+          ]
+        },
+        {
+          "text": "Every fourth volley bursts on",
+          "box": [
+            127,
+            331.6,
+            327,
+            346.6
+          ]
+        },
+        {
+          "text": "impact",
+          "box": [
+            203.6,
+            351.1,
+            251.3,
+            366.1
+          ]
+        },
+        {
+          "text": "1",
+          "box": [
+            345.5,
+            286.2,
+            351.5,
+            296.2
+          ]
+        },
+        {
+          "text": "Silkwing",
+          "box": [
+            184.8,
+            441.9,
+            270,
+            462.9
+          ]
+        },
+        {
+          "text": "Move 15% faster and pull",
+          "box": [
+            138.8,
+            474.6,
+            314.6,
+            489.6
+          ]
+        },
+        {
+          "text": "nectar from farther",
+          "box": [
+            159.6,
+            494.1,
+            294.5,
+            505.1
+          ]
+        },
+        {
+          "text": "2",
+          "box": [
+            345.5,
+            429.2,
+            353.5,
+            439.2
+          ]
+        },
+        {
+          "text": "Silver Veil",
+          "box": [
+            177.3,
+            584.9,
+            276.6,
+            600.9
+          ]
+        },
+        {
+          "text": "Recover a heart and gain",
+          "box": [
+            139.9,
+            617.6,
+            314.1,
+            632.6
+          ]
+        },
+        {
+          "text": "longer hit immunity",
+          "box": [
+            157.7,
+            637.1,
+            296.9,
+            652.1
+          ]
+        },
+        {
+          "text": "3",
+          "box": [
+            345.5,
+            572.2,
+            353.5,
+            582.2
+          ]
+        },
+        {
+          "text": "Tap a blessing or press 1, 2, 3",
+          "box": [
+            78.4,
+            756.9,
+            310.9,
+            772.9
+          ]
+        }
+      ],
+      "outside": [],
+      "overlaps": []
+    },
+    "844": {
+      "width": 844,
+      "height": 390,
+      "errors": [],
+      "mode": "choice",
+      "choices": [
+        "Starfall",
+        "Silkwing",
+        "Silver Veil"
+      ],
+      "calls": [
+        {
+          "text": "LEVEL  2",
+          "box": [
+            387,
+            21.7,
+            455.1,
+            30.7
+          ]
+        },
+        {
+          "text": "Choose a blessing",
+          "box": [
+            303.1,
+            59.6,
+            541.9,
+            88.6
+          ]
+        },
+        {
+          "text": "Starfall",
+          "box": [
+            116,
+            219,
+            204.4,
+            238
+          ]
+        },
+        {
+          "text": "Every fourth volley bursts",
+          "box": [
+            59,
+            259.6,
+            260.8,
+            275.6
+          ]
+        },
+        {
+          "text": "on impact",
+          "box": [
+            119.6,
+            281.7,
+            199.3,
+            297.7
+          ]
+        },
+        {
+          "text": "1",
+          "box": [
+            57.8,
+            130.4,
+            64.8,
+            140.4
+          ]
+        },
+        {
+          "text": "Silkwing",
+          "box": [
+            371.5,
+            219,
+            473.6,
+            244
+          ]
+        },
+        {
+          "text": "Move 15% faster and pull",
+          "box": [
+            322.3,
+            259.6,
+            521.3,
+            275.6
+          ]
+        },
+        {
+          "text": "nectar from farther",
+          "box": [
+            345.9,
+            281.7,
+            499.1,
+            293.7
+          ]
+        },
+        {
+          "text": "2",
+          "box": [
+            320.3,
+            130.4,
+            329.3,
+            140.4
+          ]
+        },
+        {
+          "text": "Silver Veil",
+          "box": [
+            625,
+            219,
+            745.3,
+            238
+          ]
+        },
+        {
+          "text": "Recover a heart and gain",
+          "box": [
+            586,
+            259.6,
+            783.4,
+            275.6
+          ]
+        },
+        {
+          "text": "longer hit immunity",
+          "box": [
+            606.2,
+            281.7,
+            764.1,
+            297.7
+          ]
+        },
+        {
+          "text": "3",
+          "box": [
+            582.8,
+            130.4,
+            590.8,
+            140.4
+          ]
+        },
+        {
+          "text": "Tap a blessing or press 1, 2, 3",
+          "box": [
+            332.8,
+            353.5,
+            510.7,
+            366.5
+          ]
+        }
+      ],
+      "outside": [],
+      "overlaps": []
+    },
+    "1280": {
+      "width": 1280,
+      "height": 720,
+      "errors": [],
+      "mode": "choice",
+      "choices": [
+        "Starfall",
+        "Silkwing",
+        "Silver Veil"
+      ],
+      "calls": [
+        {
+          "text": "LEVEL  2",
+          "box": [
+            591.1,
+            146,
+            687.1,
+            160
+          ]
+        },
+        {
+          "text": "Choose a blessing",
+          "box": [
+            432,
+            178.6,
+            850,
+            230.6
+          ]
+        },
+        {
+          "text": "Starfall",
+          "box": [
+            295.3,
+            408.8,
+            387.7,
+            429.8
+          ]
+        },
+        {
+          "text": "Every fourth volley bursts on",
+          "box": [
+            227.9,
+            473.8,
+            454.6,
+            489.8
+          ]
+        },
+        {
+          "text": "impact",
+          "box": [
+            314.7,
+            495.9,
+            368.1,
+            511.9
+          ]
+        },
+        {
+          "text": "1",
+          "box": [
+            224.2,
+            264.1,
+            231.2,
+            274.1
+          ]
+        },
+        {
+          "text": "Silkwing",
+          "box": [
+            587,
+            408.8,
+            694.5,
+            435.8
+          ]
+        },
+        {
+          "text": "Move 15% faster and pull",
+          "box": [
+            540.3,
+            473.8,
+            739.3,
+            489.8
+          ]
+        },
+        {
+          "text": "nectar from farther",
+          "box": [
+            563.9,
+            495.9,
+            717.1,
+            507.9
+          ]
+        },
+        {
+          "text": "2",
+          "box": [
+            523.2,
+            264.1,
+            532.2,
+            274.1
+          ]
+        },
+        {
+          "text": "Silver Veil",
+          "box": [
+            876.5,
+            408.8,
+            1002.4,
+            429.8
+          ]
+        },
+        {
+          "text": "Recover a heart and gain",
+          "box": [
+            840.6,
+            473.8,
+            1037.9,
+            489.8
+          ]
+        },
+        {
+          "text": "longer hit immunity",
+          "box": [
+            860.8,
+            495.9,
+            1018.6,
+            511.9
+          ]
+        },
+        {
+          "text": "3",
+          "box": [
+            822.2,
+            264.1,
+            830.2,
+            274.1
+          ]
+        },
+        {
+          "text": "Tap a blessing or press 1, 2, 3",
+          "box": [
+            523.4,
+            637.2,
+            755.9,
+            653.2
+          ]
+        }
+      ],
+      "outside": [],
+      "overlaps": []
+    }
+  },
+  "replication": {
+    "360": {
+      "width": 360,
+      "height": 640,
+      "errors": [],
+      "mode": "choice",
+      "choices": [
+        "Moonburst",
+        "Winter Pollen",
+        "Prism Wings"
+      ],
+      "calls": [
+        {
+          "text": "LEVEL  2",
+          "box": [
+            150.3,
+            92.6,
+            209.9,
+            101.9
+          ]
+        },
+        {
+          "text": "Choose a bloom",
+          "box": [
+            67.5,
+            117.3,
+            293.9,
+            141.3
+          ]
+        },
+        {
+          "text": "Moonburst",
+          "box": [
+            155.2,
+            192.3,
+            246.5,
+            206.3
+          ]
+        },
+        {
+          "text": "Fallen insects burst and damage",
+          "box": [
+            99.3,
+            224,
+            302.7,
+            236.7
+          ]
+        },
+        {
+          "text": "others nearby.",
+          "box": [
+            155.8,
+            240.4,
+            245.2,
+            253.1
+          ]
+        },
+        {
+          "text": "1",
+          "box": [
+            322.6,
+            219.6,
+            329.9,
+            229
+          ]
+        },
+        {
+          "text": "Winter Pollen",
+          "box": [
+            144,
+            308.3,
+            257.4,
+            322.3
+          ]
+        },
+        {
+          "text": "Your light slows the insects it",
+          "box": [
+            108.3,
+            340,
+            293.3,
+            352.7
+          ]
+        },
+        {
+          "text": "touches.",
+          "box": [
+            173.6,
+            356.4,
+            227.4,
+            366.4
+          ]
+        },
+        {
+          "text": "2",
+          "box": [
+            321.9,
+            335.6,
+            329.2,
+            345
+          ]
+        },
+        {
+          "text": "Prism Wings",
+          "box": [
+            148.2,
+            424.3,
+            253,
+            442.3
+          ]
+        },
+        {
+          "text": "Add two angled rays to each",
+          "box": [
+            111.5,
+            456,
+            289.2,
+            468.7
+          ]
+        },
+        {
+          "text": "attack.",
+          "box": [
+            179.8,
+            472.4,
+            221.2,
+            482.4
+          ]
+        },
+        {
+          "text": "3",
+          "box": [
+            321.9,
+            451.6,
+            329.2,
+            461
+          ]
+        },
+        {
+          "text": "Tap a bloom",
+          "box": [
+            139.3,
+            532.4,
+            220.3,
+            545
+          ]
+        }
+      ],
+      "outside": [],
+      "overlaps": []
+    },
+    "390": {
+      "width": 390,
+      "height": 844,
+      "errors": [],
+      "mode": "choice",
+      "choices": [
+        "Moonburst",
+        "Winter Pollen",
+        "Prism Wings"
+      ],
+      "calls": [
+        {
+          "text": "LEVEL  2",
+          "box": [
+            162.9,
+            180.5,
+            227.4,
+            190.6
+          ]
+        },
+        {
+          "text": "Choose a bloom",
+          "box": [
+            73.1,
+            207.3,
+            318.4,
+            233.3
+          ]
+        },
+        {
+          "text": "Moonburst",
+          "box": [
+            168.1,
+            288.5,
+            267,
+            303.7
+          ]
+        },
+        {
+          "text": "Fallen insects burst and damage",
+          "box": [
+            107.6,
+            322.8,
+            327.9,
+            336.5
+          ]
+        },
+        {
+          "text": "others nearby.",
+          "box": [
+            168.8,
+            340.6,
+            265.6,
+            354.4
+          ]
+        },
+        {
+          "text": "1",
+          "box": [
+            349.5,
+            318.1,
+            357.4,
+            328.2
+          ]
+        },
+        {
+          "text": "Winter Pollen",
+          "box": [
+            156,
+            414.2,
+            278.8,
+            429.3
+          ]
+        },
+        {
+          "text": "Your light slows the insects it",
+          "box": [
+            117.3,
+            448.5,
+            317.7,
+            462.2
+          ]
+        },
+        {
+          "text": "touches.",
+          "box": [
+            188.1,
+            466.3,
+            246.3,
+            477.1
+          ]
+        },
+        {
+          "text": "2",
+          "box": [
+            348.7,
+            443.8,
+            356.7,
+            453.9
+          ]
+        },
+        {
+          "text": "Prism Wings",
+          "box": [
+            160.6,
+            539.8,
+            274.1,
+            559.3
+          ]
+        },
+        {
+          "text": "Add two angled rays to each",
+          "box": [
+            120.8,
+            574.2,
+            313.2,
+            587.9
+          ]
+        },
+        {
+          "text": "attack.",
+          "box": [
+            194.8,
+            592,
+            239.6,
+            602.8
+          ]
+        },
+        {
+          "text": "3",
+          "box": [
+            348.7,
+            569.4,
+            356.7,
+            579.5
+          ]
+        },
+        {
+          "text": "Tap a bloom",
+          "box": [
+            150.9,
+            656.9,
+            238.6,
+            670.6
+          ]
+        }
+      ],
+      "outside": [],
+      "overlaps": []
+    },
+    "844": {
+      "width": 844,
+      "height": 390,
+      "errors": [],
+      "mode": "choice",
+      "choices": [
+        "Moonburst",
+        "Winter Pollen",
+        "Prism Wings"
+      ],
+      "calls": [
+        {
+          "text": "LEVEL  2",
+          "box": [
+            389.9,
+            19.5,
+            454.4,
+            29.7
+          ]
+        },
+        {
+          "text": "Choose a bloom",
+          "box": [
+            300.1,
+            46.3,
+            545.4,
+            72.3
+          ]
+        },
+        {
+          "text": "Moonburst",
+          "box": [
+            151.1,
+            198.1,
+            241.1,
+            211.1
+          ]
+        },
+        {
+          "text": "Fallen insects burst and",
+          "box": [
+            109.9,
+            230.6,
+            282.2,
+            241.4
+          ]
+        },
+        {
+          "text": "damage others nearby.",
+          "box": [
+            113.5,
+            249.5,
+            277.8,
+            263.2
+          ]
+        },
+        {
+          "text": "✦  1  ✦",
+          "box": [
+            176.6,
+            280.2,
+            215,
+            289.6
+          ]
+        },
+        {
+          "text": "Winter Pollen",
+          "box": [
+            366.1,
+            198.1,
+            478.3,
+            211.1
+          ]
+        },
+        {
+          "text": "Your light slows the",
+          "box": [
+            350.5,
+            230.6,
+            493,
+            244.3
+          ]
+        },
+        {
+          "text": "insects it touches.",
+          "box": [
+            356.6,
+            249.5,
+            487.6,
+            260.4
+          ]
+        },
+        {
+          "text": "✦  2  ✦",
+          "box": [
+            402.7,
+            280.2,
+            441,
+            289.6
+          ]
+        },
+        {
+          "text": "Prism Wings",
+          "box": [
+            596.3,
+            198.1,
+            699.7,
+            214.8
+          ]
+        },
+        {
+          "text": "Add two angled rays to",
+          "box": [
+            564.6,
+            230.6,
+            730.9,
+            244.3
+          ]
+        },
+        {
+          "text": "each attack.",
+          "box": [
+            604.6,
+            249.5,
+            690.9,
+            260.4
+          ]
+        },
+        {
+          "text": "✦  3  ✦",
+          "box": [
+            628.7,
+            280.2,
+            667.1,
+            289.6
+          ]
+        },
+        {
+          "text": "Tap a bloom",
+          "box": [
+            377.9,
+            334.8,
+            465.6,
+            348.5
+          ]
+        }
+      ],
+      "outside": [],
+      "overlaps": []
+    },
+    "1280": {
+      "width": 1280,
+      "height": 720,
+      "errors": [],
+      "mode": "choice",
+      "choices": [
+        "Moonburst",
+        "Winter Pollen",
+        "Prism Wings"
+      ],
+      "calls": [
+        {
+          "text": "LEVEL  2",
+          "box": [
+            600.9,
+            110.1,
+            679.7,
+            123.2
+          ]
+        },
+        {
+          "text": "Choose a bloom",
+          "box": [
+            490.3,
+            144,
+            790.9,
+            174.5
+          ]
+        },
+        {
+          "text": "Moonburst",
+          "box": [
+            230.8,
+            368.7,
+            366.7,
+            388.3
+          ]
+        },
+        {
+          "text": "Fallen insects burst and damage",
+          "box": [
+            155.9,
+            427.5,
+            441.8,
+            443.9
+          ]
+        },
+        {
+          "text": "others nearby.",
+          "box": [
+            235.3,
+            450.7,
+            361,
+            467.1
+          ]
+        },
+        {
+          "text": "✦  1  ✦",
+          "box": [
+            269.4,
+            503,
+            327.3,
+            517.2
+          ]
+        },
+        {
+          "text": "Winter Pollen",
+          "box": [
+            555.6,
+            368.7,
+            725,
+            388.3
+          ]
+        },
+        {
+          "text": "Your light slows the insects it",
+          "box": [
+            509.8,
+            427.5,
+            770.6,
+            443.9
+          ]
+        },
+        {
+          "text": "touches.",
+          "box": [
+            601.9,
+            450.7,
+            677.3,
+            463.8
+          ]
+        },
+        {
+          "text": "✦  2  ✦",
+          "box": [
+            610.8,
+            503,
+            668.7,
+            517.2
+          ]
+        },
+        {
+          "text": "Prism Wings",
+          "box": [
+            903.3,
+            368.7,
+            1059.5,
+            393.8
+          ]
+        },
+        {
+          "text": "Add two angled rays to each",
+          "box": [
+            855.7,
+            427.5,
+            1106.8,
+            443.9
+          ]
+        },
+        {
+          "text": "attack.",
+          "box": [
+            952.1,
+            450.7,
+            1010,
+            463.8
+          ]
+        },
+        {
+          "text": "✦  3  ✦",
+          "box": [
+            952.3,
+            503,
+            1010.2,
+            517.2
+          ]
+        },
+        {
+          "text": "Choose with 1, 2 or 3",
+          "box": [
+            547.3,
+            581.2,
+            732.2,
+            597.6
+          ]
+        }
+      ],
+      "outside": [],
+      "overlaps": []
+    }
+  }
+}

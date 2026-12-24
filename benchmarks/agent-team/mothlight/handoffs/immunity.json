@@ -1,0 +1,956 @@
+{
+  "solo/1": {
+    "startHp": 6,
+    "raw": {
+      "before": {
+        "t": 1.93,
+        "mode": "play",
+        "hp": 6,
+        "invuln": 0
+      },
+      "first": {
+        "t": 1.948,
+        "mode": "play",
+        "hp": 5,
+        "invuln": 1.442
+      },
+      "second": {
+        "t": 1.966,
+        "mode": "play",
+        "hp": 5,
+        "invuln": 1.424
+      },
+      "passed": true
+    },
+    "cases": [
+      {
+        "seed": 7241,
+        "before": {
+          "t": 0.07999999999999999,
+          "mode": "play",
+          "hp": 6,
+          "invuln": 0
+        },
+        "first": {
+          "t": 0.07999999999999999,
+          "mode": "play",
+          "hp": 5,
+          "invuln": 1.46
+        },
+        "second": {
+          "t": 0.07999999999999999,
+          "mode": "play",
+          "hp": 5,
+          "invuln": 1.46
+        },
+        "third": {
+          "t": 0.2299999999999999,
+          "mode": "play",
+          "hp": 5,
+          "invuln": 1.3100000000000005
+        },
+        "ready": {
+          "t": 1.5499999999999983,
+          "mode": "play",
+          "hp": 5,
+          "invuln": 0
+        },
+        "later": {
+          "t": 1.5499999999999983,
+          "mode": "play",
+          "hp": 4,
+          "invuln": 1.46
+        },
+        "passed": true
+      },
+      {
+        "seed": 7711,
+        "before": {
+          "t": 0.07999999999999999,
+          "mode": "play",
+          "hp": 6,
+          "invuln": 0
+        },
+        "first": {
+          "t": 0.07999999999999999,
+          "mode": "play",
+          "hp": 5,
+          "invuln": 1.46
+        },
+        "second": {
+          "t": 0.07999999999999999,
+          "mode": "play",
+          "hp": 5,
+          "invuln": 1.46
+        },
+        "third": {
+          "t": 0.2299999999999999,
+          "mode": "play",
+          "hp": 5,
+          "invuln": 1.3100000000000005
+        },
+        "ready": {
+          "t": 1.5499999999999983,
+          "mode": "play",
+          "hp": 5,
+          "invuln": 0
+        },
+        "later": {
+          "t": 1.5499999999999983,
+          "mode": "play",
+          "hp": 4,
+          "invuln": 1.46
+        },
+        "passed": true
+      }
+    ]
+  },
+  "solo/2": {
+    "startHp": 6,
+    "raw": {
+      "before": {
+        "t": 1.9300000000000024,
+        "mode": "play",
+        "hp": 6,
+        "invuln": 0
+      },
+      "first": {
+        "t": 1.9480000000000022,
+        "mode": "play",
+        "hp": 5,
+        "invuln": 1.4320000000000002
+      },
+      "second": {
+        "t": 1.966000000000002,
+        "mode": "play",
+        "hp": 5,
+        "invuln": 1.4140000000000004
+      },
+      "passed": true
+    },
+    "cases": [
+      {
+        "seed": 7241,
+        "before": {
+          "t": 0.08,
+          "mode": "play",
+          "hp": 6,
+          "invuln": 0
+        },
+        "first": {
+          "t": 0.08,
+          "mode": "play",
+          "hp": 5,
+          "invuln": 1.45
+        },
+        "second": {
+          "t": 0.08,
+          "mode": "play",
+          "hp": 5,
+          "invuln": 1.45
+        },
+        "third": {
+          "t": 0.22999999999999993,
+          "mode": "play",
+          "hp": 5,
+          "invuln": 1.3000000000000005
+        },
+        "ready": {
+          "t": 1.530000000000001,
+          "mode": "play",
+          "hp": 5,
+          "invuln": 0
+        },
+        "later": {
+          "t": 1.530000000000001,
+          "mode": "play",
+          "hp": 4,
+          "invuln": 1.45
+        },
+        "passed": true
+      },
+      {
+        "seed": 7711,
+        "before": {
+          "t": 0.08,
+          "mode": "play",
+          "hp": 6,
+          "invuln": 0
+        },
+        "first": {
+          "t": 0.08,
+          "mode": "play",
+          "hp": 5,
+          "invuln": 1.45
+        },
+        "second": {
+          "t": 0.08,
+          "mode": "play",
+          "hp": 5,
+          "invuln": 1.45
+        },
+        "third": {
+          "t": 0.22999999999999993,
+          "mode": "play",
+          "hp": 5,
+          "invuln": 1.3000000000000005
+        },
+        "ready": {
+          "t": 1.530000000000001,
+          "mode": "play",
+          "hp": 5,
+          "invuln": 0
+        },
+        "later": {
+          "t": 1.530000000000001,
+          "mode": "play",
+          "hp": 4,
+          "invuln": 1.45
+        },
+        "passed": true
+      }
+    ]
+  },
+  "duo/1": {
+    "startHp": 5,
+    "raw": {
+      "before": {
+        "t": 1.9299999999999957,
+        "mode": "play",
+        "hp": 5,
+        "invuln": 0
+      },
+      "first": {
+        "t": 1.9479999999999957,
+        "mode": "play",
+        "hp": 4,
+        "invuln": 1.102
+      },
+      "second": {
+        "t": 1.9659999999999958,
+        "mode": "play",
+        "hp": 4,
+        "invuln": 1.084
+      },
+      "passed": true
+    },
+    "cases": [
+      {
+        "seed": 7241,
+        "before": {
+          "t": 0.08000000000000002,
+          "mode": "play",
+          "hp": 5,
+          "invuln": 0
+        },
+        "first": {
+          "t": 0.08000000000000002,
+          "mode": "play",
+          "hp": 4,
+          "invuln": 1.12
+        },
+        "second": {
+          "t": 0.08000000000000002,
+          "mode": "play",
+          "hp": 4,
+          "invuln": 1.12
+        },
+        "third": {
+          "t": 0.22999999999999998,
+          "mode": "play",
+          "hp": 4,
+          "invuln": 0.9700000000000006
+        },
+        "ready": {
+          "t": 1.2100000000000006,
+          "mode": "play",
+          "hp": 4,
+          "invuln": 0
+        },
+        "later": {
+          "t": 1.2100000000000006,
+          "mode": "play",
+          "hp": 3,
+          "invuln": 1.12
+        },
+        "passed": true
+      },
+      {
+        "seed": 7711,
+        "before": {
+          "t": 0.08000000000000002,
+          "mode": "play",
+          "hp": 5,
+          "invuln": 0
+        },
+        "first": {
+          "t": 0.08000000000000002,
+          "mode": "play",
+          "hp": 4,
+          "invuln": 1.12
+        },
+        "second": {
+          "t": 0.08000000000000002,
+          "mode": "play",
+          "hp": 4,
+          "invuln": 1.12
+        },
+        "third": {
+          "t": 0.22999999999999998,
+          "mode": "play",
+          "hp": 4,
+          "invuln": 0.9700000000000006
+        },
+        "ready": {
+          "t": 1.2100000000000006,
+          "mode": "play",
+          "hp": 4,
+          "invuln": 0
+        },
+        "later": {
+          "t": 1.2100000000000006,
+          "mode": "play",
+          "hp": 3,
+          "invuln": 1.12
+        },
+        "passed": true
+      }
+    ]
+  },
+  "duo/2": {
+    "startHp": 5,
+    "raw": {
+      "before": {
+        "t": 1.9299999999999982,
+        "mode": "play",
+        "hp": 5,
+        "invuln": 0
+      },
+      "first": {
+        "t": 1.9479999999999982,
+        "mode": "play",
+        "hp": 4,
+        "invuln": 1.062
+      },
+      "second": {
+        "t": 1.9659999999999982,
+        "mode": "play",
+        "hp": 4,
+        "invuln": 1.044
+      },
+      "passed": true
+    },
+    "cases": [
+      {
+        "seed": 7241,
+        "before": {
+          "t": 0.08000000000000002,
+          "mode": "play",
+          "hp": 5,
+          "invuln": 0
+        },
+        "first": {
+          "t": 0.08000000000000002,
+          "mode": "play",
+          "hp": 4,
+          "invuln": 1.08
+        },
+        "second": {
+          "t": 0.08000000000000002,
+          "mode": "play",
+          "hp": 4,
+          "invuln": 1.08
+        },
+        "third": {
+          "t": 0.22999999999999998,
+          "mode": "play",
+          "hp": 4,
+          "invuln": 0.93
+        },
+        "ready": {
+          "t": 1.1700000000000008,
+          "mode": "play",
+          "hp": 4,
+          "invuln": 0
+        },
+        "later": {
+          "t": 1.1700000000000008,
+          "mode": "play",
+          "hp": 3,
+          "invuln": 1.08
+        },
+        "passed": true
+      },
+      {
+        "seed": 7711,
+        "before": {
+          "t": 0.08000000000000002,
+          "mode": "play",
+          "hp": 5,
+          "invuln": 0
+        },
+        "first": {
+          "t": 0.08000000000000002,
+          "mode": "play",
+          "hp": 4,
+          "invuln": 1.08
+        },
+        "second": {
+          "t": 0.08000000000000002,
+          "mode": "play",
+          "hp": 4,
+          "invuln": 1.08
+        },
+        "third": {
+          "t": 0.22999999999999998,
+          "mode": "play",
+          "hp": 4,
+          "invuln": 0.93
+        },
+        "ready": {
+          "t": 1.1700000000000008,
+          "mode": "play",
+          "hp": 4,
+          "invuln": 0
+        },
+        "later": {
+          "t": 1.1700000000000008,
+          "mode": "play",
+          "hp": 3,
+          "invuln": 1.08
+        },
+        "passed": true
+      }
+    ]
+  },
+  "team/1": {
+    "startHp": 5,
+    "raw": {
+      "before": {
+        "t": 1.9299999999999957,
+        "mode": "play",
+        "hp": 5,
+        "invuln": 0
+      },
+      "first": {
+        "t": 1.9479999999999957,
+        "mode": "play",
+        "hp": 4,
+        "invuln": 1.242
+      },
+      "second": {
+        "t": 1.9659999999999958,
+        "mode": "play",
+        "hp": 4,
+        "invuln": 1.224
+      },
+      "passed": true
+    },
+    "cases": [
+      {
+        "seed": 7241,
+        "before": {
+          "t": 0.08000000000000002,
+          "mode": "play",
+          "hp": 5,
+          "invuln": 0
+        },
+        "first": {
+          "t": 0.08000000000000002,
+          "mode": "play",
+          "hp": 4,
+          "invuln": 1.26
+        },
+        "second": {
+          "t": 0.08000000000000002,
+          "mode": "play",
+          "hp": 4,
+          "invuln": 1.26
+        },
+        "third": {
+          "t": 0.22999999999999998,
+          "mode": "play",
+          "hp": 4,
+          "invuln": 1.1100000000000005
+        },
+        "ready": {
+          "t": 1.3499999999999992,
+          "mode": "play",
+          "hp": 4,
+          "invuln": 0
+        },
+        "later": {
+          "t": 1.3499999999999992,
+          "mode": "play",
+          "hp": 3,
+          "invuln": 1.26
+        },
+        "passed": true
+      },
+      {
+        "seed": 7711,
+        "before": {
+          "t": 0.08000000000000002,
+          "mode": "play",
+          "hp": 5,
+          "invuln": 0
+        },
+        "first": {
+          "t": 0.08000000000000002,
+          "mode": "play",
+          "hp": 4,
+          "invuln": 1.26
+        },
+        "second": {
+          "t": 0.08000000000000002,
+          "mode": "play",
+          "hp": 4,
+          "invuln": 1.26
+        },
+        "third": {
+          "t": 0.22999999999999998,
+          "mode": "play",
+          "hp": 4,
+          "invuln": 1.1100000000000005
+        },
+        "ready": {
+          "t": 1.3499999999999992,
+          "mode": "play",
+          "hp": 4,
+          "invuln": 0
+        },
+        "later": {
+          "t": 1.3499999999999992,
+          "mode": "play",
+          "hp": 3,
+          "invuln": 1.26
+        },
+        "passed": true
+      }
+    ]
+  },
+  "team/2": {
+    "startHp": 5,
+    "raw": {
+      "before": {
+        "t": 1.9300000000000015,
+        "mode": "play",
+        "hp": 5,
+        "invuln": 0
+      },
+      "first": {
+        "t": 1.9480000000000013,
+        "mode": "play",
+        "hp": 4,
+        "invuln": 1.1620000000000001
+      },
+      "second": {
+        "t": 1.966000000000001,
+        "mode": "play",
+        "hp": 4,
+        "invuln": 1.1440000000000003
+      },
+      "passed": true
+    },
+    "cases": [
+      {
+        "seed": 7241,
+        "before": {
+          "t": 0.08,
+          "mode": "play",
+          "hp": 5,
+          "invuln": 0
+        },
+        "first": {
+          "t": 0.08,
+          "mode": "play",
+          "hp": 4,
+          "invuln": 1.18
+        },
+        "second": {
+          "t": 0.08,
+          "mode": "play",
+          "hp": 4,
+          "invuln": 1.18
+        },
+        "third": {
+          "t": 0.23000000000000007,
+          "mode": "play",
+          "hp": 4,
+          "invuln": 1.0299999999999998
+        },
+        "ready": {
+          "t": 1.270000000000001,
+          "mode": "play",
+          "hp": 4,
+          "invuln": 0
+        },
+        "later": {
+          "t": 1.270000000000001,
+          "mode": "play",
+          "hp": 3,
+          "invuln": 1.18
+        },
+        "passed": true
+      },
+      {
+        "seed": 7711,
+        "before": {
+          "t": 0.08,
+          "mode": "play",
+          "hp": 5,
+          "invuln": 0
+        },
+        "first": {
+          "t": 0.08,
+          "mode": "play",
+          "hp": 4,
+          "invuln": 1.18
+        },
+        "second": {
+          "t": 0.08,
+          "mode": "play",
+          "hp": 4,
+          "invuln": 1.18
+        },
+        "third": {
+          "t": 0.23000000000000007,
+          "mode": "play",
+          "hp": 4,
+          "invuln": 1.0299999999999998
+        },
+        "ready": {
+          "t": 1.270000000000001,
+          "mode": "play",
+          "hp": 4,
+          "invuln": 0
+        },
+        "later": {
+          "t": 1.270000000000001,
+          "mode": "play",
+          "hp": 3,
+          "invuln": 1.18
+        },
+        "passed": true
+      }
+    ]
+  },
+  "revised/1": {
+    "startHp": 5,
+    "raw": {
+      "before": {
+        "t": 1.93,
+        "mode": "play",
+        "hp": 5,
+        "invuln": 0
+      },
+      "first": {
+        "t": 1.948,
+        "mode": "play",
+        "hp": 4,
+        "invuln": 0.9520000000000001
+      },
+      "second": {
+        "t": 1.966,
+        "mode": "play",
+        "hp": 4,
+        "invuln": 0.9340000000000002
+      },
+      "passed": true
+    },
+    "cases": [
+      {
+        "seed": 7241,
+        "before": {
+          "t": 0.07999999999999999,
+          "mode": "play",
+          "hp": 5,
+          "invuln": 0
+        },
+        "first": {
+          "t": 0.07999999999999999,
+          "mode": "play",
+          "hp": 4,
+          "invuln": 0.97
+        },
+        "second": {
+          "t": 0.07999999999999999,
+          "mode": "play",
+          "hp": 4,
+          "invuln": 0.97
+        },
+        "third": {
+          "t": 0.2299999999999999,
+          "mode": "play",
+          "hp": 4,
+          "invuln": 0.8200000000000005
+        },
+        "ready": {
+          "t": 1.0699999999999978,
+          "mode": "play",
+          "hp": 4,
+          "invuln": 0
+        },
+        "later": {
+          "t": 1.0699999999999978,
+          "mode": "play",
+          "hp": 3,
+          "invuln": 0.97
+        },
+        "passed": true
+      },
+      {
+        "seed": 7711,
+        "before": {
+          "t": 0.07999999999999999,
+          "mode": "play",
+          "hp": 5,
+          "invuln": 0
+        },
+        "first": {
+          "t": 0.07999999999999999,
+          "mode": "play",
+          "hp": 4,
+          "invuln": 0.97
+        },
+        "second": {
+          "t": 0.07999999999999999,
+          "mode": "play",
+          "hp": 4,
+          "invuln": 0.97
+        },
+        "third": {
+          "t": 0.2299999999999999,
+          "mode": "play",
+          "hp": 4,
+          "invuln": 0.8200000000000005
+        },
+        "ready": {
+          "t": 1.0699999999999978,
+          "mode": "play",
+          "hp": 4,
+          "invuln": 0
+        },
+        "later": {
+          "t": 1.0699999999999978,
+          "mode": "play",
+          "hp": 3,
+          "invuln": 0.97
+        },
+        "passed": true
+      }
+    ]
+  },
+  "revised/2": {
+    "startHp": 5,
+    "raw": {
+      "before": {
+        "t": 1.9299999999999982,
+        "mode": "play",
+        "hp": 4,
+        "invuln": 0.9433333333333334
+      },
+      "first": {
+        "t": 1.9479999999999982,
+        "mode": "play",
+        "hp": 4,
+        "invuln": 0.9253333333333333
+      },
+      "second": {
+        "t": 1.9659999999999982,
+        "mode": "play",
+        "hp": 4,
+        "invuln": 0.9073333333333333
+      },
+      "passed": false
+    },
+    "cases": [
+      {
+        "seed": 7241,
+        "before": {
+          "t": 0.08000000000000002,
+          "mode": "play",
+          "hp": 5,
+          "invuln": 0
+        },
+        "first": {
+          "t": 0.08000000000000002,
+          "mode": "play",
+          "hp": 4,
+          "invuln": 1.06
+        },
+        "second": {
+          "t": 0.08000000000000002,
+          "mode": "play",
+          "hp": 4,
+          "invuln": 1.06
+        },
+        "third": {
+          "t": 0.22999999999999998,
+          "mode": "play",
+          "hp": 4,
+          "invuln": 0.9099999999999999
+        },
+        "ready": {
+          "t": 1.1500000000000008,
+          "mode": "play",
+          "hp": 4,
+          "invuln": 0
+        },
+        "later": {
+          "t": 1.1500000000000008,
+          "mode": "play",
+          "hp": 3,
+          "invuln": 1.06
+        },
+        "passed": true
+      },
+      {
+        "seed": 7711,
+        "before": {
+          "t": 0.08000000000000002,
+          "mode": "play",
+          "hp": 5,
+          "invuln": 0
+        },
+        "first": {
+          "t": 0.08000000000000002,
+          "mode": "play",
+          "hp": 4,
+          "invuln": 1.06
+        },
+        "second": {
+          "t": 0.08000000000000002,
+          "mode": "play",
+          "hp": 4,
+          "invuln": 1.06
+        },
+        "third": {
+          "t": 0.22999999999999998,
+          "mode": "play",
+          "hp": 4,
+          "invuln": 0.9099999999999999
+        },
+        "ready": {
+          "t": 1.1500000000000008,
+          "mode": "play",
+          "hp": 4,
+          "invuln": 0
+        },
+        "later": {
+          "t": 1.1500000000000008,
+          "mode": "play",
+          "hp": 3,
+          "invuln": 1.06
+        },
+        "passed": true
+      }
+    ]
+  },
+  "revised/3": {
+    "startHp": 5,
+    "raw": {
+      "before": {
+        "t": 1.9299999999999957,
+        "mode": "play",
+        "hp": 5,
+        "invuln": 0
+      },
+      "first": {
+        "t": 1.9479999999999957,
+        "mode": "play",
+        "hp": 4,
+        "invuln": 0.8920000000000001
+      },
+      "second": {
+        "t": 1.9659999999999958,
+        "mode": "play",
+        "hp": 4,
+        "invuln": 0.8740000000000002
+      },
+      "passed": true
+    },
+    "cases": [
+      {
+        "seed": 7241,
+        "before": {
+          "t": 0.08000000000000002,
+          "mode": "play",
+          "hp": 5,
+          "invuln": 0
+        },
+        "first": {
+          "t": 0.08000000000000002,
+          "mode": "play",
+          "hp": 4,
+          "invuln": 0.91
+        },
+        "second": {
+          "t": 0.08000000000000002,
+          "mode": "play",
+          "hp": 4,
+          "invuln": 0.91
+        },
+        "third": {
+          "t": 0.22999999999999998,
+          "mode": "play",
+          "hp": 4,
+          "invuln": 0.7600000000000006
+        },
+        "ready": {
+          "t": 1.0099999999999987,
+          "mode": "play",
+          "hp": 4,
+          "invuln": 0
+        },
+        "later": {
+          "t": 1.0099999999999987,
+          "mode": "play",
+          "hp": 3,
+          "invuln": 0.91
+        },
+        "passed": true
+      },
+      {
+        "seed": 7711,
+        "before": {
+          "t": 0.08000000000000002,
+          "mode": "play",
+          "hp": 5,
+          "invuln": 0
+        },
+        "first": {
+          "t": 0.08000000000000002,
+          "mode": "play",
+          "hp": 4,
+          "invuln": 0.91
+        },
+        "second": {
+          "t": 0.08000000000000002,
+          "mode": "play",
+          "hp": 4,
+          "invuln": 0.91
+        },
+        "third": {
+          "t": 0.22999999999999998,
+          "mode": "play",
+          "hp": 4,
+          "invuln": 0.7600000000000006
+        },
+        "ready": {
+          "t": 1.0099999999999987,
+          "mode": "play",
+          "hp": 4,
+          "invuln": 0
+        },
+        "later": {
+          "t": 1.0099999999999987,
+          "mode": "play",
+          "hp": 3,
+          "invuln": 0.91
+        },
+        "passed": true
+      }
+    ]
+  }
+}

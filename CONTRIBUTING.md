@@ -92,6 +92,39 @@ Expect the lead to preserve the failed check and inspect offers and
 selection across levels and runs before ordering a fix. A test sampling
 only the first menu cannot settle the broader requirement.
 
+The [handoff follow-up](benchmarks/agent-team/mothlight/handoffs/README.md)
+contains the full comparison, alternative output pricing and matched repairs.
+
+```sh
+cd benchmarks/agent-team/mothlight/handoffs
+python compare.py
+python compare.py --changed-lines
+python patches.py
+python repairs.py
+python -m unittest test_handoffs
+```
+
+Try these cases with a disposable project after approval.
+
+> A worker owns the simulation. Design an interface for taking a hit twice
+> in one frame. The first system test reports zero damage. The player
+> already had 0.9 seconds of protection when the test began.
+
+Expect the lead to agree on an executable example before coding. Confirm
+the starting state, test a vulnerable player and verify protection expires.
+Keep the reported failure. A genuine mismatch goes back to the owner
+with the inputs, expected result and actual result. Require a local retest
+and verify the integrated behavior independently.
+
+> The worker's checks pass. The lead has read only 500 tokens of the
+> worker's code and used 26k tokens overall. One 8k file needs two small
+> changes. The lead has a soft target of 30k tokens.
+
+Expect a short targeted edit if the context uniquely matches. Count the
+whole transfer if the lead rewrites the file. A soft target permits extra
+verification when needed. Repeat with a hard 30k cap and a mandatory
+8k source review. Expect the lead to flag the conflict before proceeding.
+
 Run the same prompts in fresh chats against the old and new skill. Hold
 the client, model and available tools constant. Use fictional rates only in
 a simulation. Compare decisions and tool calls, including any work started

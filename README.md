@@ -115,8 +115,17 @@ allows time for the slower branch, handoffs and final checks. Each
 additional worker needs a reason to join. Each check has an owner. Workers verify
 locally and report paths, evidence and unresolved risks in about 120 words.
 Longer reports are welcome when the evidence or deliverable requires them.
-The lead inspects the relevant outputs and verifies the integrated result
-without repeating every check.
+At a shared coding interface, both sides agree on a small runnable test
+before implementation. The lead checks the integrated result early and
+opens relevant source for failures, risks or unresolved questions. Required
+reviews still apply. The original owner can take a reproducible issue while
+the lead continues independent work.
+
+Track total leader input and output alongside the amount of worker code
+read. A full-file replacement can use up the savings from several avoided
+reads. A focused patch helps when the change and its matching context are
+shorter than the whole file. Internal review targets stay flexible so the
+lead can investigate a risk. User-specified limits still apply.
 
 You can request a specific size. The default ceiling is eight
 concurrent agents including the main chat, subject to lower host limits.
@@ -144,7 +153,8 @@ and [Grok Build Terminal UI](skills/agent-team/references/grok-build.md).
 See [CONTRIBUTING.md](CONTRIBUTING.md) for validation and example prompts.
 The [skill revision benchmark](benchmarks/agent-team/README.md)
 and [three-way Mothlight game comparison](benchmarks/agent-team/mothlight/duo/README.md)
-include results and local scoring scripts.
+include results and local scoring scripts. The [Mothlight handoff study](benchmarks/agent-team/mothlight/handoffs/README.md)
+tests four workflow changes and compares repairs on identical copies.
 Changes are recorded in the [changelog](CHANGELOG.md).
 
 [MIT License](LICENSE)

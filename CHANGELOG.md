@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Compare [revised Mothlight handoffs](benchmarks/agent-team/mothlight/handoffs/README.md) against six earlier games, including repair trials and exact patch replays.
+- Agree on a small executable test at shared interfaces. Keep ownership through repairs, track total leader usage and review by exception.
 - Compare [Astra + Sol with solo and three-person builds](benchmarks/agent-team/mothlight/duo/README.md) for Mothlight.
 - Budget for review of unchanged work and compare each worker with the best smaller plan. Verify the actual requirement when an indirect check fails.
 - Compare worker cost against leader work saved after integration. Keep related design decisions together and limit repeated reports.

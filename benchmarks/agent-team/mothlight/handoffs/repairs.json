@@ -1,0 +1,671 @@
+{
+  "first": {
+    "injection": {
+      "before": "s.invuln = 0.97;",
+      "after": "s.invuln = 0;",
+      "intact": {
+        "passed": true,
+        "trace": {
+          "before": 5,
+          "first": 4,
+          "second": 4,
+          "delayed": 4,
+          "protection": 0.97,
+          "mode": "play",
+          "ok": true
+        },
+        "dash": true,
+        "errors": []
+      },
+      "broken": {
+        "passed": false,
+        "trace": {
+          "before": 5,
+          "first": 4,
+          "second": 3,
+          "delayed": 2,
+          "protection": 0,
+          "mode": "play",
+          "ok": false
+        },
+        "dash": true,
+        "errors": []
+      },
+      "pristine": "6bbb88fcef752b103fe86fe8cda6a6f2c95cba98d025411442a1ed88e3379323",
+      "start": "2a2e93e9f18b13c287d1492facecdb0d9401d6cde71f9b2e7dabc1c3b3a1be9b"
+    },
+    "paths": {
+      "lead": {
+        "work": 24.8670437335968,
+        "events": [
+          {
+            "cmd": "intro",
+            "start": 0,
+            "end": 0.0004303455352783203,
+            "in": 322,
+            "out": 2
+          },
+          {
+            "cmd": "find",
+            "start": 3.3346474170684814,
+            "end": 3.3359735012054443,
+            "in": 173,
+            "out": 5
+          },
+          {
+            "cmd": "read",
+            "start": 6.1760642528533936,
+            "end": 6.176323175430298,
+            "in": 381,
+            "out": 6
+          },
+          {
+            "cmd": "read",
+            "start": 9.214800357818604,
+            "end": 9.215822219848633,
+            "in": 346,
+            "out": 6
+          },
+          {
+            "cmd": "patch",
+            "start": 14.273139953613281,
+            "end": 14.274945735931396,
+            "in": 1,
+            "out": 25
+          },
+          {
+            "cmd": "test",
+            "start": 14.547004461288452,
+            "end": 20.582822561264038,
+            "in": 55,
+            "out": 2
+          },
+          {
+            "cmd": "done",
+            "start": 24.86568570137024,
+            "end": 24.8670437335968,
+            "in": 3,
+            "out": 60
+          }
+        ],
+        "edits": 1,
+        "lead": {
+          "input": 1281,
+          "output": 106
+        },
+        "sol": {
+          "input": 0,
+          "output": 0
+        },
+        "accept": null,
+        "final_sha256": "196996e43bf6955c87fc5237c0ddda113c98742dade3a0ad9c2bf0abd11acbe6",
+        "failures": [],
+        "verification": [
+          {
+            "passed": true,
+            "trace": {
+              "before": 5,
+              "first": 4,
+              "second": 4,
+              "delayed": 4,
+              "protection": 1.2,
+              "mode": "play",
+              "ok": true
+            },
+            "dash": true,
+            "errors": []
+          },
+          {
+            "passed": true,
+            "count": 18
+          }
+        ],
+        "diff": [
+          "@@ -329 +329 @@",
+          "-    s.invuln = 0.97;",
+          "+    s.invuln = 1.2;"
+        ]
+      },
+      "sol": {
+        "work": 21.80115556716919,
+        "events": [
+          {
+            "cmd": "intro",
+            "start": 0,
+            "end": 0.0006098747253417969,
+            "in": 322,
+            "out": 2
+          },
+          {
+            "cmd": "find",
+            "start": 2.9659202098846436,
+            "end": 2.9675605297088623,
+            "in": 7,
+            "out": 4
+          },
+          {
+            "cmd": "find",
+            "start": 2.9826200008392334,
+            "end": 2.9829750061035156,
+            "in": 173,
+            "out": 5
+          },
+          {
+            "cmd": "read",
+            "start": 4.948262929916382,
+            "end": 4.9552671909332275,
+            "in": 619,
+            "out": 6
+          },
+          {
+            "cmd": "patch",
+            "start": 8.873149871826172,
+            "end": 8.874619245529175,
+            "in": 1,
+            "out": 59
+          },
+          {
+            "cmd": "test",
+            "start": 10.887409210205078,
+            "end": 18.485777139663696,
+            "in": 55,
+            "out": 2
+          },
+          {
+            "cmd": "done",
+            "start": 21.799500942230225,
+            "end": 21.80115556716919,
+            "in": 3,
+            "out": 67
+          }
+        ],
+        "edits": 1,
+        "lead": {
+          "input": 203,
+          "output": 89
+        },
+        "sol": {
+          "input": 1180,
+          "output": 145
+        },
+        "accept": {
+          "issue_in": 83,
+          "route_out": 85,
+          "report_in": 65,
+          "verify_out": 4,
+          "verify_in": 55,
+          "seconds": 5.135454416275024
+        },
+        "final_sha256": "6bbb88fcef752b103fe86fe8cda6a6f2c95cba98d025411442a1ed88e3379323",
+        "failures": [],
+        "verification": [
+          {
+            "passed": true,
+            "trace": {
+              "before": 5,
+              "first": 4,
+              "second": 4,
+              "delayed": 4,
+              "protection": 0.97,
+              "mode": "play",
+              "ok": true
+            },
+            "dash": true,
+            "errors": []
+          },
+          {
+            "passed": true,
+            "count": 18
+          }
+        ],
+        "diff": []
+      }
+    }
+  },
+  "second": {
+    "injection": {
+      "before": "s.invuln = 1.06 + .34 * power('Silver Veil');",
+      "after": "s.invuln = 0;",
+      "intact": {
+        "passed": true,
+        "trace": {
+          "before": 5,
+          "first": 4,
+          "second": 4,
+          "delayed": 4,
+          "protection": 1.06,
+          "mode": "play",
+          "ok": true
+        },
+        "dash": true,
+        "errors": []
+      },
+      "broken": {
+        "passed": false,
+        "trace": {
+          "before": 5,
+          "first": 4,
+          "second": 3,
+          "delayed": 2,
+          "protection": 0,
+          "mode": "play",
+          "ok": false
+        },
+        "dash": true,
+        "errors": []
+      },
+      "pristine": "dffc6e04a7eda79981a15b880cb18f439cdc2ba5b309442437902171f8c4ce4a",
+      "start": "fa92d7d756eac93a8af41d37d17686fbea4a095322874f6e6a16184e91ab9c8b"
+    },
+    "paths": {
+      "lead": {
+        "work": 22.596134424209595,
+        "events": [
+          {
+            "cmd": "intro",
+            "start": 0,
+            "end": 0.00015091896057128906,
+            "in": 316,
+            "out": 2
+          },
+          {
+            "cmd": "find",
+            "start": 3.5712759494781494,
+            "end": 3.572033166885376,
+            "in": 109,
+            "out": 5
+          },
+          {
+            "cmd": "read",
+            "start": 6.35555624961853,
+            "end": 6.356184005737305,
+            "in": 402,
+            "out": 6
+          },
+          {
+            "cmd": "find",
+            "start": 6.7193381786346436,
+            "end": 6.720544338226318,
+            "in": 43,
+            "out": 3
+          },
+          {
+            "cmd": "read",
+            "start": 9.577854871749878,
+            "end": 9.579168796539307,
+            "in": 239,
+            "out": 6
+          },
+          {
+            "cmd": "read",
+            "start": 9.842575788497925,
+            "end": 9.842849969863892,
+            "in": 373,
+            "out": 6
+          },
+          {
+            "cmd": "patch",
+            "start": 13.760809659957886,
+            "end": 13.761644124984741,
+            "in": 1,
+            "out": 32
+          },
+          {
+            "cmd": "test",
+            "start": 13.986671447753906,
+            "end": 17.829315662384033,
+            "in": 55,
+            "out": 2
+          },
+          {
+            "cmd": "done",
+            "start": 22.595244884490967,
+            "end": 22.596134424209595,
+            "in": 3,
+            "out": 70
+          }
+        ],
+        "edits": 1,
+        "lead": {
+          "input": 1541,
+          "output": 132
+        },
+        "sol": {
+          "input": 0,
+          "output": 0
+        },
+        "accept": null,
+        "final_sha256": "87742f3524c5f624e803eb2ec9eac642a6b1e3fb82506f7345bea8336ab0b17c",
+        "failures": [
+          "Ordinary damage and temporary immunity"
+        ],
+        "verification": [
+          {
+            "passed": true,
+            "trace": {
+              "before": 5,
+              "first": 4,
+              "second": 4,
+              "delayed": 4,
+              "protection": 0.9,
+              "mode": "play",
+              "ok": true
+            },
+            "dash": true,
+            "errors": []
+          },
+          {
+            "passed": true,
+            "count": 15
+          }
+        ],
+        "diff": [
+          "@@ -179 +179 @@",
+          "-    s.invuln = 1.06 + .34 * power('Silver Veil');",
+          "+    s.invuln = .9 + .25 * power('Silver Veil');"
+        ]
+      },
+      "sol": {
+        "work": 19.85576868057251,
+        "events": [
+          {
+            "cmd": "intro",
+            "start": 0,
+            "end": 0.0006361007690429688,
+            "in": 316,
+            "out": 2
+          },
+          {
+            "cmd": "find",
+            "start": 1.9474976062774658,
+            "end": 1.9481456279754639,
+            "in": 6,
+            "out": 4
+          },
+          {
+            "cmd": "read",
+            "start": 4.707761764526367,
+            "end": 4.708606481552124,
+            "in": 425,
+            "out": 6
+          },
+          {
+            "cmd": "edit",
+            "start": 8.649143695831299,
+            "end": 8.652633905410767,
+            "in": 1,
+            "out": 76
+          },
+          {
+            "cmd": "test",
+            "start": 10.925630569458008,
+            "end": 16.15328860282898,
+            "in": 55,
+            "out": 2
+          },
+          {
+            "cmd": "done",
+            "start": 19.85454535484314,
+            "end": 19.85576868057251,
+            "in": 3,
+            "out": 81
+          }
+        ],
+        "edits": 1,
+        "lead": {
+          "input": 217,
+          "output": 89
+        },
+        "sol": {
+          "input": 806,
+          "output": 171
+        },
+        "accept": {
+          "issue_in": 83,
+          "route_out": 85,
+          "report_in": 79,
+          "verify_out": 4,
+          "verify_in": 55,
+          "seconds": 4.68124794960022
+        },
+        "final_sha256": "dffc6e04a7eda79981a15b880cb18f439cdc2ba5b309442437902171f8c4ce4a",
+        "failures": [
+          "Ordinary damage and temporary immunity"
+        ],
+        "verification": [
+          {
+            "passed": true,
+            "trace": {
+              "before": 5,
+              "first": 4,
+              "second": 4,
+              "delayed": 4,
+              "protection": 1.06,
+              "mode": "play",
+              "ok": true
+            },
+            "dash": true,
+            "errors": []
+          },
+          {
+            "passed": true,
+            "count": 15
+          }
+        ],
+        "diff": []
+      }
+    }
+  },
+  "replication": {
+    "injection": {
+      "before": "s.invuln = 0.91;",
+      "after": "s.invuln = 0;",
+      "intact": {
+        "passed": true,
+        "trace": {
+          "before": 5,
+          "first": 4,
+          "second": 4,
+          "delayed": 4,
+          "protection": 0.91,
+          "mode": "play",
+          "ok": true
+        },
+        "dash": true,
+        "errors": []
+      },
+      "broken": {
+        "passed": false,
+        "trace": {
+          "before": 5,
+          "first": 4,
+          "second": 3,
+          "delayed": 2,
+          "protection": 0,
+          "mode": "play",
+          "ok": false
+        },
+        "dash": true,
+        "errors": []
+      },
+      "pristine": "7651cddbd4b752323fc151da353b0a2ffda07a25edda3d4c675d3edb8f8afc1a",
+      "start": "5dd77bdaa8cd273f912b20bae734c4e7c5e8985b4478fc57a2c19ed7e6e96492"
+    },
+    "paths": {
+      "lead": {
+        "work": 22.35322880744934,
+        "events": [
+          {
+            "cmd": "intro",
+            "start": 0,
+            "end": 0.0003161430358886719,
+            "in": 322,
+            "out": 2
+          },
+          {
+            "cmd": "find",
+            "start": 5.283113479614258,
+            "end": 5.283522605895996,
+            "in": 140,
+            "out": 5
+          },
+          {
+            "cmd": "read",
+            "start": 8.34083104133606,
+            "end": 8.341455936431885,
+            "in": 228,
+            "out": 6
+          },
+          {
+            "cmd": "patch",
+            "start": 12.72667908668518,
+            "end": 12.72765326499939,
+            "in": 1,
+            "out": 27
+          },
+          {
+            "cmd": "test",
+            "start": 12.962404251098633,
+            "end": 17.630234956741333,
+            "in": 55,
+            "out": 2
+          },
+          {
+            "cmd": "done",
+            "start": 22.348439931869507,
+            "end": 22.35322880744934,
+            "in": 3,
+            "out": 56
+          }
+        ],
+        "edits": 1,
+        "lead": {
+          "input": 749,
+          "output": 98
+        },
+        "sol": {
+          "input": 0,
+          "output": 0
+        },
+        "accept": null,
+        "final_sha256": "7651cddbd4b752323fc151da353b0a2ffda07a25edda3d4c675d3edb8f8afc1a",
+        "failures": [],
+        "verification": [
+          {
+            "passed": true,
+            "trace": {
+              "before": 5,
+              "first": 4,
+              "second": 4,
+              "delayed": 4,
+              "protection": 0.91,
+              "mode": "play",
+              "ok": true
+            },
+            "dash": true,
+            "errors": []
+          },
+          {
+            "passed": true,
+            "count": 13
+          }
+        ],
+        "diff": []
+      },
+      "sol": {
+        "work": 19.431275367736816,
+        "events": [
+          {
+            "cmd": "intro",
+            "start": 0,
+            "end": 0.00054931640625,
+            "in": 322,
+            "out": 2
+          },
+          {
+            "cmd": "find",
+            "start": 2.5183968544006348,
+            "end": 2.518798351287842,
+            "in": 6,
+            "out": 4
+          },
+          {
+            "cmd": "find",
+            "start": 2.5271332263946533,
+            "end": 2.5278093814849854,
+            "in": 112,
+            "out": 6
+          },
+          {
+            "cmd": "read",
+            "start": 4.564155340194702,
+            "end": 4.5647618770599365,
+            "in": 503,
+            "out": 6
+          },
+          {
+            "cmd": "patch",
+            "start": 8.195542812347412,
+            "end": 8.196366310119629,
+            "in": 1,
+            "out": 59
+          },
+          {
+            "cmd": "test",
+            "start": 10.126806735992432,
+            "end": 15.83134388923645,
+            "in": 55,
+            "out": 2
+          },
+          {
+            "cmd": "done",
+            "start": 19.429612159729004,
+            "end": 19.431275367736816,
+            "in": 3,
+            "out": 79
+          }
+        ],
+        "edits": 1,
+        "lead": {
+          "input": 215,
+          "output": 89
+        },
+        "sol": {
+          "input": 1002,
+          "output": 158
+        },
+        "accept": {
+          "issue_in": 83,
+          "route_out": 85,
+          "report_in": 77,
+          "verify_out": 4,
+          "verify_in": 55,
+          "seconds": 4.813674211502075
+        },
+        "final_sha256": "7651cddbd4b752323fc151da353b0a2ffda07a25edda3d4c675d3edb8f8afc1a",
+        "failures": [],
+        "verification": [
+          {
+            "passed": true,
+            "trace": {
+              "before": 5,
+              "first": 4,
+              "second": 4,
+              "delayed": 4,
+              "protection": 0.91,
+              "mode": "play",
+              "ok": true
+            },
+            "dash": true,
+            "errors": []
+          },
+          {
+            "passed": true,
+            "count": 13
+          }
+        ],
+        "diff": []
+      }
+    }
+  }
+}

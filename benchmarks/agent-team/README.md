@@ -8,7 +8,9 @@ in every final memo. Planning alone was 3.9% slower in the revised version.
 The [Mothlight study](mothlight/README.md) compares Astra working alone
 with Astra leading Sol and Luna on a larger game implementation. The
 [three-way follow-up](mothlight/duo/README.md) adds two Astra + Sol
-builds and compares all six games.
+builds and compares all six games. The [handoff study](mothlight/handoffs/README.md)
+adds three two-person games, tests what the shared checks can detect and
+measures the cost of returning repairs to the worker.
 
 ## Results
 

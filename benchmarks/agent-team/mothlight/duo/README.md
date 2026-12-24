@@ -27,6 +27,10 @@ three-agent lead finished only 3.0 seconds ahead of the duo in the
 second trial. Two builds per roster cannot establish a reliable speed
 advantage for another project.
 
+The [handoff follow-up](../handoffs/README.md) compares these six games
+with three new Astra + Sol builds. It tests whether earlier agreement,
+worker-owned repairs and narrower review reduce the lead's total workload.
+
 ## Delivery and text traffic
 
 Each row averages two complete builds. Checks and moving runs are pooled. The first view counts every transferred line. Costs use illustrative rates.

@@ -22,45 +22,43 @@ Honor headcount, independence, timing and quality. Check tools, routes
 and occupancy. If delegation is unavailable, offer planning or solo work.
 
 **Size and tokens.** Compare solo, a working lead plus one worker and
-larger teams. Try different splits at each size. Estimate lead and team input and
-output separately through verification. Leader limits count both by
-default. Weigh savings against briefing, reports, review and repairs.
-Budget for source reads even without edits. Use grounded ranges or
-qualitative tradeoffs.
+larger teams. Vary the split at each size. Estimate lead and team input
+and output separately through verification. Leader limits include both by
+default. Count briefs, reports, reads of unchanged work, rewrites and
+repairs. Use grounded ranges or qualitative tradeoffs.
 
 - Prefer solo when handoffs outweigh overlap and independence is optional.
-- Group related design decisions and shared evidence. At stable interfaces
-  compare delegating a module with parallel independent tests.
-  Define a focused acceptance check per handoff.
-- Justify each worker against the best smaller feasible plan by a
-  requirement or likely net time, cost or leader token savings. Count
-  this chat as dispatcher for a separate lead. Never add a lead solely
-  to switch models.
+- Group related decisions and evidence. At stable interfaces compare
+  delegating a module with parallel independent tests. Identify each
+  handoff's acceptance check and repair owner.
+- Justify each worker over the best smaller feasible plan by a requirement
+  or net time, cost or leader token savings. Count this chat as dispatcher
+  for a separate lead. Never add a lead solely to switch models.
 
-**Models.** Choose the cheapest capable model per role. Check routes,
-permissions, tools, input formats, context and judgment. Use the lowest
-supported effort meeting quality needs. Honor fixed models and overrides.
-Justify premiums by need or observed failure.
+**Models.** Honor fixed models and overrides. Choose the cheapest capable
+model per role. Choose the lowest supported effort that meets quality
+needs. Check permissions, tools, formats, context and judgment. Justify
+premiums by need or observed failure.
 
-Minimize cost within quality and timing constraints. Price input, output,
-repeated context, tools and retries at plan rates, credits or multipliers.
-When estimable, compare worker spend with solo cost minus remaining
-lead cost including integration. Vary uncertain rates and volumes.
-At similar cost prefer earlier delivery, then fewer leader tokens.
+Minimize cost within constraints. Price input, output, repeated context,
+tools and retries at plan rates, credits or multipliers. When possible,
+compare worker spend with solo cost minus remaining lead cost including
+integration. Vary uncertain rates and volumes. At similar cost prefer
+earlier delivery, then fewer leader tokens.
 
-Without comparable prices label lightweight choices **estimated**, fixed
+Without comparable prices mark lightweight choices **estimated**, fixed
 or opaque routes **cost unknown**. Never invent savings. Check the whole
 budget. Resolve conflicts or unverifiable hard limits before starting.
 
 **Schedule.** Default ceiling of eight concurrent agents including this
-chat. Apply user changes and lower host limits. Count occupied slots once.
-Report known free slots. Mark unknown capacity **unverified**. Include
-briefing, staggered starts, slot waits, longest parallel branch, handoffs,
-integration and final checks. Count only feasible overlap. Flag estimates
-and overlapping ranges. Avoid paying for speed off the critical path.
+chat. Honor user changes and lower host limits. Count occupied slots once.
+Report free slots or mark capacity **unverified**. Include briefing,
+staggered starts, slot waits, longest parallel branch, handoffs, repair
+round trips, integration and checks. Count feasible overlap once. Flag
+estimates and overlapping ranges. Pay for speed only on the critical path.
 
-State goal, headcount, capacity and tradeoff. Show calculations only
-on request. Use a **Proposed team** table with one row per participant
+State goal, headcount, capacity and tradeoff. Show calculations only on
+request. Use a **Proposed team** table with one row per participant
 including this chat.
 
 | Agent | Model | Responsibility | Starts | Why this model |
@@ -84,34 +82,42 @@ wait for fresh approval. Never substitute silently.
 
 ## Execution
 
-Recheck capacity. Only the main chat dispatches approved workers.
-A separate lead returns briefs to it. Give each writable artifact, session
-and check one owner. Approval grants no extra permissions.
+Recheck capacity. Only the main chat dispatches approved workers and
+relays a separate lead's briefs. Give each writable artifact, session and
+check one owner through integration. Approval grants no extra permissions.
 
-Prefer fresh contexts. Send goal, constraints, sources, unknowns,
-permissions, write scope and checks. Forbid further delegation. Agree on
-interfaces, units, state transitions, a shared test and failure cases.
-Check a representative sample early if rework is costly.
+Prefer fresh contexts. Send goal, write scope, constraints, sources,
+unknowns, permissions and checks. Forbid further delegation. Before coding
+against a shared interface, both owners confirm a small runnable test.
+Cover units, transitions, failures and exact values to preserve. Otherwise
+agree on a checkable example. Launch ready workers alongside the lead
+within capacity. Start dependent work on verified inputs.
 
-Workers check locally and report verdict, paths, interface changes,
+Workers verify locally and report verdict, paths, interface changes,
 results and risks. Aim for 120 words unless delivery or evidence needs
-more. Preserve caveats. Keep large outputs in artifacts. Share findings
-once with sources. Use completion notices or poll only for changes.
-Interrupt for blockers, conflicts or decisions.
+more. Preserve caveats. Keep large outputs in artifacts. Share sourced
+findings once. Use completion notices or poll only for changes. Interrupt
+for blockers, conflicts or decisions.
 
-Launch ready workers within capacity alongside the lead's work.
-Start dependent work on verified inputs. Keep partial results on failure.
-Send a specific fix back to the same worker once if promising.
-For capability gaps propose the cheapest qualified replacement and seek
-[approval](#approval) before switching.
+**Review by exception.** Track soft budgets for reading worker files and
+total leader input and output. Estimate the next large transfer against
+both. Respect hard limits. Prefer patches when changes plus matching
+context are shorter than a rewrite.
 
-**Verify economically.** Reuse valid checks on unchanged inputs. Start
-with contract tests, focused edits and targeted reads. Expand review
-for risk, gaps or conflicts. Keep independent checks for consequential
-claims. Verify integrated user flows against the request. Check that
-tests catch targeted failures. If an indirect test fails, verify the
-requirement before rework and report both results. Resolve conflicts
-from primary evidence.
+Both owners run the agreed test on the delivered version. Check an
+integrated user flow or representative sample early. Reuse valid checks on
+unchanged inputs. Read relevant sections for failures, risks or open
+questions. Expand as needed. Keep mandatory reviews and independent checks
+on consequential claims. Confirm tests catch targeted faults. Before
+rework verify test conditions and requirements. Report failures and
+follow-ups. Resolve conflicts from primary evidence.
+
+Keep partial results. Return a specific issue to the same worker once if
+worth the delay. Send reproduction steps, expected and actual results.
+Continue independent work, then retest integration. For capability gaps
+propose the cheapest qualified replacement and seek [approval](#approval)
+before switching.
 
 Separate automated findings from human judgments. Report deliverables,
-participants, confirmed models or routes, contributions, skipped work and gaps.
+participants, confirmed models or routes, contributions, skipped work and
+gaps.

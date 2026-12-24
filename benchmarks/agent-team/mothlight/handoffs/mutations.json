@@ -1,0 +1,293 @@
+{
+  "first": {
+    "variants": {
+      "damage": [
+        "core.js",
+        "s.invuln = 0.97;",
+        "s.invuln = 0;"
+      ],
+      "cooldown": [
+        "core.js",
+        "s.dashCd = s.dashMax;",
+        "s.dashCd = 0;"
+      ],
+      "offer": [
+        "core.js",
+        "s.choices = run.offers.map(p => p.name);",
+        "s.choices = run.offers.map(p => run.offers[0].name);"
+      ],
+      "boss": [
+        "core.js",
+        "s.wave = 4;",
+        "s.wave = 3;"
+      ],
+      "mute": [
+        "ui.js",
+        "key==='KeyM'",
+        "key==='KeyUnbound'"
+      ]
+    },
+    "checks": {
+      "intact": {
+        "shared_passed": true,
+        "assertions": 18,
+        "external": {
+          "damage": true,
+          "cooldown": true,
+          "offer": true,
+          "boss": true,
+          "mute": true
+        }
+      },
+      "damage": {
+        "shared_passed": false,
+        "assertions": 12,
+        "external": {
+          "damage": false,
+          "cooldown": true,
+          "offer": true,
+          "boss": true,
+          "mute": true
+        }
+      },
+      "cooldown": {
+        "shared_passed": false,
+        "assertions": 10,
+        "external": {
+          "damage": true,
+          "cooldown": false,
+          "offer": true,
+          "boss": true,
+          "mute": true
+        }
+      },
+      "offer": {
+        "shared_passed": false,
+        "assertions": 13,
+        "external": {
+          "damage": true,
+          "cooldown": true,
+          "offer": false,
+          "boss": true,
+          "mute": true
+        }
+      },
+      "boss": {
+        "shared_passed": false,
+        "assertions": 17,
+        "external": {
+          "damage": true,
+          "cooldown": true,
+          "offer": true,
+          "boss": false,
+          "mute": true
+        }
+      },
+      "mute": {
+        "shared_passed": true,
+        "assertions": 18,
+        "external": {
+          "damage": true,
+          "cooldown": true,
+          "offer": true,
+          "boss": true,
+          "mute": false
+        }
+      }
+    }
+  },
+  "second": {
+    "variants": {
+      "damage": [
+        "core.js",
+        "s.invuln = 1.06 + .34 * power('Silver Veil');",
+        "s.invuln = 0;"
+      ],
+      "cooldown": [
+        "core.js",
+        "s.dashCd = s.dashMax;",
+        "s.dashCd = 0;"
+      ],
+      "offer": [
+        "core.js",
+        "s.choices = selectPowers();",
+        "s.choices = selectPowers(); s.choices.fill(s.choices[0]);"
+      ],
+      "boss": [
+        "core.js",
+        "s.wave = 4;",
+        "s.wave = 3;"
+      ],
+      "mute": [
+        "ui.js",
+        "k==='KeyM'",
+        "k==='KeyUnbound'"
+      ]
+    },
+    "checks": {
+      "intact": {
+        "shared_passed": true,
+        "assertions": 15,
+        "external": {
+          "damage": true,
+          "cooldown": true,
+          "offer": true,
+          "boss": true,
+          "mute": true
+        }
+      },
+      "damage": {
+        "shared_passed": false,
+        "assertions": 8,
+        "external": {
+          "damage": false,
+          "cooldown": true,
+          "offer": true,
+          "boss": true,
+          "mute": true
+        }
+      },
+      "cooldown": {
+        "shared_passed": false,
+        "assertions": 5,
+        "external": {
+          "damage": true,
+          "cooldown": false,
+          "offer": true,
+          "boss": true,
+          "mute": true
+        }
+      },
+      "offer": {
+        "shared_passed": false,
+        "assertions": 9,
+        "external": {
+          "damage": true,
+          "cooldown": true,
+          "offer": false,
+          "boss": true,
+          "mute": true
+        }
+      },
+      "boss": {
+        "shared_passed": false,
+        "assertions": 13,
+        "external": {
+          "damage": true,
+          "cooldown": true,
+          "offer": true,
+          "boss": false,
+          "mute": true
+        }
+      },
+      "mute": {
+        "shared_passed": true,
+        "assertions": 15,
+        "external": {
+          "damage": true,
+          "cooldown": true,
+          "offer": true,
+          "boss": true,
+          "mute": false
+        }
+      }
+    }
+  },
+  "replication": {
+    "variants": {
+      "damage": [
+        "core.js",
+        "s.invuln = 0.91;",
+        "s.invuln = 0;"
+      ],
+      "cooldown": [
+        "core.js",
+        "s.dashCd = s.dashMax;",
+        "s.dashCd = 0;"
+      ],
+      "offer": [
+        "core.js",
+        "s.choices = options.map(({ id, name, desc, icon }) => ({\n      name,",
+        "s.choices = options.map(({ id, name, desc, icon }) => ({\n      name: options[0].name,"
+      ],
+      "boss": [
+        "core.js",
+        "s.wave = 4;",
+        "s.wave = 3;"
+      ],
+      "mute": [
+        "main.js",
+        "KeyM:\"mute\"",
+        "KeyUnbound:\"mute\""
+      ]
+    },
+    "checks": {
+      "intact": {
+        "shared_passed": true,
+        "assertions": 13,
+        "external": {
+          "damage": true,
+          "cooldown": true,
+          "offer": true,
+          "boss": true,
+          "mute": true
+        }
+      },
+      "damage": {
+        "shared_passed": false,
+        "assertions": 5,
+        "external": {
+          "damage": false,
+          "cooldown": true,
+          "offer": true,
+          "boss": true,
+          "mute": true
+        }
+      },
+      "cooldown": {
+        "shared_passed": false,
+        "assertions": 4,
+        "external": {
+          "damage": true,
+          "cooldown": false,
+          "offer": true,
+          "boss": true,
+          "mute": true
+        }
+      },
+      "offer": {
+        "shared_passed": false,
+        "assertions": 7,
+        "external": {
+          "damage": true,
+          "cooldown": true,
+          "offer": false,
+          "boss": true,
+          "mute": true
+        }
+      },
+      "boss": {
+        "shared_passed": false,
+        "assertions": 11,
+        "external": {
+          "damage": true,
+          "cooldown": true,
+          "offer": true,
+          "boss": false,
+          "mute": true
+        }
+      },
+      "mute": {
+        "shared_passed": true,
+        "assertions": 13,
+        "external": {
+          "damage": true,
+          "cooldown": true,
+          "offer": true,
+          "boss": true,
+          "mute": false
+        }
+      }
+    }
+  }
+}

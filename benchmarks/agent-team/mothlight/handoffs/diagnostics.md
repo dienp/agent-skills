@@ -1,0 +1,10 @@
+# Additional controlled checks
+
+After grading, preserve original game hashes. Run the identical lead-authored simulation contract against the submitted game and several altered copies. At each boundary use a simple change with a known observable effect. Record both detections and escapes. Include a real-input or UI regression that the simulation alone cannot see, as a negative control. No test of these copies counts toward the 40.
+
+For each revised game, disable ordinary post-hit protection in two disposable copies of core.js using one identical edit. Confirm a real regression via a seeded QA trace. Give the two original implementers the same problem statement and repair commands, one in each separate directory. They cannot communicate about the repair or access other copies. Use their original contexts. Compare two paths.
+
+- Direct. Astra receives the ticket, finds the defect, repairs it, runs a browser regression check and verifies the developer contract, and submits.
+- Delegated. The identical fixed ticket is forwarded verbatim to Sol. Sol repairs, verifies and submits using the same harness. Charge the ticket as input and forwarded output on the lead, the full worker report on receipt, and a scripted fresh lead acceptance run with the exact same tests. Include its wall time. Pricing the fixed request and final automatic gate gives a lower bound on delegation costs. No additional lead judgment call or inference time for dispatch is modeled. Exclude the external launch in both paths. Report worker time alone as well as the path including acceptance.
+
+Alternate which path goes first across games, starting direct. Time each fix from fetching its ticket through verified submission. Keep generated fixes hidden from the counterpart. The worker and lead have different prior experience with the module as they would in the game. Re-run the independent 40 checks on both repaired copies. A small known regression cannot establish how complex repairs, responsibility changes or mixed ownership would behave. Do not extrapolate this measurement to the full builds.
