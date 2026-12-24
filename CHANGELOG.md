@@ -11,6 +11,7 @@
 - Record [Astra solo and mixed-team game builds](benchmarks/agent-team/mothlight/README.md) with price sensitivity and independent gameplay checks.
 - Compare assignments at the same team size and account for staggered starts, slot waits and integration.
 - Estimate leader input and output separately from total usage. Check whether tests detect the targeted failures.
+- Record [implementation results for one to four agents](benchmarks/agent-team/implementation/README.md) and a separate independent-testing comparison.
 - Compare solo, two-person and larger plans against the whole task's token needs. Give the lead substantive work and explain each additional role.
 - Assign one owner per check, reuse valid evidence and inspect targeted outputs while preserving independent verification.
 - Check which models the session can assign before comparing costs. Account for repeated context and the full team's budget.

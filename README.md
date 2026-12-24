@@ -151,7 +151,8 @@ and [Grok Build Terminal UI](skills/agent-team/references/grok-build.md).
 ## Contributing
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for validation and example prompts.
-The [skill revision benchmark](benchmarks/agent-team/README.md)
+The [skill revision benchmark](benchmarks/agent-team/README.md),
+[team size experiment](benchmarks/agent-team/implementation/README.md)
 and [three-way Mothlight game comparison](benchmarks/agent-team/mothlight/duo/README.md)
 include results and local scoring scripts. The [Mothlight handoff study](benchmarks/agent-team/mothlight/handoffs/README.md)
 tests four workflow changes and compares repairs on identical copies.

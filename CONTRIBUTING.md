@@ -53,6 +53,10 @@ guarantee model behavior.
 
 The [Agent Team benchmark](benchmarks/agent-team/README.md) includes
 paired prompts, captured outputs, timing data and a local scoring script.
+For team sizing, see the [implementation benchmark](benchmarks/agent-team/implementation/README.md).
+Run `python benchmarks/agent-team/implementation/score.py` to recalculate
+the recorded medians. Use the same task, grade hidden cases separately,
+and keep concurrency, distinct participants and leader usage separate.
 
 The [Mothlight comparison](benchmarks/agent-team/mothlight/README.md)
 tests one large implementation with distinct models. Run

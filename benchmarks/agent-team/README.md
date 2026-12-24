@@ -5,6 +5,8 @@ routing cases and three repetitions of a launch review. Both versions made
 the same eight routing decisions and preserved all ten required findings
 in every final memo. Planning alone was 3.9% slower in the revised version.
 
+For the separate headcount experiment, see
+[one to four agents implementing the same feature](implementation/README.md).
 The [Mothlight study](mothlight/README.md) compares Astra working alone
 with Astra leading Sol and Luna on a larger game implementation. The
 [three-way follow-up](mothlight/duo/README.md) adds two Astra + Sol
