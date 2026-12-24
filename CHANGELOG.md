@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Record [Opus solo and Opus + Sonnet builds](benchmarks/agent-team/mothlight/claude/README.md) of Mothlight in Claude Code with recorded API usage.
 - Compare [revised Mothlight handoffs](benchmarks/agent-team/mothlight/handoffs/README.md) against six earlier games, including repair trials and exact patch replays.
 - Agree on a small executable test at shared interfaces. Keep ownership through repairs, track total leader usage and review by exception.
 - Compare [Astra + Sol with solo and three-person builds](benchmarks/agent-team/mothlight/duo/README.md) for Mothlight.

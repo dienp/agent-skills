@@ -26,6 +26,9 @@ The [three-way comparison](duo/README.md) adds two Astra + Sol games
 and reuses all four games below. It includes per-build timings, leader
 reads, quality checks and a calculator for your own prices.
 
+A [Claude Code comparison](claude/README.md) builds the same game with
+Opus 5.6 alone and with one Sonnet 5.6 worker.
+
 ## Delivery results
 
 Each time covers work through the last submitted build. Tokens count text

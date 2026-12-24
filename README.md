@@ -155,6 +155,8 @@ The [skill revision benchmark](benchmarks/agent-team/README.md)
 and [three-way Mothlight game comparison](benchmarks/agent-team/mothlight/duo/README.md)
 include results and local scoring scripts. The [Mothlight handoff study](benchmarks/agent-team/mothlight/handoffs/README.md)
 tests four workflow changes and compares repairs on identical copies.
+The [Claude Code comparison](benchmarks/agent-team/mothlight/claude/README.md)
+builds the same game with Opus alone and with one Sonnet worker.
 Changes are recorded in the [changelog](CHANGELOG.md).
 
 [MIT License](LICENSE)

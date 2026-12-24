@@ -11,6 +11,8 @@ with Astra leading Sol and Luna on a larger game implementation. The
 builds and compares all six games. The [handoff study](mothlight/handoffs/README.md)
 adds three two-person games, tests what the shared checks can detect and
 measures the cost of returning repairs to the worker.
+A [Claude Code comparison](mothlight/claude/README.md) repeats the task
+with Opus alone and with one Sonnet worker.
 
 ## Results
 
