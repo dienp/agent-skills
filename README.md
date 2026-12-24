@@ -10,8 +10,8 @@ Reusable workflows for **Codex**, **Claude Code**, **Cursor** and
 ## Agent Team
 
 See who will do the work before any subagent starts. [Agent Team](skills/agent-team/SKILL.md)
-proposes the **cheapest capable model for each assignment** and explains
-each choice. Change an assignment, ask a question or approve the team.
+proposes the **lowest-cost team expected to meet your quality and timing needs**
+and explains each choice. Change an assignment, ask a question or approve the team.
 Use it to compare research findings, reconcile a spreadsheet, critique a
 design, plan a launch or implement a software change.
 
@@ -54,6 +54,12 @@ may list several models while requiring workers to inherit the main chat's
 model. Among eligible options with the right tools, context and reasoning,
 it compares expected completion costs using your plan rates or credits.
 For a long report, output costs may matter more than input costs.
+The comparison includes briefing, retries, review and integration.
+At comparable cost it favors earlier delivery, then fewer leader tokens.
+
+For example, assume two independent checks take six and seven minutes,
+with two minutes for final review. The work takes nine minutes after
+dispatch. Speeding up the six-minute check alone saves no delivery time.
 
 When comparable rates are hidden, the assistant labels a lightweight choice
 **estimated** or marks opaque routing **cost unknown**. It cannot guarantee
@@ -94,9 +100,11 @@ needs, including repeated context, tool results, handoffs and verification.
 When volumes are unknown, it explains the tradeoff qualitatively.
 
 For a single integrated change, the lead can build the feature while one
-worker writes independent tests. Each check has an owner. Workers return
-paths, key evidence and discrepancies. The lead can inspect the relevant
-sections and verify the integrated result without repeating every check.
+worker writes independent tests. Each check has an owner. Workers verify
+locally and report paths, evidence and unresolved risks in about 120 words.
+Longer reports are welcome when the evidence or deliverable requires them.
+The lead inspects the relevant outputs and verifies the integrated result
+without repeating every check.
 
 You can request a specific size. The default ceiling is eight
 concurrent agents including the main chat, subject to lower host limits.
@@ -122,6 +130,8 @@ and [Grok Build Terminal UI](skills/agent-team/references/grok-build.md).
 ## Contributing
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for validation and example prompts.
+The [Agent Team benchmark](benchmarks/agent-team/README.md) includes the
+tested instructions, paired results and a local scoring script.
 Changes are recorded in the [changelog](CHANGELOG.md).
 
 [MIT License](LICENSE)

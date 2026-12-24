@@ -1,6 +1,6 @@
 ---
 name: agent-team
-description: "Use when asked to plan, revise or run a team of agents in Codex, Claude Code, Cursor or Grok Build. Propose the cheapest capable model per role and wait for approval before starting. Skip questions about the skill itself and edits to its files."
+description: "Use when asked to plan, revise or run a team of agents in Codex, Claude Code, Cursor or Grok Build. Propose the lowest-cost capable team within timing and quality constraints, minimize leader tokens and wait for approval before starting. Skip questions about the skill itself and edits to its files."
 ---
 
 # Agent Team
@@ -26,7 +26,9 @@ If delegation is unavailable, offer a plan or solo proposal.
 and larger teams before proposing. Estimate total input and output across
 participants, including repeated context, tool results, deliverables,
 handoffs, verification and likely retries. Use ranges when grounded,
-otherwise compare qualitatively. Choose the least costly adequate plan.
+otherwise compare qualitatively. Choose the lowest expected total cost
+meeting quality and timing needs. At comparable cost prefer earlier
+completion, then fewer leader tokens.
 
 - Solo fits tightly coupled work with no useful independent split.
 - For one integrated deliverable needing independent checks, start with
@@ -35,19 +37,25 @@ otherwise compare qualitatively. Choose the least costly adequate plan.
   testing and review, or analysis and reporting, when they share evidence.
 - Add a participant only for a distinct need the smaller plan cannot
   meet, such as a required specialty, separate review or critical deadline.
-  Explain that need. If a separate lead is required, count the chat as dispatcher.
+  Explain that need. Count the chat as dispatcher for a separate lead.
+  Never add a lead solely to switch models.
 
 **Models.** Choose the cheapest capable model per role. Filter by allowed
-routing, tools, input formats, context and judgment. Respect fixed models
-and overrides. Explain conflicts and any higher-cost choice. Compare
-completion costs using plan rates for input and output. Check the whole
-team against the budget. Resolve conflicts or unverifiable hard limits
-before starting. Without comparable prices label lightweight choices
+routing, permissions, tools, input formats, context and judgment. Use the
+lowest sufficient supported effort given the risk of undetected errors.
+Respect fixed models and overrides. Explain any premium with a specific
+need or observed failure. Compare completion costs using plan rates,
+credits or multipliers for input and output through verification. Check
+the whole team against the budget. Resolve conflicts or unverifiable
+hard limits before starting. Without comparable prices label lightweight choices
 **estimated**, fixed or opaque routes **cost unknown**. Never invent savings.
 
 **Schedule.** Default ceiling of eight concurrent agents including this
 chat. Apply user changes and lower host limits. Count occupied slots once.
 Schedule by dependency and availability. Mark unknown capacity **unverified**.
+Estimate time through verification along the longest dependent sequence,
+including startup and slot limits. Parallel work overlaps. Label estimates
+and avoid paying for speed that cannot shorten delivery.
 
 State goal, headcount, capacity and the main cost tradeoff. Show a
 **Proposed team** table, one row per participant including this chat.
@@ -78,15 +86,20 @@ A separate lead returns briefs to it. Give each writable artifact,
 interactive session and verification step one owner. Approval grants
 no extra permissions.
 
-Send only necessary constraints, source locations, interfaces, write scope,
-allowed actions and acceptance criteria. Forbid further delegation.
-Request paths, decisions, compact evidence and blockers. Keep large
-outputs in artifacts. Share stable findings once with their provenance.
+Prefer fresh context where supported. Send the goal, essential constraints,
+source locations, interfaces, write scope, permitted actions, acceptance
+checks and facts unavailable from the sources. Forbid further delegation.
+Have workers verify locally and return a verdict, paths, check results
+and risks. Aim for 120 words per report unless evidence or the deliverable
+needs more. Preserve material caveats. Keep large outputs in artifacts.
+Share findings once with sources. Interrupt only for blockers, conflicts
+or decisions.
 
 Launch ready workers together within capacity. Do the lead's work in
-parallel. Start dependent work on verified inputs. Reuse workers for
-in-scope corrections. Preserve partial results on failure. Identify the
-unmet criterion and seek [approval](#approval) for any replacement.
+parallel. Start dependent work on verified inputs. Preserve partial results
+on failure. If a focused correction is promising, send the specific gap
+back to the same worker once. For capability gaps propose the cheapest
+qualified replacement and seek [approval](#approval) before switching.
 
 **Verify economically.** Reuse valid checks on unchanged inputs. Prefer
 targeted reads, summaries, assertions and mismatch details over full

@@ -8,6 +8,9 @@
 - Separate team size from available slots and start dependent work as soon as its inputs are verified.
 - Clarify that a reply combining approval with a roster change requires a revised proposal.
 - Shorten the shared instructions and all four client guides. Add cases for routing, scheduling and budget conflicts.
+- Compare delivery time through verification and leader token use when costs are similar.
+- Ask workers for local checks and concise reports that preserve evidence and caveats.
+- Publish [paired benchmark results](benchmarks/agent-team/README.md) with reproducible scoring.
 
 ## 1.2.0 · 2026-12-22
 

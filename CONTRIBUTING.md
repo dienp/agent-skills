@@ -51,6 +51,9 @@ guarantee model behavior.
 
 ### Compare revisions
 
+The [Agent Team benchmark](benchmarks/agent-team/README.md) includes
+paired prompts, captured outputs, timing data and a local scoring script.
+
 Run the same prompts in fresh chats against the old and new skill. Hold
 the client, model and available tools constant. Use fictional rates only in
 a simulation. Compare decisions and tool calls, including any work started
