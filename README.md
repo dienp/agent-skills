@@ -57,6 +57,11 @@ For a long report, output costs may matter more than input costs.
 The comparison includes briefing, retries, review and integration.
 At comparable cost it favors earlier delivery, then fewer leader tokens.
 
+A worker can have a lower rate while increasing the final cost. The skill
+compares worker spend with the leader work the assignment saves after
+briefing, review and repairs. If the lead would need to rewrite the work,
+keeping related decisions with one owner may be cheaper.
+
 For example, assume two independent checks take six and seven minutes,
 with two minutes for final review. The work takes nine minutes after
 dispatch. Speeding up the six-minute check alone saves no delivery time.
@@ -94,13 +99,16 @@ their results and reports what was verified.
 
 ### How many agents run?
 
-The lead compares working alone, working with one other agent and
-using a larger team. It estimates the total input and output each plan
-needs, including repeated context, tool results, handoffs and verification.
-When volumes are unknown, it explains the tradeoff qualitatively.
+The lead compares working alone, pairing with one worker and using a
+larger team. It also considers different ways to divide the same work.
+It estimates input and output for the lead and whole team separately.
+A leader token limit includes both by default. When volumes are unknown,
+the lead explains the tradeoff qualitatively.
 
 For a single integrated change, the lead can build the feature while one
-worker writes independent tests. Each check has an owner. Workers verify
+worker writes independent tests against a stable interface. The plan
+allows time for the slower branch, handoffs and final checks. Each
+additional worker needs a reason to join. Each check has an owner. Workers verify
 locally and report paths, evidence and unresolved risks in about 120 words.
 Longer reports are welcome when the evidence or deliverable requires them.
 The lead inspects the relevant outputs and verifies the integrated result
@@ -130,8 +138,9 @@ and [Grok Build Terminal UI](skills/agent-team/references/grok-build.md).
 ## Contributing
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for validation and example prompts.
-The [Agent Team benchmark](benchmarks/agent-team/README.md) includes the
-tested instructions, paired results and a local scoring script.
+The [skill revision benchmark](benchmarks/agent-team/README.md)
+and [Mothlight game comparison](benchmarks/agent-team/mothlight/README.md)
+include results and local scoring scripts.
 Changes are recorded in the [changelog](CHANGELOG.md).
 
 [MIT License](LICENSE)

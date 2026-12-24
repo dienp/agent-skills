@@ -5,6 +5,9 @@ routing cases and three repetitions of a launch review. Both versions made
 the same eight routing decisions and preserved all ten required findings
 in every final memo. Planning alone was 3.9% slower in the revised version.
 
+The [Mothlight study](mothlight/README.md) compares Astra working alone
+with Astra leading Sol and Luna on a larger game implementation.
+
 ## Results
 
 | Across all tests per version | Original | Updated | Change |

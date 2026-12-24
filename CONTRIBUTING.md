@@ -54,6 +54,22 @@ guarantee model behavior.
 The [Agent Team benchmark](benchmarks/agent-team/README.md) includes
 paired prompts, captured outputs, timing data and a local scoring script.
 
+The [Mothlight comparison](benchmarks/agent-team/mothlight/README.md)
+tests one large implementation with distinct models. Run
+`python benchmarks/agent-team/mothlight/score.py --changed-lines` to
+check how full file replacements affect the estimate. Try this planning
+case with fictional rates and otherwise equivalent quality and timing.
+
+> Solo costs 100 credits. After delegation, the lead spends 65 credits on
+> implementation and 20 on review. A worker costs 18. Which plan costs less?
+> Now lower the worker cost to 12. What changes with a requirement that
+> the lead remain under 80 credits?
+
+Expect solo at 100 versus 103, then the team at 97. Neither meets the
+80-credit leader limit. The plan must resolve that conflict before work
+starts. For a visual task, also check that a passing test suite leaves
+the user's design judgment open.
+
 Run the same prompts in fresh chats against the old and new skill. Hold
 the client, model and available tools constant. Use fictional rates only in
 a simulation. Compare decisions and tool calls, including any work started
