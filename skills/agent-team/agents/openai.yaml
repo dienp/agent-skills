@@ -1,4 +1,4 @@
 interface:
   display_name: "Agent Team"
-  short_description: "Plan a cost-efficient team or a fast Fleet with approval"
-  default_prompt: "Use $agent-team to propose a team for my task, protect leader context and wait for my approval before starting."
+  short_description: "Form and lead a team from assignment to verified delivery"
+  default_prompt: "Use $agent-team for the task I described above."

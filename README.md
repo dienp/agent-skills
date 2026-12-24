@@ -9,225 +9,146 @@ Reusable workflows for **Codex**, **Claude Code**, **Cursor** and
 
 ## Agent Team
 
-[Agent Team](skills/agent-team/SKILL.md) proposes a plan and waits for
-your approval before anyone starts. Use it to compare research findings,
-reconcile a spreadsheet, critique a design or implement a software change.
-
-**New in [v1.3.0](CHANGELOG.md#130--2026-12-24)** · Choose
-[Standard or Fleet](#choose-standard-or-fleet) and see
-[what the latest benchmark taught us](#lessons-from-mothlight).
-
-### Install
-
-From your project directory, use the [Skills CLI](https://github.com/vercel-labs/skills)
-with Node.js and npm installed. Keep the client names you use after
-`--agent`. For Grok Build, this command targets the Agents Window.
-
-```sh
-npx skills add dienp/agent-skills --skill agent-team --agent codex claude-code cursor grok --project
-```
-
-For all your projects, replace `--project` with `--global`. Choose one
-scope to avoid duplicate entries. Back up any custom skill with the same
-name before replacing it.
-
-For a manual install, extract the complete `skills/agent-team/` folder
-from the [v1.3.0 ZIP](https://github.com/dienp/agent-skills/archive/refs/tags/v1.3.0.zip)
-to the project path below. Keep `references/` with the skill. It contains
-the separate Standard, Fleet and client guides.
-
-| Client | Project path | Try it |
-| --- | --- | --- |
-| [Codex](https://developers.openai.com/codex/skills/) | `.agents/skills/agent-team/` | `$agent-team Draft release notes from merged PRs` |
-| [Claude Code](https://code.claude.com/docs/en/skills) | `.claude/skills/agent-team/` | `/agent-team Review a proposal for unsupported claims` |
-| [Cursor](https://cursor.com/docs/context/skills) | `.agents/skills/agent-team/` | `/agent-team Audit the checkout flow for accessibility` |
-| [Grok Build Agents Window](https://docs.grok.com/build/agents-window/skills) | `.agents/skills/agent-team/` | `/agent-team Compare the two API designs` |
-| [Grok Build Terminal UI](https://docs.grok.com/build/features/skills-plugins-marketplaces) | `.grok/skills/agent-team/` | `/agent-team Reconcile the two sales reports` |
-
-**Grok Build Terminal UI** uses its own project path. For a terminal-only
-project, use the manual install above. To share a single installation
-between both Grok interfaces, copy the folder to
-`~/.agents/skills/agent-team/`. Cursor and the Agents Window also
-recognize `.cursor/skills/agent-team/`.
-
-### Choose Standard or Fleet
-
-**Standard** is the default. Choose it when you want the least expensive
-plan expected to meet your deadline and quality requirements, or when
-you want to approve each change of assignment.
-
-**Fleet** prioritizes the earliest verified finish. Choose it when work
-can proceed in parallel and you want the lead to adapt within agreed
-limits. Request it explicitly with `$agent-team fleet` in Codex or
-`/agent-team fleet` in Claude Code, Cursor and Grok Build.
+Give [Agent Team](skills/agent-team/SKILL.md) the task in your own words.
 
 ```text
-$agent-team fleet Update the API, client and docs. Check backward compatibility.
+$agent-team Migrate our billing API to v2.
 ```
 
-| Decision | [Standard](skills/agent-team/references/standard.md) | [Fleet](skills/agent-team/references/fleet.md) |
+Already described the task? Try `$agent-team Use the description above.`
+Use `/agent-team` in Claude Code, Cursor and Grok Build.
+
+**v2.0 is in development.** The lead decides how to divide the work,
+when to bring in help and how to verify the result. You can give as
+much or as little direction as the task needs. The [changelog](CHANGELOG.md)
+covers the changes since v1.3.0.
+
+### Planning and execution
+
+In a client's **Plan mode**, the skill stays within the client's planning
+permissions and stops after the plan. You can also ask for a plan in the
+prompt. A short reply to the billing example might look like this.
+
+> **Billing API migration plan**
+>
+> I’ll map the existing calls while a reviewer checks payment and refund
+> coverage. Before rollout, confirm that the provider supports both
+> versions side by side.
+>
+> 1. Compare request fields, error responses and retry behavior.
+> 2. Put the v2 client behind a feature flag if both versions can coexist.
+> 3. Verify payments, declines and refunds. A retry must produce one charge.
+> 4. Test the rollback path before rolling out gradually.
+>
+> No implementation changes made.
+
+When execution is allowed and requested, the lead can proceed through
+delivery without a separate staffing discussion. To control a specific
+decision, just say so.
+
+| If you want… | Add to your task |
+| --- | --- |
+| A say in team formation | “Propose the team and wait for my approval before delegating.” |
+| Independent verification | “Have someone who didn't write the change verify the rollback.” |
+| A resource limit | “Use at most two workers at once.” |
+| A priority | “Favor a quick verified result.” or “Keep token use low.” |
+
+[More examples](examples/agent-team/README.md) show planning, end-to-end
+delivery and handling missing evidence.
+
+### How the team adapts
+
+The lead can work directly, divide independent work or change assignments
+as evidence arrives. A tightly coupled fix might stay with one person.
+For a migration, one collaborator could prepare tests while another updates
+the client. The lead reconciles the findings and checks the integrated result.
+
+The [core skill](skills/agent-team/SKILL.md) points to optional guides on
+[formation](skills/agent-team/references/capabilities/formation.md),
+[delegation](skills/agent-team/references/capabilities/delegation.md),
+[coordination](skills/agent-team/references/capabilities/coordination.md),
+[integration](skills/agent-team/references/capabilities/integration.md),
+[verification](skills/agent-team/references/capabilities/verification.md)
+and [recovery](skills/agent-team/references/capabilities/recovery.md).
+The lead can consult a guide when a decision calls for it.
+
+### Which models can the team use?
+
+The client supplies the available tools, models, permissions and worker
+capacity. The skill has no built-in model list. A model in a catalog may
+be unavailable to a worker under the current session rules. Some clients
+choose the model automatically. Where the runtime model is hidden, the
+lead can describe the configured route and identify what remains unknown.
+
+See the client guides for [Codex](skills/agent-team/references/clients/codex.md),
+[Claude Code](skills/agent-team/references/clients/claude-code.md),
+[Cursor and Grok Build Agents Window](skills/agent-team/references/clients/cursor.md)
+and [Grok Build Terminal UI](skills/agent-team/references/clients/grok-build.md).
+
+User limits and required approvals still apply. The skill cannot grant
+permissions, raise concurrency limits or enforce an account spending cap.
+Workers use your account's normal model allowance.
+
+### Install the development version
+
+From your project directory, use the [Skills CLI](https://github.com/vercel-labs/skills)
+with Node.js and npm installed. This installs from the repository's default
+branch. Keep the clients you use after `--agent`.
+
+```sh
+npx skills add dienp/agent-skills --skill agent-team --agent codex claude-code cursor grok --project --copy
+```
+
+For a local checkout, replace `dienp/agent-skills` with its path.
+For a manual install, copy the complete [agent-team directory](skills/agent-team/)
+including `agents/` and `references/` to the appropriate destination.
+When upgrading, back up local customizations and replace the old skill
+directory so obsolete guides cannot linger.
+
+| Client | Project destination | Invocation |
 | --- | --- | --- |
-| Optimize for | Lowest feasible cost, then earlier verification and fewer leader tokens | Earliest verified finish, then less leader work and lower total cost |
-| Concurrent agents | Default ceiling of eight including the leader | Up to 16 workers plus the leader |
-| Approve | Exact roster, models and responsibilities | Strategy, worker limit, model pool and other bounds |
-| Change the team | Review and approve a revised roster | Resize, reassign or replace workers within approved limits |
-| Lead | Can own substantial work | Coordinates workers, delegates integration and reviews exceptions |
+| [Codex](https://developers.openai.com/codex/skills/) | `.agents/skills/agent-team/` | `$agent-team` |
+| [Claude Code](https://code.claude.com/docs/en/skills) | `.claude/skills/agent-team/` | `/agent-team` |
+| [Cursor](https://cursor.com/docs/context/skills) | `.agents/skills/agent-team/` | `/agent-team` |
+| [Grok Build Agents Window](https://docs.grok.com/build/agents-window/skills) | `.agents/skills/agent-team/` | `/agent-team` |
+| [Grok Build Terminal UI](https://docs.grok.com/build/features/skills-plugins-marketplaces) | `.grok/skills/agent-team/` | `/agent-team` |
 
-Both modes respect host limits, permissions and budgets. Reviewers and
-integrators count toward the worker limit. A host with four total slots
-including this chat can run at most three workers. Fleet pauses affected
-work and asks before exceeding approved limits. Switching modes requires
-a new proposal.
-
-**When does Fleet help?** In a [fictional planning exercise](benchmarks/agent-team/fleet/README.md#paired-decision-test),
-two modules needed an independent integration check. With a 15-minute
-deadline, Standard picked a 13-minute plan for 3 credits. Fleet picked
-a 7-minute plan for 9 credits. A 4-credit cap led both to the same
-13-minute plan. Paying for a faster worker on the shorter branch would
-have made no difference to delivery.
-
-[See a Fleet approval and recovery example](examples/agent-team/README.md#fleet-example).
+The CLI example targets the Agents Window for Grok Build. For a
+terminal-only project use the manual destination above.
 
 ### Lessons from Mothlight
 
-In one [modified Mothlight trial](benchmarks/agent-team/mothlight/fleet.md),
-two workers built the game while a third prepared independent checks.
-The first submission was frozen after **8m 54s**. The replacement grader
-then recorded 57 passes and zero failures across 58 planned checks.
-The silent fixture left sound playback untested. All 12 layout inspections
-passed. The original fixture and grader were unavailable, and there was
-no matched Standard run. This trial cannot establish a general speedup.
+The [verified lessons](skills/agent-team/references/lessons.md) describe
+earlier work. They can suggest a check or a different division of labor.
+They carry no authority over a new task.
 
-Both modes apply the [lessons](skills/agent-team/references/lessons.md).
+In one modified Mothlight trial, two authors worked while an independent
+grader prepared checks for about 208 seconds. The team froze the game
+after **8m 54s**. The replacement grader recorded 57 passes and zero
+failures across 58 planned checks. The silent fixture left sound playback
+untested. All 12 layout inspections passed.
 
-- **Prepare checks early.** About 208 seconds of grader preparation
-  overlapped development. The grader only saw the game after submission.
-- **Inspect the output.** A passing interaction test missed text that
-  was absent from a 360-pixel-wide upgrade screen. One screenshot showed
-  the owner what to fix.
-- **Match evidence to the version.** A late edit left one signoff stale.
-  Record the revision or input hashes with each result and repeat affected
-  checks before delivery.
-- **Look beyond win counts.** All six moving runs won. Both stationary
-  controls lost, yet survived about 73 seconds and reached the boss.
-  Those milestones reveal more about difficulty than the two losses alone.
-- **Keep leader reports short.** Send a verdict, tested version and evidence
-  link. Surface problems immediately. When measuring usage, separate new
-  input, cached input and output. Historical visible-text counts and session
-  counters measure different things.
+A 360-pixel-wide screenshot revealed missing text after the interaction
+test passed. A late edit invalidated one signoff. All six moving runs won,
+yet both stationary controls survived about 73 seconds and reached the
+boss before losing. These findings suggest inspecting actual output,
+matching evidence to the delivered version and tracking intermediate
+outcomes. The trial had no matched comparison. The speed of the
+unreleased skill remains unmeasured.
 
-A handoff can carry a verified observation, supporting evidence and a
-suggested check into either mode. Recheck it against the current task.
-Past approvals never carry over.
+## Contributing and historical evidence
 
-### How Standard selects models
+See [CONTRIBUTING.md](CONTRIBUTING.md) for package validation and
+[CHANGELOG.md](CHANGELOG.md) for version history.
 
-The skill checks which models the session can actually assign. A client
-may list several models while requiring workers to inherit the main chat's
-model. Among eligible options with the right tools, context and reasoning,
-it compares expected completion costs using your plan rates or credits.
-For a long report, output costs may matter more than input costs.
-The comparison includes briefing, retries, review and integration.
-At comparable cost it favors earlier delivery, then fewer leader tokens.
+The following studies document earlier versions. Their prompts, results
+and scoring methods belong to those versions.
 
-A worker can have a lower rate while increasing the final cost. The skill
-compares worker spend with the leader work the assignment saves after
-briefing, review and repairs. If the lead would need to rewrite the work,
-keeping related decisions with one owner may be cheaper.
-
-For example, assume two independent checks take six and seven minutes,
-with two minutes for final review. The work takes nine minutes after
-dispatch. Speeding up the six-minute check alone saves no delivery time.
-
-When comparable rates are hidden, the assistant labels a lightweight choice
-**estimated** or marks opaque routing **cost unknown**. It cannot guarantee
-the lowest bill. You can specify a model, budget or quality requirement.
-The assistant checks the whole proposal against your budget. The skill
-cannot enforce a spending limit on your account.
-The current chat keeps its model. Changes to approved assignments, including
-upgrades after a failed attempt, require your approval.
-
-### Standard approval example
-
-For a release brief based on merged pull requests, suppose you need
-parallel research and compatibility checks before a deadline, followed by
-a separate fact check. A Claude Code session might propose four agents.
-This example assumes an existing Opus chat and no visible plan rates.
-The worker choices are estimates.
-
-| Agent | Model | Responsibility | Starts | Why this model |
-| --- | --- | --- | --- | --- |
-| Editor | Opus | Define scope and assemble the brief | After approval | Current chat, fixed |
-| Researcher | Haiku | List changes and link PRs | After scope is set | Bounded extraction |
-| Compatibility reviewer | Sonnet | Identify breaking changes | Alongside the researcher | Trace changes across dependent APIs |
-| Fact checker | Haiku | Match claims to linked PRs | After the draft | Direct source comparison |
-
-**You:** “Use Sonnet for the fact check and ask the editor to include a migration checklist.”
-
-The assistant shows the revised roster and waits again. Say **“Go ahead”**
-to start. Independent agents can work in parallel. The lead combines
-their results and reports what was verified.
-
-[See an approval conversation and client examples →](examples/agent-team/README.md)
-
-### How Standard sizes a team
-
-The lead compares working alone, pairing with one worker and using a
-larger team. It also considers different ways to divide the same work.
-It estimates input and output for the lead and whole team separately.
-A leader token limit includes both by default. When volumes are unknown,
-the lead explains the tradeoff qualitatively. Even a worker's unchanged
-code can take time and tokens to review. The lead budgets for those reads
-and identifies a check for each handoff. When prices are available, the
-difference between solo cost and the lead's remaining cost is the budget
-for delegation to break even.
-
-For a single integrated change, the lead can build the feature while one
-worker writes independent tests against a stable interface. The plan
-allows time for the slower branch, handoffs and final checks. Each
-additional worker needs a reason to join. Each check has an owner.
-At a shared coding interface, both sides agree on a small runnable test
-before implementation. Workers verify locally. The lead checks integration
-early and can return a reproducible issue to its owner while independent
-work continues. Required reviews still apply.
-
-Track total leader input and output alongside the amount of worker code
-read. A full-file replacement can use up the savings from several avoided
-reads. A focused patch helps when the change and its matching context are
-shorter than the whole file. Internal review targets stay flexible so the
-lead can investigate a risk. User-specified limits still apply.
-
-You can request a specific size. The default ceiling is eight
-concurrent agents including the main chat, subject to lower host limits.
-For example, a lead and four reviewers can work with two free worker slots
-by running the reviews in pairs.
-
-Each worker uses its own context and can repeat some of the setup work.
-An independent review or a faster turnaround can justify that expense.
-For more on these tradeoffs, see [OpenAI's subagent guide](https://developers.openai.com/codex/subagents/)
-and [Anthropic's research workflow](https://www.anthropic.com/research/multi-agent-research-system).
-
-The approval step is an instruction to the assistant. Your client's
-permission settings still govern tool access. Installing the skill adds
-no hooks, changes no concurrency settings and requires no API keys of its
-own. Running subagents uses your account's normal model allowance.
-
-For model selection and delegation, see the guides for
-[Codex](skills/agent-team/references/codex.md),
-[Claude Code](skills/agent-team/references/claude-code.md),
-[Cursor and Grok Build Agents Window](skills/agent-team/references/cursor.md)
-and [Grok Build Terminal UI](skills/agent-team/references/grok-build.md).
-
-## Contributing
-
-See [CONTRIBUTING.md](CONTRIBUTING.md) for validation and example prompts.
-The [skill revision benchmark](benchmarks/agent-team/README.md),
-[team size experiment](benchmarks/agent-team/implementation/README.md)
-and [three-way Mothlight game comparison](benchmarks/agent-team/mothlight/duo/README.md)
-include results and local scoring scripts. The [Mothlight handoff study](benchmarks/agent-team/mothlight/handoffs/README.md)
-tests four workflow changes and compares repairs on identical copies.
-The [Claude Code comparison](benchmarks/agent-team/mothlight/claude/README.md)
-builds the same game with Opus alone and with one Sonnet worker.
-Changes are recorded in the [changelog](CHANGELOG.md).
+- [Skill revision comparison](benchmarks/agent-team/README.md) and
+  [team size experiment](benchmarks/agent-team/implementation/README.md)
+- Mothlight [original study](benchmarks/agent-team/mothlight/README.md),
+  [three-way comparison](benchmarks/agent-team/mothlight/duo/README.md),
+  [handoff and repair trials](benchmarks/agent-team/mothlight/handoffs/README.md)
+  and [Claude Code comparison](benchmarks/agent-team/mothlight/claude/README.md)
 
 [MIT License](LICENSE)

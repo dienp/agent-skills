@@ -1,107 +1,87 @@
-# Example · Review a funding proposal
+# Agent Team examples
 
-An editor has a draft proposal, a budget spreadsheet and interview notes.
-The goal is a one-page review that flags discrepancies before submission.
-This illustrative conversation uses three agents. Actual models and file
-access depend on the client.
+Give the lead a task. Use `$agent-team` in Codex or `/agent-team` in
+Claude Code, Cursor and Grok Build. The replies below are illustrative.
+The lead can adapt the work to the project and the client's permissions.
 
-**Codex**
-
-```text
-$agent-team Review the proposal against the budget and interview notes. Flag unsupported claims. Use three agents and leave the originals untouched.
-```
-
-**Claude Code, Cursor and Grok Build**
+## Create something from scratch
 
 ```text
-/agent-team Review the proposal against the budget and interview notes. Flag unsupported claims. Use three agents and leave the originals untouched.
+$agent-team Build a browser game from scratch where I run a lighthouse, guide ships through storms, and uncover the stories of the wrecks below.
 ```
 
-## Proposed team
+One possible split is for the lead to prototype steering a beam while
+a collaborator develops the coastline and ship silhouettes. A first
+playable scene can reveal whether a player sees the reef in time.
+If the timing is hard to judge, the next useful step might be a play
+check instead of more artwork. The deliverable is a playable game.
 
-Three agents including the lead. In this example, there is capacity for
-all three. A real proposal shows only the current client's model column.
-The editor uses the existing chat. Both worker choices are estimates
-because this example assumes the host hides account rates.
+## Plan an existing task
 
-| Agent | Codex | Claude Code | Responsibility | Starts | Why this model |
-| --- | --- | --- | --- | --- | --- |
-| Editor | gpt-6.3-astra | Opus | Reconcile findings and produce a one-page review | After approval | Fixed chat |
-| Budget analyst | gpt-6.2-sol | Sonnet | Check requested funding against line items and cite cells | After approval | Resolve conflicting formulas across sheets |
-| Evidence reviewer | gpt-6-luna | Haiku | Match each claim to a passage in the interview notes | Alongside the analyst | Bounded source lookup |
-
-The editor needs both reports to distinguish numerical errors from
-claims that lack evidence.
-
-**Assistant:** Do you approve this team to start, or would you like to change any models or responsibilities?
-
-**You:** Give the evidence reviewer the same model as the analyst. Also flag interviews that contradict the proposal.
-
-## Revised team
-
-| Agent | Codex | Claude Code | Responsibility | Starts | Why this model |
-| --- | --- | --- | --- | --- | --- |
-| Editor | gpt-6.3-astra | Opus | Reconcile findings and produce a one-page review | After approval | Fixed chat |
-| Budget analyst | gpt-6.2-sol | Sonnet | Check requested funding against line items and cite cells | After approval | Resolve conflicting formulas across sheets |
-| Evidence reviewer | gpt-6.2-sol | Sonnet | Cite supporting passages and flag contradictory interview evidence | Alongside the analyst | User requested the analyst's model |
-
-**Assistant:** Do you approve this revised team to start?
-
-**You:** Go ahead.
-
-## After approval
-
-The reviewers work independently. The editor checks the cited cells and
-passages, then ranks issues by their impact on the submission. If the
-spreadsheet cannot be read, the team identifies the missing evidence
-instead of assuming that the totals match. The original files stay untouched.
-
-## Adapting this example to Cursor and Grok Build
-
-In Cursor or the Grok Build Agents Window, both reviewers might inherit
-the lead's model. In Grok Build's Terminal UI, an `explore` worker can
-search plain text. Use a worker with an appropriate spreadsheet reader for
-the budget. Require read-only handling of the originals in both briefs.
-
-List the model or routing policy actually available for each worker.
-If routing hides model prices, mark the cost unknown.
-Even when the reviewers already use the same model, the new responsibility
-still requires an updated roster and approval.
-
-## Fleet example
+If you have already described a change, refer to it directly.
 
 ```text
-$agent-team fleet Review the funding proposal against the budget and interviews. Produce a one-page review. Keep the originals read-only.
+$agent-team Plan the work I described above.
 ```
 
-In this example the client offers three worker slots. The two
-fictional routes have unknown prices. The lead can stay available for
-conflicts while the reviewers start together.
+In your client's Plan mode, you can also give just the task.
 
-**Proposed Fleet**
+```text
+$agent-team Migrate our billing API to v2.
+```
 
-Start two workers, with a maximum of three. Allow Quick and Expert.
-Expert can read the workbook. Quick can verify text and prepare the
-review. No spending cap was specified.
+A planning reply might read as follows.
 
-| Work | Initial owners | Starts | Done when |
-| --- | --- | --- | --- |
-| Funding | One Expert | Approval | Totals reconcile or discrepancies cite cells |
-| Claims | One Quick | Approval | Each finding cites the relevant passage |
-| Combined review | Claims worker | Both sources ready | One page covers both sources and caveats |
+> **Billing migration**
+>
+> Map current calls and compare retry semantics. A reviewer can look
+> for missing refund and duplicate-charge tests in parallel.
+>
+> If the provider supports both versions, use a feature flag to switch
+> a small group first. Verify that retrying a successful request creates
+> no second charge. Test rollback before expanding the rollout.
+>
+> **Open question** — Can both versions use the same idempotency keys?
+>
+> No files changed.
 
-A reviewer who did not produce a disputed finding checks its evidence.
-Approval allows resizing, reassignment and switching within this pool.
-Do you approve this Fleet and its limits?
+Planning can include read-only help when the client and the user allow
+it. If you also want to approve the team before anyone joins, say so.
 
-**You** — Go ahead.
+```text
+$agent-team Propose a team for the billing migration. Wait for my approval before delegating.
+```
 
-Quick finds two contradictory interview notes. The lead assigns a free
-Expert to check those passages while the budget review finishes. The
-claims worker can assemble the page once both sources are ready. If
-only an unapproved model can read the workbook, pause that work and
-ask about the new route. The interviews can continue.
+Here the lead can describe responsibilities and dependencies, then
+waits. A request to explain a choice leaves that approval pending.
 
-**Example handoff to either mode** — Two tabs counted the same grant
-under different names. Cells A12 and B9 shared its ID. Compare grant
-IDs across tabs before summing next time.
+## Deliver a review with incomplete evidence
+
+```text
+/agent-team Check our grant proposal against the budget and interviews. Give me a one-page review. Keep the originals read-only.
+```
+
+Suppose a reviewer finds a discrepancy in two budget tabs while another
+locates conflicting interview passages. The lead can trace both findings
+to their sources and rank them by impact. A useful excerpt might be:
+
+> **Funding.** The proposal says $48,000. The visible line items add to
+> $43,000. An additional $5,000 appears in the summary, but the formula
+> refers to an unavailable workbook. The requested total remains unverified.
+>
+> **Reach.** Replace “all five sites confirmed” with “four sites confirmed
+> and one pending.” The fifth interview records a request for more time.
+
+If a reviewer cannot read the workbook, the lead can try another permitted
+reader or reassign that piece without holding up the interview review.
+The lead should preserve the gap if the source remains unavailable.
+
+## Specify only what matters
+
+Optional additions to any task can express a priority or a firm boundary.
+
+- “Keep the main conversation short. Link to detailed evidence.”
+- “Finish as quickly as you can while preserving the release checks.”
+- “Use no more than two workers at once.”
+- “Have a reviewer who did not author the change verify it independently.”
+- “Do not publish or contact anyone.”

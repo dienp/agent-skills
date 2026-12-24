@@ -1,34 +1,47 @@
-# Lessons for both modes
+# Lessons from prior work
 
-Use evidence from comparable work to improve estimates and checks.
-Standard still optimizes cost within constraints. Fleet still optimizes
-verified delivery time. These examples come from the Agent Team
-benchmarks and describe specific runs.
+These observations come from specific Agent Team studies. Use the
+ones that fit the current problem. Team size, model mix, tooling and
+test conditions can change the tradeoffs.
 
-| Observation | Decision to reconsider |
+## Where another worker helps
+
+| Evidence | Question for a new task |
 | --- | --- |
-| In the order library trials, a fourth contributor left the longest module near 13 seconds while median handoff time rose from 10.5 to 20.8 seconds. | Split the bottleneck or improve verification. Extra workers on shorter branches can add waiting. |
-| Nineteen of twenty suites missed the same error after a rejected operation. | Test a partial success followed by rejection. Check retained state as well as the returned error. |
-| Desktop checks missed clipped phone choices. In one modified Mothlight Fleet build a passing interaction test still showed missing text in a 360 px screenshot. | Inspect one high-risk rendered state early. Send the small example to its owner before reading the implementation. |
-| With three worker slots, an isolated grader prepared checks for about 208 seconds while two owners built the game. | Compare overlapping preparation with a later reviewer start. Keep blind grading gated on the frozen submission. Overlap alone cannot establish time saved. |
-| A late integration edit left one owner's passing result on an earlier version. | Attach the tested revision or file hashes to each result. Match them before delivery and repeat affected checks only. |
-| Both stationary controls lost but survived to the boss after about 73 seconds. | When identical endpoints can hide different behavior, compare time and intermediate milestones against a control. |
-| Sending whole files again consumed much of the saving from fewer source reads. In the Fleet build most leader input was cached. | Compare patches with rewrites. Report new input, cached input and output separately when available. Avoid comparing session totals with visible text counts. |
+| In the order library trials, adding a fourth contributor left the longest module near 13 seconds while median handoff time rose from 10.5 to 20.8 seconds. | Which dependency could this worker actually shorten? |
+| A separate test writer in that study reduced visible leader tokens by 35.2% versus solo. Estimated team cost rose 38.7% at the study rates. | Is the constraint leader attention, total spend, delivery time or independent coverage? |
+| In one modified Mothlight build, a grader prepared checks for about 208 seconds while two authors worked. The grader saw the game only after submission. | What can a reviewer prepare from stable requirements without compromising independence? Overlap alone cannot establish time saved. |
 
-## Carry a finding forward
+## When a pass or failure is misleading
 
-When a finding changes the next decision, give one short note with the
-**condition, observation, evidence and next action**. Include the mode
-and relevant limits. Distinguish a measured result from an estimate.
-Omit sensitive data, transcripts and stale or duplicate notes.
+| Evidence | Check worth considering |
+| --- | --- |
+| Nineteen of twenty order suites missed a final accounting error that deducted leftover stock for a blocked order. | Follow partial success with rejection. Inspect retained state as well as the returned error. |
+| Shared Mothlight tests caught all 12 targeted simulation faults but missed all three disconnected mute keys. | Try a runnable example through both sides of an interface, then exercise the actual input path. |
+| An apparent damage failure began with 0.943 seconds of protection left. A menu sample also missed powers available across full runs. | Verify starting conditions, transitions and sampling scope before ordering a repair. Preserve the initial finding and record the follow-up. |
+| Desktop handoffs looked clear while phone choices clipped or overlapped. In the modified build, a 360-pixel-wide screenshot revealed missing text after the interaction test passed. | Inspect a representative constrained view while changes are still inexpensive. A small artifact can pinpoint a defect. |
+| Both stationary controls lost in the modified build, yet reached the boss and survived about 73 seconds. | Compare controls and intermediate milestones when identical final outcomes could mask different behavior. |
 
-“Fleet, three slots. Invoice imports with blank IDs reached the
-writer. The rollback test exposed partial rows. Next time check storage
-after a rejected import before parallelizing importer changes.”
+## Handoffs and measurement
 
-Use an existing authorized project handoff when it is in scope. Otherwise
-leave the note in the final response for reuse. Do not create a memory
-store, change the installed skill or write into a read-only project.
-In either mode, use only relevant notes available in context or the
-project handoff. Recheck changed inputs and retire contradicted advice.
-A past result cannot replace a current check, model permission or approval.
+- A late edit in the modified build left one signoff stale. Capture the
+  tested revision or file hashes with a verdict. Match results to the
+  candidate and repeat checks affected by local edits.
+- In three Mothlight repairs, the original author restored exact values
+  each time. The extra acceptance step made that path slower overall.
+  Weigh retained context against the round trip and specify exact values
+  when they matter.
+- Full-file rewrites erased much of the saving from fewer source reads.
+  Compare the size of a focused patch with the whole replacement. Track
+  leader output as well as input, and distinguish leader from team totals.
+- Most leader input in the modified build was cached. Separate cached
+  and new input within total input when observable. Visible text counts,
+  session counters and account charges are different measures.
+
+## Passing on a finding
+
+A useful note identifies the conditions, observation, evidence and next
+decision it might change. Distinguish measurements from estimates. Use
+an authorized handoff or the reply, omit private material and keep prior
+results out of blind reviews. Recheck changed inputs. A finding cannot
+authorize a future action.
